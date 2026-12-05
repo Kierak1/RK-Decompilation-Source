@@ -1,0 +1,27 @@
+{
+ "address": "0x77DAEB",
+ "symbol_requested": "___crtsetenv",
+ "original": {
+  "size": 469,
+  "sha256": "a6a2b004dbfb441bf3b2550c08b5eddc1587fc526d301b478803813b32c0f217",
+  "bytes": "558bec83ec108b45085333db3bc357895df0750583c8ffeb61568b303bf38975fc74536a3d56e8aa0100003bc359598945f474423bf0743e33c9385801a1d8e681000f94c13b05dce68100894df8750c8bf8e848ffffffa3d8e681003bc37555395d0c7419391de0e681007411e844faffff85c0743f83c8ff5e5f5bc9c3395df8740433c0ebf26a04e875fdfeff3bc359a3d8e6810074de8918391de0e6810075136a04e85afdfeff3bc359a3e0e6810074c389188b7df42b7dfcff75fc8b35d8e68100e889feffff8bf83bfb597c46391e74428d34beff36e897e2feff395df85975158b45fc89068b45088918eb678b460489064783c604391e75f38bc7c1e00250ff35d8e68100e84efffeff3bc359597443eb3c395df80f85a30000003bfb7d02f7df8d04bd0800000050ff35d8e68100e824fffeff3bc359590f8434ffffff8b55fc8d0cb889118959048b4d088919a3d8e68100395d0c7450ff75fce85126ffff404050e897fcfeff8bf03bf359597438ff75fc56e8082cffff8bc62b45fc590345f4598b4df8881840f7d91bc9f7d123c85156ff15bca27a0085c07504834df0ff56e8cae1feff59395df87409ff75fce8bce1feff598b45f0e9b7feffffff75fce8abe1feff8b4508598918e9aefeffff",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_setenv.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_setenv.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\setenv.obj"
+ },
+ "object_symbol": "___crtsetenv",
+ "section": ".text",
+ "compiled": {
+  "size": 469,
+  "sha256": "422b15565f52a9908f6e5146175d828d3f60082e2c15abe0d4b4ed51d02616ab",
+  "extent": 469
+ },
+ "match": false,
+ "error": "unresolved symbol '__environ' at section+0x3E",
+ "first_diff_offset": null
+}

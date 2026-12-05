@@ -1,0 +1,141 @@
+{"address": 7780340, "name": "j_??2@YAPAXI@Z", "size": 5, "status": "no_object_symbol"}
+{"address": 7780345, "name": "sub_76B7F9", "size": 11, "status": "no_object_symbol"}
+{"address": 7780356, "name": "sub_76B804", "size": 28, "status": "no_object_symbol"}
+{"address": 7780384, "name": "sub_76B820", "size": 24, "status": "no_object_symbol"}
+{"address": 7780599, "name": "??_M@YGXPAXIHP6EX0@Z@Z", "size": 96, "status": "no_object_symbol"}
+{"address": 7780695, "name": "??_N@YGXPAXIHP6EX0@Z1@Z", "size": 98, "status": "no_object_symbol"}
+{"address": 7780793, "name": "j__free", "size": 5, "status": "no_object_symbol"}
+{"address": 7781629, "name": "sub_76BCFD", "size": 17, "status": "no_object_symbol"}
+{"address": 7781781, "name": "sub_76BD95", "size": 22, "status": "no_object_symbol"}
+{"address": 7781816, "name": "sub_76BDB8", "size": 28, "status": "no_object_symbol"}
+{"address": 7781914, "name": "??_Gtype_info@@UAEPAXI@Z", "size": 28, "status": "no_object_symbol"}
+{"address": 7782097, "name": "__onexit_lk", "size": 128, "status": "no_object_symbol"}
+{"address": 7782734, "name": "??_L@YGXPAXIHP6EX0@Z1@Z", "size": 98, "status": "no_object_symbol"}
+{"address": 7782879, "name": "j_j__free", "size": 5, "status": "no_object_symbol"}
+{"address": 7783349, "name": "j__atol", "size": 5, "status": "no_object_symbol"}
+{"address": 7785183, "name": "___crtExitProcess", "size": 47, "status": "no_object_symbol"}
+{"address": 7785249, "name": "__initterm", "size": 24, "symbol": "__initterm", "lib": "libcmt.lib", "member": "build\\intel\\mt_obj\\crt0dat.obj", "extent": 24, "sha256": "0b6174d87ebf9fb95863f92b795ae070082647b69cbc6cab3ff13d0f8ac62001", "status": "match", "method": "object-symbol"}
+{"address": 7785379, "name": "_doexit", "size": 195, "status": "no_object_symbol"}
+{"address": 7785648, "name": "_floor", "size": 289, "status": "no_object_symbol"}
+{"address": 7785937, "name": "??__C@YGXPAX0IHP6EX00@ZP6EX0@Z@Z", "size": 102, "status": "no_object_symbol"}
+{"address": 7786048, "name": "_shortsort", "size": 109, "symbol": "_shortsort", "lib": "libcmt.lib", "member": "build\\intel\\mt_obj\\qsort.obj", "extent": 109, "sha256": "a6a3144ddd14156a02768ebe0756af9102c0436bfbe40631746635d86902cfd7", "status": "match", "method": "object-symbol"}
+{"address": 7788316, "name": "j___wtol", "size": 5, "status": "no_object_symbol"}
+{"address": 7788800, "name": "unknown_libname_9", "size": 25, "status": "no_object_symbol"}
+{"address": 7789383, "name": "_realloc", "size": 429, "status": "no_object_symbol"}
+{"address": 7791493, "name": "sub_76E385", "size": 74, "status": "no_object_symbol"}
+{"address": 7792347, "name": "_fread", "size": 233, "status": "no_object_symbol"}
+{"address": 7792580, "name": "sub_76E7C4", "size": 76, "status": "no_object_symbol"}
+{"address": 7792656, "name": "_fwrite", "size": 263, "status": "no_object_symbol"}
+{"address": 7792919, "name": "sub_76E917", "size": 76, "status": "no_object_symbol"}
+{"address": 7792995, "name": "_strtoxl", "size": 447, "status": "no_object_symbol"}
+{"address": 7794453, "name": "__amsg_exit", "size": 34, "status": "no_object_symbol"}
+{"address": 7794490, "name": "_fast_error_exit", "size": 33, "status": "no_object_symbol"}
+{"address": 7795051, "name": "__fpmath", "size": 30, "status": "no_object_symbol"}
+{"address": 7795088, "name": "__CIacos", "size": 20, "status": "no_object_symbol"}
+{"address": 7795108, "name": "_acos", "size": 9, "status": "no_object_symbol"}
+{"address": 7795117, "name": "start_0", "size": 174, "status": "no_object_symbol"}
+{"address": 7795565, "name": "?_JumpToContinuation@@YGXPAXPAUEHRegistrationNode@@@Z", "size": 43, "status": "no_object_symbol"}
+{"address": 7795613, "name": "sub_76F39D", "size": 7, "status": "no_object_symbol"}
+{"address": 7795620, "name": "?_UnwindNestedFrames@@YGXPAUEHRegistrationNode@@PAUEHExceptionRecord@@@Z", "size": 82, "status": "no_object_symbol"}
+{"address": 7795756, "name": "?CatchGuardHandler@@YA?AW4_EXCEPTION_DISPOSITION@@PAUEHExceptionRecord@@PAUCatchGuardRN@@PAX2@Z", "size": 59, "symbol": "?CatchGuardHandler@@YA?AW4_EXCEPTION_DISPOSITION@@PAUEHExceptionRecord@@PAUCatchGuardRN@@PAX2@Z", "lib": "libcmt.lib", "member": "..\\build\\intel\\mt_obj\\trnsctrl.obj", "extent": 59, "sha256": "7b48b71ffbf353c75f3a51783d9286b622f792303dc6fb22ffdcc3c3b8cb29cc", "status": "match", "method": "object-symbol"}
+{"address": 7796014, "name": "?TranslatorGuardHandler@@YA?AW4_EXCEPTION_DISPOSITION@@PAUEHExceptionRecord@@PAUTranslatorGuardRN@@PAX2@Z", "size": 178, "symbol": "?TranslatorGuardHandler@@YA?AW4_EXCEPTION_DISPOSITION@@PAUEHExceptionRecord@@PAUTranslatorGuardRN@@PAX2@Z", "lib": "libcmt.lib", "member": "..\\build\\intel\\mt_obj\\trnsctrl.obj", "extent": 178, "sha256": "5249b3a4d2db885cbb0d7d7c4187c32adf0397dd3da0a2bca32990c21f04ced0", "status": "match", "method": "object-symbol"}
+{"address": 7796552, "name": "__global_unwind2", "size": 32, "status": "no_object_symbol"}
+{"address": 7796584, "name": "__unwind_handler", "size": 34, "symbol": "__unwind_handler", "lib": "libcmt.lib", "member": "build\\intel\\mt_obj\\exsup.obj", "extent": 34, "sha256": "acab246fa724e03d54a6f2365e1b7cad7356227fab8b38038b127f95e385873e", "status": "match", "method": "object-symbol"}
+{"address": 7796618, "name": "__local_unwind2", "size": 104, "status": "no_object_symbol"}
+{"address": 7796722, "name": "__abnormal_termination", "size": 35, "status": "no_object_symbol"}
+{"address": 7797074, "name": "___updatetlocinfo_lk", "size": 193, "status": "no_object_symbol"}
+{"address": 7797328, "name": "_longjmp", "size": 120, "status": "no_object_symbol"}
+{"address": 7797448, "name": "nullsub_14", "size": 1, "status": "no_object_symbol"}
+{"address": 7797680, "name": "__CIpow", "size": 84, "status": "no_object_symbol"}
+{"address": 7797773, "name": "start_1", "size": 453, "status": "no_object_symbol"}
+{"address": 7798226, "name": "_test_whether_TOS_is_int", "size": 40, "status": "no_object_symbol"}
+{"address": 7798912, "name": "MORE32_1", "size": 11, "status": "no_object_symbol"}
+{"address": 7798923, "name": "RETSIGN", "size": 6, "symbol": "RETSIGN", "lib": "libcmt.lib", "member": "build\\intel\\mt_obj\\llshr.obj", "extent": 6, "sha256": "50aa8b0f37435e1702a33385edb6072ae50e99d14869b536e56f7d8bc73d93e9", "status": "match", "method": "object-symbol"}
+{"address": 7800540, "name": "sub_7706DC", "size": 45, "status": "no_object_symbol"}
+{"address": 7805752, "name": "_write_char", "size": 51, "symbol": "_write_char", "lib": "libcmt.lib", "member": "build\\intel\\mt_obj\\output.obj", "extent": 51, "sha256": "d1d1cf80059a934b6cf47f55c99404860ca846ad362a5d434cb9117ddeabd122", "status": "match", "method": "object-symbol"}
+{"address": 7805803, "name": "_write_multi_char", "size": 36, "symbol": "_write_multi_char", "lib": "libcmt.lib", "member": "build\\intel\\mt_obj\\output.obj", "extent": 36, "sha256": "f2a20142414876bfd7fb62ec898d3553b0cffeadbb8bb0599db761b2598e3612", "status": "match", "method": "object-symbol"}
+{"address": 7805839, "name": "_write_string", "size": 55, "symbol": "_write_string", "lib": "libcmt.lib", "member": "build\\intel\\mt_obj\\output.obj", "extent": 55, "sha256": "54de88fec339b868e346a42bfe568968f07dedafd0e3a984ea18ee99f2ea4109", "status": "match", "method": "object-symbol"}
+{"address": 7805894, "name": "__output", "size": 2010, "status": "no_object_symbol"}
+{"address": 7807936, "name": "sub_7723C0", "size": 9, "status": "no_object_symbol"}
+{"address": 7809728, "name": "__inc", "size": 22, "symbol": "__inc", "lib": "libcmt.lib", "member": "build\\intel\\mt_obj\\input.obj", "extent": 22, "sha256": "1d8d98d060a400cbf320a2f28b99d49d27b54a1e531da0651e2bcc5ba436a2c1", "status": "match", "method": "object-symbol"}
+{"address": 7814631, "name": "_flsall", "size": 213, "status": "no_object_symbol"}
+{"address": 7814844, "name": "sub_773EBC", "size": 9, "status": "no_object_symbol"}
+{"address": 7814853, "name": "sub_773EC5", "size": 68, "status": "no_object_symbol"}
+{"address": 7814921, "name": "sub_773F09", "size": 68, "status": "no_object_symbol"}
+{"address": 7815643, "name": "_has_osfxsr_set", "size": 53, "status": "no_object_symbol"}
+{"address": 7817476, "name": "_CPtoLCID", "size": 47, "symbol": "_CPtoLCID", "lib": "libcmt.lib", "member": "build\\intel\\mt_obj\\mbctype.obj", "extent": 47, "sha256": "8a6891dce88e24d6f23d94d75ba045499a565609712a78fa5d879460b0150794", "status": "match", "method": "object-symbol"}
+{"address": 7817523, "name": "_setSBCS", "size": 41, "status": "no_object_symbol"}
+{"address": 7817564, "name": "_setSBUpLow", "size": 396, "status": "no_object_symbol"}
+{"address": 7818071, "name": "__setmbcp_lk", "size": 400, "status": "no_object_symbol"}
+{"address": 7819585, "name": "_xtoa", "size": 62, "symbol": "_xtoa", "lib": "libcmt.lib", "member": "build\\intel\\mt_obj\\xtoa.obj", "extent": 62, "sha256": "52a6c797a99d7482df11725414edd3f3c16988e68a404fe402e681ee43030dd3", "status": "match", "method": "object-symbol"}
+{"address": 7819754, "name": "_report_failure", "size": 48, "status": "no_object_symbol"}
+{"address": 7819803, "name": "sub_77521B", "size": 14, "status": "no_object_symbol"}
+{"address": 7820191, "name": "_asctime", "size": 267, "status": "no_object_symbol"}
+{"address": 7820681, "name": "__shift", "size": 29, "status": "no_object_symbol"}
+{"address": 7820710, "name": "__cftoe2", "size": 174, "status": "no_object_symbol"}
+{"address": 7820992, "name": "__cftof2", "size": 156, "status": "no_object_symbol"}
+{"address": 7821966, "name": "__tzset_lk", "size": 680, "status": "no_object_symbol"}
+{"address": 7822646, "name": "_cvtdate", "size": 440, "status": "no_object_symbol"}
+{"address": 7823086, "name": "__isindst_lk", "size": 391, "status": "no_object_symbol"}
+{"address": 7828243, "name": "_parse_cmdline", "size": 364, "status": "no_object_symbol"}
+{"address": 7828769, "name": "___crtGetEnvironmentStringsA", "size": 290, "status": "no_object_symbol"}
+{"address": 7829625, "name": "__rttosnpopde", "size": 10, "status": "no_object_symbol"}
+{"address": 7829641, "name": "chsifnegret", "size": 1, "symbol": "chsifnegret", "lib": "libcmt.lib", "member": "..\\build\\intel\\mt_obj\\87disp.obj", "extent": 1, "sha256": "ae3f4619b0413d70d3004b9131c3752153074e45725be13b9a148978895e359e", "status": "match", "method": "object-symbol"}
+{"address": 7832637, "name": "?TypeMatch@@YAHPBU_s_HandlerType@@PBU_s_CatchableType@@PBU_s_ThrowInfo@@@Z", "size": 79, "symbol": "?TypeMatch@@YAHPBU_s_HandlerType@@PBU_s_CatchableType@@PBU_s_ThrowInfo@@@Z", "lib": "libcmt.lib", "member": "..\\build\\intel\\mt_obj\\frame.obj", "extent": 79, "sha256": "220ab3b74f9ff086198614731276b48e057db2c98a04a2265697c5a43f558176", "status": "match", "method": "object-symbol"}
+{"address": 7832716, "name": "?FrameUnwindFilter@@YAHPAU_EXCEPTION_POINTERS@@@Z", "size": 30, "symbol": "?FrameUnwindFilter@@YAHPAU_EXCEPTION_POINTERS@@@Z", "lib": "libcmt.lib", "member": "..\\build\\intel\\mt_obj\\frame.obj", "extent": 30, "sha256": "41225aefb5db15e532ebb4283fea29c4dc9e48bc8cb987a7716c799771d50c7b", "status": "match", "method": "object-symbol"}
+{"address": 7833021, "name": "?AdjustPointer@@YAPAXPAXABUPMD@@@Z", "size": 31, "symbol": "?AdjustPointer@@YAPAXPAXABUPMD@@@Z", "lib": "libcmt.lib", "member": "..\\build\\intel\\mt_obj\\frame.obj", "extent": 31, "sha256": "e4515de29804563b3cc34d697e3f89c19327dfaf78dacebfca4328c1736c6363", "status": "match", "method": "object-symbol"}
+{"address": 7833052, "name": "?CallCatchBlock@@YAPAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PBU_s_FuncInfo@@PAXHK@Z", "size": 452, "status": "no_object_symbol"}
+{"address": 7833504, "name": "?BuildCatchObject@@YAXPAUEHExceptionRecord@@PAXPBU_s_HandlerType@@PBU_s_CatchableType@@@Z", "size": 380, "status": "no_object_symbol"}
+{"address": 7833884, "name": "?CatchIt@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@PBU_s_HandlerType@@PBU_s_CatchableType@@PBU_s_TryBlockMapEntry@@H1E@Z", "size": 103, "symbol": "?CatchIt@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@PBU_s_HandlerType@@PBU_s_CatchableType@@PBU_s_TryBlockMapEntry@@H1E@Z", "lib": "libcmt.lib", "member": "..\\build\\intel\\mt_obj\\frame.obj", "extent": 103, "sha256": "77d1de0a7d3d0d98e9523155e18345a263eb8ec9ab206e1ddcdc5cc056bc7b4a", "status": "match", "method": "object-symbol"}
+{"address": 7833987, "name": "?FindHandlerForForeignException@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@HH1@Z", "size": 190, "symbol": "?FindHandlerForForeignException@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@HH1@Z", "lib": "libcmt.lib", "member": "..\\build\\intel\\mt_obj\\frame.obj", "extent": 190, "sha256": "8069345bb2058b91c434f03312c087ede2cf8e8adbc1ad0c4ebf0708638a1e3c", "status": "match", "method": "object-symbol"}
+{"address": 7834177, "name": "?FindHandler@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@EH1@Z", "size": 516, "status": "no_object_symbol"}
+{"address": 7834940, "name": "__free_lc_time", "size": 400, "status": "no_object_symbol"}
+{"address": 7835760, "name": "_memcmp", "size": 82, "status": "no_object_symbol"}
+{"address": 7835842, "name": "retnull_1", "size": 1, "status": "no_object_symbol"}
+{"address": 7836544, "name": "__CIpow_pentium4", "size": 25, "status": "no_object_symbol"}
+{"address": 7839671, "name": "zerotoxdone", "size": 1, "status": "no_object_symbol"}
+{"address": 7839746, "name": "_expbigret", "size": 1, "status": "no_object_symbol"}
+{"address": 7839790, "name": "__ffexpm1", "size": 67, "status": "no_object_symbol"}
+{"address": 7839857, "name": "_isintTOS", "size": 37, "status": "no_object_symbol"}
+{"address": 7839894, "name": "_isintTOSret", "size": 1, "status": "no_object_symbol"}
+{"address": 7839895, "name": "notanint", "size": 7, "status": "no_object_symbol"}
+{"address": 7839902, "name": "evenint", "size": 7, "status": "no_object_symbol"}
+{"address": 7839909, "name": "_usepowhlp", "size": 50, "symbol": "_usepowhlp", "lib": "libcmt.lib", "member": "..\\build\\intel\\mt_obj\\87tran.obj", "extent": 50, "sha256": "1cc7d5063c712430e6dc536734234e1b56a84ac115ac355cb19b6c8141f60966", "status": "match", "method": "object-symbol"}
+{"address": 7840533, "name": "_abort", "size": 23, "status": "no_object_symbol"}
+{"address": 7841110, "name": "___crtInitCritSecNoSpinCount@8", "size": 16, "symbol": "___crtInitCritSecNoSpinCount@8", "lib": "libcmt.lib", "member": "build\\intel\\mt_obj\\initcrit.obj", "extent": 16, "sha256": "1e3810298fba7d7c656c3067e585485dad66a77ace381533bd1306c4f3076df2", "status": "match", "method": "object-symbol"}
+{"address": 7842536, "name": "__tsopen_lk", "size": 743, "status": "no_object_symbol"}
+{"address": 7844329, "name": "sub_77B1E9", "size": 22, "status": "no_object_symbol"}
+{"address": 7844351, "name": "sub_77B1FF", "size": 22, "status": "no_object_symbol"}
+{"address": 7844373, "name": "sub_77B215", "size": 61, "status": "no_object_symbol"}
+{"address": 7844434, "name": "sub_77B252", "size": 61, "status": "no_object_symbol"}
+{"address": 7844495, "name": "___strgtold12", "size": 1028, "status": "no_object_symbol"}
+{"address": 7847283, "name": "_x_ismbbtype", "size": 51, "status": "no_object_symbol"}
+{"address": 7847351, "name": "__fptrap", "size": 7, "status": "no_object_symbol"}
+{"address": 7847360, "name": "__abstract_cw", "size": 146, "symbol": "__abstract_cw", "lib": "libcmt.lib", "member": "..\\build\\intel\\mt_obj\\ieee87.obj", "extent": 146, "sha256": "413c69a62589cae71aa7dbee87c6037e0b62304cc1f1742060f60e56307263da", "status": "match", "method": "object-symbol"}
+{"address": 7847506, "name": "__hw_cw", "size": 142, "symbol": "__hw_cw", "lib": "libcmt.lib", "member": "..\\build\\intel\\mt_obj\\ieee87.obj", "extent": 142, "sha256": "d5cf3aabd4211da14dc75482d3a3353b8e90fe8dbd4f31c0085fe40e120178c5", "status": "match", "method": "object-symbol"}
+{"address": 7848048, "name": "unknown_libname_10", "size": 279, "status": "no_object_symbol"}
+{"address": 7848327, "name": "unknown_libname_11", "size": 1183, "status": "no_object_symbol"}
+{"address": 7849510, "name": "unknown_libname_12", "size": 19, "status": "no_object_symbol"}
+{"address": 7849529, "name": "unknown_libname_13", "size": 19, "status": "no_object_symbol"}
+{"address": 7850060, "name": "unknown_libname_22", "size": 21, "status": "no_object_symbol"}
+{"address": 7850081, "name": "unknown_libname_23", "size": 21, "status": "no_object_symbol"}
+{"address": 7850102, "name": "unknown_libname_24", "size": 518, "status": "no_object_symbol"}
+{"address": 7850620, "name": "unknown_libname_25", "size": 178, "status": "no_object_symbol"}
+{"address": 7850798, "name": "unknown_libname_26", "size": 518, "status": "no_object_symbol"}
+{"address": 7851316, "name": "unknown_libname_27", "size": 181, "status": "no_object_symbol"}
+{"address": 7851515, "name": "_siglookup", "size": 46, "status": "no_object_symbol"}
+{"address": 7853725, "name": "_strncnt", "size": 28, "symbol": "_strncnt", "lib": "libcmt.lib", "member": "build\\intel\\mt_obj\\a_cmp.obj", "extent": 28, "sha256": "e20aa2d45f5b666b7b695b7864c3df8bfe51b9bf46a4534350c3ab0ee12e3d90", "status": "match", "method": "object-symbol"}
+{"address": 7854653, "name": "_findenv", "size": 77, "status": "no_object_symbol"}
+{"address": 7854730, "name": "_copy_environ", "size": 97, "symbol": "_copy_environ", "lib": "libcmt.lib", "member": "build\\intel\\mt_obj\\setenv.obj", "extent": 97, "sha256": "d76f0c8ab7e53e2707429c22b33fe9251f48e4c14692c244dcefe4ea7a26aac3", "status": "match", "method": "object-symbol"}
+{"address": 7937104, "name": "sub_791C50", "size": 67, "status": "no_object_symbol"}
+{"address": 7937184, "name": "sub_791CA0", "size": 13, "status": "no_object_symbol"}
+{"address": 7937200, "name": "RtlUnwind", "size": 6, "status": "no_object_symbol"}
+{"address": 7937216, "name": "__CIsqrt", "size": 20, "status": "no_object_symbol"}
+{"address": 7937236, "name": "_sqrt", "size": 9, "status": "no_object_symbol"}
+{"address": 7937245, "name": "start_2", "size": 157, "status": "no_object_symbol"}
+{"address": 7937472, "name": "__CIasin", "size": 20, "status": "no_object_symbol"}
+{"address": 7937492, "name": "_asin", "size": 9, "status": "no_object_symbol"}
+{"address": 7937501, "name": "start_3", "size": 174, "status": "no_object_symbol"}
+{"address": 7937803, "name": "__ctrandisp2", "size": 72, "status": "no_object_symbol"}
+{"address": 7937875, "name": "ctranexit", "size": 7, "status": "no_object_symbol"}
+{"address": 7937882, "name": "cintrinexit", "size": 327, "status": "no_object_symbol"}

@@ -1,0 +1,1 @@
+{"image_base":4194304,"symbol_lo":4194304,"symbol_hi":11001856,"symbols":{"__mbschr":7855296,"__environ":8513240,"___initenv":8513244,"_copy_environ":7854730,"__wenviron":8513248,"___wtomb_environ":7853473,"_malloc":7788782,"_findenv":7854653,"_free":7781984,"_realloc":7789383,"_strlen":7799456,"_strcpy":7800944,"__imp__SetEnvironmentVariableA@8":8037052}}

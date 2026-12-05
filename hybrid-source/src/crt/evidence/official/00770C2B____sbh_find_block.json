@@ -1,0 +1,27 @@
+{
+ "address": "0x770C2B",
+ "symbol_requested": "___sbh_find_block",
+ "original": {
+  "size": 43,
+  "sha256": "538bf652c1f8ea4a050d27ec2fb344b4ed49e2fa91c2e4344272a3201d56bc09",
+  "bytes": "a1cc52a7008d0c80a1d052a7008d0c88eb128b5424042b500c81fa00001000720983c0143bc172ea33c0c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sbheap.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sbheap.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\sbheap.obj"
+ },
+ "object_symbol": "___sbh_find_block",
+ "section": ".text",
+ "compiled": {
+  "size": 43,
+  "sha256": "d558d30efa211649ca4e1c40b55cee7cfa283e9e5fade056aa7fa66dffc64942",
+  "extent": 43
+ },
+ "match": false,
+ "error": "unresolved symbol '___sbh_cntHeaderList' at section+0x1",
+ "first_diff_offset": null
+}

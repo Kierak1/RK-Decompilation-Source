@@ -1,0 +1,27 @@
+{
+ "address": "0x770B78",
+ "symbol_requested": "___heap_select",
+ "original": {
+  "size": 26,
+  "sha256": "8d5dee81c5a2f59f914d79bbd6d6aafeefff44f8835e9662b0b0f835707a2b07",
+  "bytes": "833db8e6810002750d833dc4e6810005720433c040c36a0358c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_heapinit.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_heapinit.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\heapinit.obj"
+ },
+ "object_symbol": "___heap_select",
+ "section": ".text",
+ "compiled": {
+  "size": 26,
+  "sha256": "b96b2683e5b9ab8f9865b0a6a3ed6f6f4da6e91998d6847f47c15f73e464cc66",
+  "extent": 26
+ },
+ "match": false,
+ "error": "unresolved symbol '__osplatform' at section+0x2",
+ "first_diff_offset": null
+}

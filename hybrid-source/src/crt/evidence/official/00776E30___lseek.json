@@ -1,0 +1,27 @@
+{
+ "address": "0x776E30",
+ "symbol_requested": "__lseek",
+ "original": {
+  "size": 171,
+  "sha256": "ed7d2bb31054e5e562251ad305603297a727baab7408c2d22334f01094a6a47e",
+  "bytes": "6a0c6838247b00e8d098ffff8b5d083b1da051a70073788bc3c1f8058d3c85c051a7008bc383e01f8d34c0c1e6028b07f644300401745853e804f7ffff598365fc008b07f6443004017414ff7510ff750c53e835ffffff83c40c8945e4eb17e826cbffffc70009000000e824cbffff832000834de4ff834dfcffe8080000008b45e4eb218b5d0853e854f7ffff59c3e8f6caffffc70009000000e8f4caffff83200083c8ffe86d98ffffc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_lseek.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_lseek.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\lseek.obj"
+ },
+ "object_symbol": "__lseek",
+ "section": ".text",
+ "compiled": {
+  "size": 171,
+  "sha256": "3f7401748946f4da82a190267edb4257a6d1a479ecb0f5b3febe4e94a2660ffb",
+  "extent": 171
+ },
+ "match": false,
+ "error": "unresolved symbol '__nhandle' at section+0x11",
+ "first_diff_offset": null
+}

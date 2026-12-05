@@ -1,0 +1,83 @@
+{
+ "address": "0x777655",
+ "symbol_requested": "__ms_p5_test_fdiv",
+ "original": {
+  "size": 64,
+  "sha256": "53071f442ad5cb494d3e4f55b75dd74c2f2de7fe9b81102af8b42f18ca5d4e34",
+  "bytes": "558bec83ec18dd0550287b00dd5df8dd0548287b00dd5df0dd45f0dc75f8dc4df8dc6df0dd5de8dd45e8dc1d80167b00dfe0f6c441750533c040c9c333c0c9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_testfdiv.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_testfdiv.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\testfdiv.obj"
+ },
+ "object_symbol": "__ms_p5_test_fdiv",
+ "section": ".text",
+ "compiled": {
+  "size": 64,
+  "sha256": "9b822c5f0bba26346ab95ae89b94e5d537d4e856f54a5803942d6445b3c687da",
+  "extent": 64,
+  "bytes": "558bec83ec18dd0550287b00dd5df8dd0548287b00dd5df0dd45f0dc75f8dc4df8dc6df0dd5de8dd45e8dc1d80167b00dfe0f6c441750533c040c9c333c0c9c3"
+ },
+ "relocated_sha256": "53071f442ad5cb494d3e4f55b75dd74c2f2de7fe9b81102af8b42f18ca5d4e34",
+ "relocations": [
+  {
+   "offset": "0x8",
+   "va": "0x77765D",
+   "type": 6,
+   "symbol": "__real@4147ffff80000000",
+   "candidates": [
+    "0x7B2850"
+   ],
+   "chosen": "0x7B2850",
+   "expected": "0x7B2850",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x11",
+   "va": "0x777666",
+   "type": 6,
+   "symbol": "__real@4150017ec0000000",
+   "candidates": [
+    "0x7B2848"
+   ],
+   "chosen": "0x7B2848",
+   "expected": "0x7B2848",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2C",
+   "va": "0x777681",
+   "type": 6,
+   "symbol": "__real@3ff0000000000000",
+   "candidates": [
+    "0x7AD9A8",
+    "0x7AD9C8",
+    "0x7B1680",
+    "0x7B18B0",
+    "0x7B18B8",
+    "0x7B2880",
+    "0x7B2AF0",
+    "0x7B3710",
+    "0x7B3B10",
+    "0x7B5B70",
+    "0x7B6390",
+    "0x7B6398",
+    "0x8083E4",
+    "0x808844",
+    "0xA78510",
+    "0xA78518",
+    "0xA788E0",
+    "0xA788E8"
+   ],
+   "chosen": "0x7B1680",
+   "expected": "0x7B1680",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

@@ -1,0 +1,27 @@
+{
+ "address": "0x76D81C",
+ "symbol_requested": "_mbstowcs",
+ "original": {
+  "size": 43,
+  "sha256": "016406fe85916e0e2cd9bfdc59f58698a05dde3d17aa89b685f689448a209034",
+  "bytes": "e8c54b00008b40643b059c7c80007405e8e2210000ff74240cff74240cff74240c50e8defeffff83c410c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mbstowcs.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mbstowcs.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\mbstowcs.obj"
+ },
+ "object_symbol": "_mbstowcs",
+ "section": ".text",
+ "compiled": {
+  "size": 43,
+  "sha256": "2ace3193015d292d1e21d7b7f09473d3b516a8f9e953f046b6fa70a3c49e0207",
+  "extent": 43
+ },
+ "match": false,
+ "error": "unresolved symbol '___ptlocinfo' at section+0xA",
+ "first_diff_offset": null
+}

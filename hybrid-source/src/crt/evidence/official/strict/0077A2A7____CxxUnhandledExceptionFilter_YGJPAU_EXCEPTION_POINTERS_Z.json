@@ -1,0 +1,78 @@
+{
+ "address": "0x77A2A7",
+ "symbol_requested": "?__CxxUnhandledExceptionFilter@@YGJPAU_EXCEPTION_POINTERS@@@Z",
+ "original": {
+  "size": 78,
+  "sha256": "3c70914e8ac14ca55c66ee3461b174e9a9d4f2768204d4a54eee8b87f9f18918",
+  "bytes": "568b7424088b06813863736de0751c8378100375168b40143d2005931974073d210593197505e8d563ffffa12ceb810085c0741450e8771d000085c059740956ff152ceb8100eb0233c05ec20400",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_unhandld.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_unhandld.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\unhandld.obj"
+ },
+ "object_symbol": "?__CxxUnhandledExceptionFilter@@YGJPAU_EXCEPTION_POINTERS@@@Z",
+ "section": ".text",
+ "compiled": {
+  "size": 78,
+  "sha256": "d3266a57ab578a73fb3f26d9260eceb5b8961aa3d1a889b4800f7aa7df3a53a7",
+  "extent": 78,
+  "bytes": "568b7424088b06813863736de0751c8378100375168b40143d2005931974073d210593197505e8d563ffffa12ceb810085c0741450e8771d000085c059740956ff152ceb8100eb0233c05ec20400"
+ },
+ "relocated_sha256": "3c70914e8ac14ca55c66ee3461b174e9a9d4f2768204d4a54eee8b87f9f18918",
+ "relocations": [
+  {
+   "offset": "0x27",
+   "va": "0x77A2CE",
+   "type": 20,
+   "symbol": "?terminate@@YAXXZ",
+   "candidates": [
+    "0x7706A7"
+   ],
+   "chosen": "0x7706A7",
+   "expected": "0xFFFF63D5",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2C",
+   "va": "0x77A2D3",
+   "type": 6,
+   "symbol": "_pOldExceptFilter",
+   "candidates": [
+    "0x81EB2C"
+   ],
+   "chosen": "0x81EB2C",
+   "expected": "0x81EB2C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x36",
+   "va": "0x77A2DD",
+   "type": 20,
+   "symbol": "?_ValidateExecute@@YAHP6GHXZ@Z",
+   "candidates": [
+    "0x77C058"
+   ],
+   "chosen": "0x77C058",
+   "expected": "0x1D77",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x42",
+   "va": "0x77A2E9",
+   "type": 6,
+   "symbol": "_pOldExceptFilter",
+   "candidates": [
+    "0x81EB2C"
+   ],
+   "chosen": "0x81EB2C",
+   "expected": "0x81EB2C",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

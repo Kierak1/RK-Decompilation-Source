@@ -1,0 +1,150 @@
+{
+ "address": "0x76CCB0",
+ "symbol_requested": "_floor",
+ "original": {
+  "size": 289,
+  "sha256": "c9a693d1ae761af98024d2210adb89c48b3549a1f22ca90903e123451d9764d4",
+  "bytes": "833dc052a700000f842176000083ec080fae5c24048b44240425801f00003d801f0000750fd93c24668b04246683e07f6683f87f8d6424080f85f0750000eb00f30f7e442404660f2815c0187b00660f28c8660f28f8660f73d034660f7ec0660f5405f0187b00660ffad0660fd3caa900080000754c3dff0300007c7d660ff3ca3d320400007f0b660fd64c2404dd442404c3660f2eff7b24baed03000083ec108954240c8bd483c2148954240889542404891424e8e371000083c410dd442404c3f30f7e442404660ff3ca660f28d8660fc2c1013dff0b00007c213d320c00007fb0660f5405b0187b00f20f5cc8660fd64c2404dd442404c3d9eec3660fc21de0187b0001660f561de0187b00660f541dd0187b00660fd65c2404dd442404c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_floor_pentium4.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_floor_pentium4.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\floor_pentium4.obj"
+ },
+ "object_symbol": "_floor",
+ "section": ".text",
+ "compiled": {
+  "size": 289,
+  "sha256": "66e95b3654488a43037cc222b33fbea8ad15cbf9d74a3f998d8e83e38349619b",
+  "extent": 289,
+  "bytes": "833dc052a700000f842176000083ec080fae5c24048b44240425801f00003d801f0000750fd93c24668b04246683e07f6683f87f8d6424080f85f0750000eb00f30f7e442404660f2815c0187b00660f28c8660f28f8660f73d034660f7ec0660f5405f0187b00660ffad0660fd3caa900080000754c3dff0300007c7d660ff3ca3d320400007f0b660fd64c2404dd442404c3660f2eff7b24baed03000083ec108954240c8bd483c2148954240889542404891424e8e371000083c410dd442404c3f30f7e442404660ff3ca660f28d8660fc2c1013dff0b00007c213d320c00007fb0660f5405b0187b00f20f5cc8660fd64c2404dd442404c3d9eec3660fc21de0187b0001660f561de0187b00660f541dd0187b00660fd65c2404dd442404c3"
+ },
+ "relocated_sha256": "c9a693d1ae761af98024d2210adb89c48b3549a1f22ca90903e123451d9764d4",
+ "relocations": [
+  {
+   "offset": "0x2",
+   "va": "0x76CCB2",
+   "type": 6,
+   "symbol": "___use_sse2_mathfcns",
+   "candidates": [
+    "0xA752C0"
+   ],
+   "chosen": "0xA752C0",
+   "expected": "0xA752C0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x9",
+   "va": "0x76CCB9",
+   "type": 20,
+   "symbol": "__floor_default",
+   "candidates": [
+    "0x7742DE"
+   ],
+   "chosen": "0x7742DE",
+   "expected": "0x7621",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x3A",
+   "va": "0x76CCEA",
+   "type": 20,
+   "symbol": "__floor_default",
+   "candidates": [
+    "0x7742DE"
+   ],
+   "chosen": "0x7742DE",
+   "expected": "0x75F0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x4A",
+   "va": "0x76CCFA",
+   "type": 6,
+   "symbol": "_Bns",
+   "candidates": [
+    "0x7B18C0"
+   ],
+   "chosen": "0x7B18C0",
+   "expected": "0x7B18C0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x63",
+   "va": "0x76CD13",
+   "type": 6,
+   "symbol": "_S",
+   "candidates": [
+    "0x7B18F0"
+   ],
+   "chosen": "0x7B18F0",
+   "expected": "0x7B18F0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xB6",
+   "va": "0x76CD66",
+   "type": 20,
+   "symbol": "___libm_error_support",
+   "candidates": [
+    "0x773F4D"
+   ],
+   "chosen": "0x773F4D",
+   "expected": "0x71E3",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xE7",
+   "va": "0x76CD97",
+   "type": 6,
+   "symbol": "_One",
+   "candidates": [
+    "0x7B18B0"
+   ],
+   "chosen": "0x7B18B0",
+   "expected": "0x7B18B0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x101",
+   "va": "0x76CDB1",
+   "type": 6,
+   "symbol": "_NegZero",
+   "candidates": [
+    "0x7B18E0"
+   ],
+   "chosen": "0x7B18E0",
+   "expected": "0x7B18E0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x10A",
+   "va": "0x76CDBA",
+   "type": 6,
+   "symbol": "_NegZero",
+   "candidates": [
+    "0x7B18E0"
+   ],
+   "chosen": "0x7B18E0",
+   "expected": "0x7B18E0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x112",
+   "va": "0x76CDC2",
+   "type": 6,
+   "symbol": "_NegOne",
+   "candidates": [
+    "0x7B18D0"
+   ],
+   "chosen": "0x7B18D0",
+   "expected": "0x7B18D0",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

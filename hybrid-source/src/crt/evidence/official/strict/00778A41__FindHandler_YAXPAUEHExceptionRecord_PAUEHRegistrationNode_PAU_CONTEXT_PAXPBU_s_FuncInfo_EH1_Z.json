@@ -1,0 +1,186 @@
+{
+ "address": "0x778A41",
+ "symbol_requested": "?FindHandler@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@EH1@Z",
+ "original": {
+  "size": 516,
+  "sha256": "cc91c8e2b94c109cb6052d930eeae13cb59fc99b14f8bbb86911943f146ed33d",
+  "bytes": "558bec83ec248b450c8b400883f8ffc645ff008945e47c088b4d183b41047c05e8767cffff538b5d08813b63736de056570f85a2010000837b1003bf200593190f85870000008b43143bc774073d210593197579837b1c007573e84699ffff83787c000f8468010000e83799ffff8b707c897508e82c99ffff8b80800000006a0156894510c645ff01e85135000085c059597505e8027cffff813e63736de00f85310100008b450883781003751c8b40143bc774073d21059319750e8b450883781c007505e8d17bffff8b5d08813b63736de00f8500010000837b10030f85f60000008b43143bc7740b3d210593190f85e40000008b75e48d45e0508d45f45056ff7520ff7518e8936affff8b4df483c4143b4de08945f80f83a3000000eb038b75e439300f8f810000003b70047f7c8b480c85c98b7010894de87e6f8b4b1c8b490c8d51048b0985c98955f0894dec7e248b45f08b38ff731c897ddce89af8ffff85c059751dff4dec8345f0043945ec7fdf8b45f8ff4de883c610837de8007fbbeb28ff75248b7df8ff75208b4ddcff7518ff7514ff7510538bde8b750ce837fdffff8b5d0883c4188bc7ff45f48b4df483c0143b4de08945f80f825fffffff807d1c00740a6a0153e868f9ffff59595f5e5bc9c38b5d08807d1c007520ff7524ff7520ff75e4ff7518ff7514ff7510ff750c53e848fdffff83c420ebd2e9627affff",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_frame.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_frame.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\frame.obj"
+ },
+ "object_symbol": "?FindHandler@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@EH1@Z",
+ "section": ".text",
+ "compiled": {
+  "size": 516,
+  "sha256": "cb920aa74efee052abed7d83f9a25b4c4d0665c5b2b0d838dc35178981f7ab70",
+  "extent": 516,
+  "bytes": "558bec83ec248b450c8b400883f8ffc645ff008945e47c088b4d183b41047c05e8767cffff538b5d08813b63736de056570f85a2010000837b1003bf200593190f85870000008b43143bc774073d210593197579837b1c007573e84699ffff83787c000f8468010000e83799ffff8b707c897508e82c99ffff8b80800000006a0156894510c645ff01e85135000085c059597505e8027cffff813e63736de00f85310100008b450883781003751c8b40143bc774073d21059319750e8b450883781c007505e8d17bffff8b5d08813b63736de00f8500010000837b10030f85f60000008b43143bc7740b3d210593190f85e40000008b75e48d45e0508d45f45056ff7520ff7518e8936affff8b4df483c4143b4de08945f80f83a3000000eb038b75e439300f8f810000003b70047f7c8b480c85c98b7010894de87e6f8b4b1c8b490c8d51048b0985c98955f0894dec7e248b45f08b38ff731c897ddce89af8ffff85c059751dff4dec8345f0043945ec7fdf8b45f8ff4de883c610837de8007fbbeb28ff75248b7df8ff75208b4ddcff7518ff7514ff7510538bde8b750ce837fdffff8b5d0883c4188bc7ff45f48b4df483c0143b4de08945f80f825fffffff807d1c00740a6a0153e868f9ffff59595f5e5bc9c38b5d08807d1c007520ff7524ff7520ff75e4ff7518ff7514ff7510ff750c53e848fdffff83c420ebd2e9627affff"
+ },
+ "relocated_sha256": "cc91c8e2b94c109cb6052d930eeae13cb59fc99b14f8bbb86911943f146ed33d",
+ "relocations": [
+  {
+   "offset": "0x21",
+   "va": "0x778A62",
+   "type": 20,
+   "symbol": "?_inconsistency@@YAXXZ",
+   "candidates": [
+    "0x7706DC"
+   ],
+   "chosen": "0x7706DC",
+   "expected": "0xFFFF7C76",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x5B",
+   "va": "0x778A9C",
+   "type": 20,
+   "symbol": "__getptd",
+   "candidates": [
+    "0x7723E6"
+   ],
+   "chosen": "0x7723E6",
+   "expected": "0xFFFF9946",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x6A",
+   "va": "0x778AAB",
+   "type": 20,
+   "symbol": "__getptd",
+   "candidates": [
+    "0x7723E6"
+   ],
+   "chosen": "0x7723E6",
+   "expected": "0xFFFF9937",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x75",
+   "va": "0x778AB6",
+   "type": 20,
+   "symbol": "__getptd",
+   "candidates": [
+    "0x7723E6"
+   ],
+   "chosen": "0x7723E6",
+   "expected": "0xFFFF992C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8A",
+   "va": "0x778ACB",
+   "type": 20,
+   "symbol": "?_ValidateRead@@YAHPBXI@Z",
+   "candidates": [
+    "0x77C020"
+   ],
+   "chosen": "0x77C020",
+   "expected": "0x3551",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x95",
+   "va": "0x778AD6",
+   "type": 20,
+   "symbol": "?_inconsistency@@YAXXZ",
+   "candidates": [
+    "0x7706DC"
+   ],
+   "chosen": "0x7706DC",
+   "expected": "0xFFFF7C02",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xC6",
+   "va": "0x778B07",
+   "type": 20,
+   "symbol": "?_inconsistency@@YAXXZ",
+   "candidates": [
+    "0x7706DC"
+   ],
+   "chosen": "0x7706DC",
+   "expected": "0xFFFF7BD1",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x108",
+   "va": "0x778B49",
+   "type": 20,
+   "symbol": "?_GetRangeOfTrysToCheck@@YAPBU_s_TryBlockMapEntry@@PBU_s_FuncInfo@@HHPAI1@Z",
+   "candidates": [
+    "0x76F5E0"
+   ],
+   "chosen": "0x76F5E0",
+   "expected": "0xFFFF6A93",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x15E",
+   "va": "0x778B9F",
+   "type": 20,
+   "symbol": "?TypeMatch@@YAHPBU_s_HandlerType@@PBU_s_CatchableType@@PBU_s_ThrowInfo@@@Z",
+   "candidates": [
+    "0x77843D"
+   ],
+   "chosen": "0x77843D",
+   "expected": "0xFFFFF89A",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1A0",
+   "va": "0x778BE1",
+   "type": 20,
+   "symbol": "?CatchIt@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@PBU_s_HandlerType@@PBU_s_CatchableType@@PBU_s_TryBlockMapEntry@@H1E@Z",
+   "candidates": [
+    "0x77891C"
+   ],
+   "chosen": "0x77891C",
+   "expected": "0xFFFFFD37",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1CB",
+   "va": "0x778C0C",
+   "type": 20,
+   "symbol": "___DestructExceptionObject",
+   "candidates": [
+    "0x778578"
+   ],
+   "chosen": "0x778578",
+   "expected": "0xFFFFF968",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1F6",
+   "va": "0x778C37",
+   "type": 20,
+   "symbol": "?FindHandlerForForeignException@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@HH1@Z",
+   "candidates": [
+    "0x778983"
+   ],
+   "chosen": "0x778983",
+   "expected": "0xFFFFFD48",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x200",
+   "va": "0x778C41",
+   "type": 20,
+   "symbol": "?terminate@@YAXXZ",
+   "candidates": [
+    "0x7706A7"
+   ],
+   "chosen": "0x7706A7",
+   "expected": "0xFFFF7A62",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

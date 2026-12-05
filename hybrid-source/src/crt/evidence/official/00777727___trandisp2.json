@@ -1,0 +1,42 @@
+{
+ "address": "0x777727",
+ "symbol_requested": "__trandisp2",
+ "original": {
+  "size": 140,
+  "sha256": "1451a9c8fbbd1e87bc3c745a3281e6efa526ddb6a2b280f2d34ddc99df50b372",
+  "bytes": "807a0e057511668b9d5cffffff80cf0280e7feb33feb0466bb3f1366899d5effffffd9ad5effffffbbec838000d9e589956cffffff9bddbd60ffffffc68570ffffff00d9c98a8d61ffffffd9e59bddbd60ffffffd9c98aad61ffffffd0e5d0fdd0c58ac5240fd78ae0d0e1d0f9d0c18ac1240fd7d0e4d0e40ac40fbec081e1040400008bda03d883c310ff23",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_87disp.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_87disp.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\87disp.obj"
+ },
+ "object_symbol": "__trandisp2",
+ "section": ".text",
+ "compiled": {
+  "size": 140,
+  "sha256": "2a329b24137a38142667ccff33ad26a86c956d6e68f19c5d5f2126e823e58196",
+  "extent": 140,
+  "bytes": "807a0e057511668b9d5cffffff80cf0280e7feb33feb0466bb3f1366899d5effffffd9ad5effffffbbec838000d9e589956cffffff9bddbd60ffffffc68570ffffff00d9c98a8d61ffffffd9e59bddbd60ffffffd9c98aad61ffffffd0e5d0fdd0c58ac5240fd78ae0d0e1d0f9d0c18ac1240fd7d0e4d0e40ac40fbec081e1040400008bda03d883c310ff23"
+ },
+ "relocated_sha256": "1451a9c8fbbd1e87bc3c745a3281e6efa526ddb6a2b280f2d34ddc99df50b372",
+ "relocations": [
+  {
+   "offset": "0x29",
+   "va": "0x777750",
+   "type": 6,
+   "symbol": "XAMtoTagTab",
+   "candidates": [
+    "0x8083EC"
+   ],
+   "chosen": "0x8083EC",
+   "expected": "0x8083EC",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

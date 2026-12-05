@@ -1,0 +1,115 @@
+{
+ "address": "0x76BDD4",
+ "symbol_requested": "??1type_info@@UAE@XZ",
+ "original": {
+  "size": 70,
+  "sha256": "2c5bf99937af3a9f8fdbc7a9d1dc82b1a81ba2efe5603b80043a2411a1e2ef85",
+  "bytes": "6a086810187b00e82c4900008bf1c7060c187b006a0ee8cc4c0000598365fc008b760485f6740756e85f00000059834dfcffe806000000e837490000c36a0ee8ee4b000059c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_typinfo.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_typinfo.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\typinfo.obj"
+ },
+ "object_symbol": "??1type_info@@UAE@XZ",
+ "section": ".text",
+ "compiled": {
+  "size": 70,
+  "sha256": "7eede5412c7a18099ffc602c465f81d33873fc10b09d9b1e8f66501bfdddeec6",
+  "extent": 70,
+  "bytes": "6a086810187b00e82c4900008bf1c7060c187b006a0ee8cc4c0000598365fc008b760485f6740756e85f00000059834dfcffe806000000e837490000c36a0ee8ee4b000059c3"
+ },
+ "relocated_sha256": "2c5bf99937af3a9f8fdbc7a9d1dc82b1a81ba2efe5603b80043a2411a1e2ef85",
+ "relocations": [
+  {
+   "offset": "0x3",
+   "va": "0x76BDD7",
+   "type": 6,
+   "symbol": "$T19215",
+   "candidates": [
+    "0x7B1810"
+   ],
+   "chosen": "0x7B1810",
+   "expected": "0x7B1810",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8",
+   "va": "0x76BDDC",
+   "type": 20,
+   "symbol": "__SEH_prolog",
+   "candidates": [
+    "0x77070C"
+   ],
+   "chosen": "0x77070C",
+   "expected": "0x492C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x10",
+   "va": "0x76BDE4",
+   "type": 6,
+   "symbol": "??_7type_info@@6B@",
+   "candidates": [
+    "0x7B180C"
+   ],
+   "chosen": "0x7B180C",
+   "expected": "0x7B180C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x17",
+   "va": "0x76BDEB",
+   "type": 20,
+   "symbol": "__lock",
+   "candidates": [
+    "0x770ABB"
+   ],
+   "chosen": "0x770ABB",
+   "expected": "0x4CCC",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x29",
+   "va": "0x76BDFD",
+   "type": 20,
+   "symbol": "_free",
+   "candidates": [
+    "0x76B9B9",
+    "0x76BE60"
+   ],
+   "chosen": "0x76BE60",
+   "expected": "0x5F",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x38",
+   "va": "0x76BE0C",
+   "type": 20,
+   "symbol": "__SEH_epilog",
+   "candidates": [
+    "0x770747"
+   ],
+   "chosen": "0x770747",
+   "expected": "0x4937",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x40",
+   "va": "0x76BE14",
+   "type": 20,
+   "symbol": "__unlock",
+   "candidates": [
+    "0x770A06"
+   ],
+   "chosen": "0x770A06",
+   "expected": "0x4BEE",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

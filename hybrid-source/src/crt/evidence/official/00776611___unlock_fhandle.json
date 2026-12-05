@@ -1,0 +1,27 @@
+{
+ "address": "0x776611",
+ "symbol_requested": "__unlock_fhandle",
+ "original": {
+  "size": 34,
+  "sha256": "d2c723a2eb8efb07bc29154eb98e71aef7de84a9b264dfb225ccaaf96721b25e",
+  "bytes": "8b4424048bc883e01fc1f9058b0c8dc051a7008d04c08d44810c50ff1570a27a00c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_osfinfo.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_osfinfo.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\osfinfo.obj"
+ },
+ "object_symbol": "__unlock_fhandle",
+ "section": ".text",
+ "compiled": {
+  "size": 34,
+  "sha256": "44de24b15d406c047f4f45ad5a1c27b60a938c7de36501e33fe860e6afef4ad7",
+  "extent": 34
+ },
+ "match": false,
+ "error": "unresolved symbol '___pioinfo' at section+0xF",
+ "first_diff_offset": null
+}

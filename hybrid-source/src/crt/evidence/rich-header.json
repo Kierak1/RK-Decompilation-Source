@@ -1,0 +1,160 @@
+{
+ "image": "original/RK.exe",
+ "sha256": "c6176fd251b6bec63101c3d7856835d35f0ee6fe01b8ba28087a9eac84ebe41f",
+ "dans_offset": "0x80",
+ "rich_offset": "0x120",
+ "xor_key": "0x93DA8492",
+ "entries": [
+  {
+   "compid": "0x000A20FF",
+   "prodid": "0x000A",
+   "product": "prodidUtc12_C",
+   "family": "VC6 C compiler",
+   "build": 8447,
+   "count": 4
+  },
+  {
+   "compid": "0x00690813",
+   "prodid": "0x0069",
+   "product": "prodidAliasObj710",
+   "family": "VC7.1 alias object",
+   "build": 2067,
+   "count": 9
+  },
+  {
+   "compid": "0x000F0C05",
+   "prodid": "0x000F",
+   "product": "prodidMasm710",
+   "family": "VC7.1 assembler (MASM 7.10)",
+   "build": 3077,
+   "count": 50
+  },
+  {
+   "compid": "0x00600C05",
+   "prodid": "0x0060",
+   "product": "prodidUtc1310_CPP",
+   "family": "VC7.1 C++ compiler",
+   "build": 3077,
+   "count": 20
+  },
+  {
+   "compid": "0x005F0883",
+   "prodid": "0x005F",
+   "product": "prodidUtc1310_C",
+   "family": "VC7.1 C compiler",
+   "build": 2179,
+   "count": 3
+  },
+  {
+   "compid": "0x005D0813",
+   "prodid": "0x005D",
+   "product": "prodidImplib710",
+   "family": "VC7.1 import library manager",
+   "build": 2067,
+   "count": 2
+  },
+  {
+   "compid": "0x005F0C05",
+   "prodid": "0x005F",
+   "product": "prodidUtc1310_C",
+   "family": "VC7.1 C compiler",
+   "build": 3077,
+   "count": 188
+  },
+  {
+   "compid": "0x000A1FE8",
+   "prodid": "0x000A",
+   "product": "prodidUtc12_C",
+   "family": "VC6 C compiler",
+   "build": 8168,
+   "count": 22
+  },
+  {
+   "compid": "0x001220FC",
+   "prodid": "0x0012",
+   "product": "prodidMasm614",
+   "family": "MASM 6.14",
+   "build": 8444,
+   "count": 1
+  },
+  {
+   "compid": "0x001D23DA",
+   "prodid": "0x001D",
+   "product": "prodidUtc13_CPP",
+   "family": "VC7.0 C++ compiler",
+   "build": 9178,
+   "count": 77
+  },
+  {
+   "compid": "0x00000000",
+   "prodid": "0x0000",
+   "product": "prodidUnknown",
+   "family": "unknown/newer",
+   "build": 0,
+   "count": 8
+  },
+  {
+   "compid": "0x001923FA",
+   "prodid": "0x0019",
+   "product": "prodidImplib700",
+   "family": "VC7.0 import library manager",
+   "build": 9210,
+   "count": 4
+  },
+  {
+   "compid": "0x001C23DA",
+   "prodid": "0x001C",
+   "product": "prodidUtc13_C",
+   "family": "VC7.0 C compiler",
+   "build": 9178,
+   "count": 2
+  },
+  {
+   "compid": "0x005D0883",
+   "prodid": "0x005D",
+   "product": "prodidImplib710",
+   "family": "VC7.1 import library manager",
+   "build": 2179,
+   "count": 21
+  },
+  {
+   "compid": "0x00010000",
+   "prodid": "0x0001",
+   "product": "prodidImport0",
+   "family": "unknown/newer",
+   "build": 0,
+   "count": 334
+  },
+  {
+   "compid": "0x00640C05",
+   "prodid": "0x0064",
+   "product": "prodidUtc1310_LTCG_CPP",
+   "family": "VC7.1 LTCG C++ compiler",
+   "build": 3077,
+   "count": 450
+  },
+  {
+   "compid": "0x005E0BEC",
+   "prodid": "0x005E",
+   "product": "prodidCvtres710",
+   "family": "VC7.1 resource converter",
+   "build": 3052,
+   "count": 1
+  },
+  {
+   "compid": "0x005A0C05",
+   "prodid": "0x005A",
+   "product": "prodidLinker710",
+   "family": "VC7.1 linker",
+   "build": 3077,
+   "count": 1
+  }
+ ],
+ "notes": [
+  "The Rich header is the linker's bill of materials: every @comp.id seen in a linked object.",
+  "Main CRT/STL objects used by the 309 verified functions: 0x005F0C05 (C), 0x00600C05 (C++), 0x000F0C05 (MASM 7.10), all build 3077.",
+  "Presence of VC6 (Utc12_C 0x0A, builds 8447/8168) and VC7.0 (Utc13 0x1C/0x1D build 9178, Implib700 0x19 build 9210) compids shows prebuilt third-party static libraries compiled by older MSVC were linked; it does not indicate ConcRT.",
+  "0x001C23DA / 0x001D23DA / 0x001923FA / 0x000A20FF / 0x000A1FE8 were not found in 1,318 installed .lib files (VC7.1 toolkit, DirectX SDK June 2010, VS2022, Windows Kits 8.1/10); their producing libraries are not on this machine."
+ ],
+ "prodids_source": "https://github.com/kirschju/richheader/blob/master/prodids.py"
+}

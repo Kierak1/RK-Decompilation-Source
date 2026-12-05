@@ -1,0 +1,78 @@
+{
+ "address": "0x77D104",
+ "symbol_requested": "___add_12",
+ "original": {
+  "size": 94,
+  "sha256": "030db63175797538237224cc3e40c4f096609dad22b499b67e3bce650f5b8789",
+  "bytes": "568b742408578b7c241056ff37ff36e8cbffffff83c40c85c074178d4604506a01ff30e8b7ffffff83c40c85c07403ff46088d460450ff7704ff30e89fffffff83c40c85c07403ff46088d460850ff7708ff30e887ffffff83c40c5f5ec3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_mantold.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_mantold.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\mantold.obj"
+ },
+ "object_symbol": "___add_12",
+ "section": ".text",
+ "compiled": {
+  "size": 94,
+  "sha256": "bb4c143e0e4f3d28dae53f1591db902a3150c8ee8589b5d4253e37ee486d1cd3",
+  "extent": 94,
+  "bytes": "568b742408578b7c241056ff37ff36e8cbffffff83c40c85c074178d4604506a01ff30e8b7ffffff83c40c85c07403ff46088d460450ff7704ff30e89fffffff83c40c85c07403ff46088d460850ff7708ff30e887ffffff83c40c5f5ec3"
+ },
+ "relocated_sha256": "030db63175797538237224cc3e40c4f096609dad22b499b67e3bce650f5b8789",
+ "relocations": [
+  {
+   "offset": "0x10",
+   "va": "0x77D114",
+   "type": 20,
+   "symbol": "___addl",
+   "candidates": [
+    "0x77D0E3"
+   ],
+   "chosen": "0x77D0E3",
+   "expected": "0xFFFFFFCB",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x24",
+   "va": "0x77D128",
+   "type": 20,
+   "symbol": "___addl",
+   "candidates": [
+    "0x77D0E3"
+   ],
+   "chosen": "0x77D0E3",
+   "expected": "0xFFFFFFB7",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x3C",
+   "va": "0x77D140",
+   "type": 20,
+   "symbol": "___addl",
+   "candidates": [
+    "0x77D0E3"
+   ],
+   "chosen": "0x77D0E3",
+   "expected": "0xFFFFFF9F",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x54",
+   "va": "0x77D158",
+   "type": 20,
+   "symbol": "___addl",
+   "candidates": [
+    "0x77D0E3"
+   ],
+   "chosen": "0x77D0E3",
+   "expected": "0xFFFFFF87",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

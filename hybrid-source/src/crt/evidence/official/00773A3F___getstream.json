@@ -1,0 +1,27 @@
+{
+ "address": "0x773A3F",
+ "symbol_requested": "__getstream",
+ "original": {
+  "size": 290,
+  "sha256": "bbc996f2232918c079dc78c9c80738b44b42405cca05323b7543fa7b2e1f469b",
+  "bytes": "6a1068e81c7b00e8c1ccffff33db33ff897de46a01e862d0ffff59895dfc33f68975e03b350063a7000f8dc0000000a1f052a7008b04b03bc37450f6400c83754383fe027e1783fe147d128d461050e888cfffff5985c00f8492000000a1f052a700ff34b056e8cb97ffff5959a1f052a7008b04b0f6400c83740c5056e80698ffff595946eb998bf8eb61c1e6026a38e81a9effff598b0df052a70089040ea1f052a7008b04063bc3744468a00f000083c02050e86e6a0000595985c0a1f052a7007513ff3406e85583ffff59a1f052a700891c06eb188b040683c02050ff1564a27a00a1f052a7008b3c06897de43bfb7412895f04895f0c895f08891f895f1c834f10ff834dfcffe80b0000008bc7e8f3cbffffc38b7de46a01e8a7ceffff59c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_stream.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_stream.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\stream.obj"
+ },
+ "object_symbol": "__getstream",
+ "section": ".text",
+ "compiled": {
+  "size": 290,
+  "sha256": "15cd12d0109e22ed2d3e32f0e73309ba2514fd5644934e68e3d95d360046bc19",
+  "extent": 290
+ },
+ "match": false,
+ "error": "unresolved symbol '__nstream' at section+0x25",
+ "first_diff_offset": null
+}

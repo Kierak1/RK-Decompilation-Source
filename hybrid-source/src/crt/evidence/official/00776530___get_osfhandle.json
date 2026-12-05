@@ -1,0 +1,27 @@
+{
+ "address": "0x776530",
+ "symbol_requested": "__get_osfhandle",
+ "original": {
+  "size": 65,
+  "sha256": "bd608c67801745b8215c16cb5825424a2206a26258d01947f85f4a017c590450",
+  "bytes": "8b4424043b05a051a700731e8bc883e01fc1f9058b0c8dc051a7008d04c08d0481f640040174038b00c3e85bd4ffffc70009000000e859d4ffff83200083c8ffc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_osfinfo.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_osfinfo.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\osfinfo.obj"
+ },
+ "object_symbol": "__get_osfhandle",
+ "section": ".text",
+ "compiled": {
+  "size": 65,
+  "sha256": "6bbc0b1f9b0a79599c5f786c21f109206fb6d2494a08b463686a8b79825da93f",
+  "extent": 65
+ },
+ "match": false,
+ "error": "unresolved symbol '__nhandle' at section+0x6",
+ "first_diff_offset": null
+}

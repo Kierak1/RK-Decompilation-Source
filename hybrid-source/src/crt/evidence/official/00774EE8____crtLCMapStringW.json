@@ -1,0 +1,27 @@
+{
+ "address": "0x774EE8",
+ "symbol_requested": "___crtLCMapStringW",
+ "original": {
+  "size": 601,
+  "sha256": "6fa3923c715be1dd9dd091522b1e3157086a438b58938f50ebb48d75b44145a0",
+  "bytes": "6a246850237b00e818b8ffff33db33ff47391da4e8810075355353576840167b00680001000053ff15f8a17a0085c07408893da4e88100eb15ff1568a27a0083f878750ac705a4e8810002000000395d147e1d8b4d148b451049663918740940403bcb75f483c9ff83c8ff2bc1014514a1a4e881003bc7751dff751cff7518ff7514ff7510ff750cff7508ff15f8a17a00e9ba01000083f80274043bc37554895ddc895dd4895dd8395d087508a1ecea8100894508395d207508a1fcea8100894520ff7508e8d357000059394520740883f8ff740389452053535353ff7514ff751053ff7520ff15e0a07a008945e03bc3750733c0e956010000895dfc83c00383e0fce840a3ffff8965e88bc48945e4834dfcffeb1833c040c38b65e8e86712000033db895de4834dfcff33ff47395de47513ff75e0e8cb88ffff598945e43bc374b0897dd45353ff75e0ff75e4ff7514ff751053ff7520ff15e0a07a0085c00f84ca0000005353ff75e0ff75e4ff750cff7508ff15f4a17a008bf08975d03bf30f84a9000000897dfc83c00383e0fce8b3a2ffff8965e88bfc897dcc834dfcffeb1733c040c38b65e8e8da11000033db33ff834dfcff8b75d03bfb751456e84288ffff598bf83bfb7468c745d8010000005657ff75e0ff75e4ff750cff7508ff15f4a17a0085c07449f6450d04741f8975dc395d1c743b39751c7d038b751c5657ff7518e85e77ffff83c40ceb24395d1c75045353eb06ff751cff751856576a01ff7520ff1538a27a008945dceb038b7dcc395dd8740757e83a6dffff59395dd47409ff75e4e82c6dffff598b45dc8d65c0e807b6ffffc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_w_map.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_w_map.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\w_map.obj"
+ },
+ "object_symbol": "___crtLCMapStringW",
+ "section": ".text",
+ "compiled": {
+  "size": 601,
+  "sha256": "94879e7682cc88b8c80d70bcd2759e37592b811359ab41c7447f3721f4f91243",
+  "extent": 601
+ },
+ "match": false,
+ "error": "unresolved symbol '?f_use@?1??__crtLCMapStringW@@9@9' at section+0x13",
+ "first_diff_offset": null
+}

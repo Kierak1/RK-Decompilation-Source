@@ -1,0 +1,27 @@
+{
+ "address": "0x7760FF",
+ "symbol_requested": "_gmtime",
+ "original": {
+  "size": 263,
+  "sha256": "5c53e82ad29d7b67bfcd440fba433a244fb2498e978ba413b17c9f7a2ab6a18f",
+  "bytes": "8b44240453568b305733dbe8d7c2ffff85f68bf87d0733c0e9e6000000837f440075146a24e8c577ffff85c059894744b980e9810074038b4f448bc699bf801f8607f7ff8bd069d280e079f803f28d148546000000b88033e1013bf07c1b2bf0423bf07c142bf0b80085e201423bf07c05422bf0eb0333db438bc689511499bf80510100f7ffbf9487800089411c69c080aefeff03f085db7505bfc88780008b411c33d2423947047d088bd842391c977cfa4a8951102b0497bf8051010089410c8b4424108b0099f7ff6a075f6a3c83c00499f7ff8bc6bf100e000089511899f7ff5f89410869c0f0f1ffff03f08bc699f7ff8941046bc03c2bf08361200089318bc15f5e5bc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_gmtime.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_gmtime.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\gmtime.obj"
+ },
+ "object_symbol": "_gmtime",
+ "section": ".text",
+ "compiled": {
+  "size": 263,
+  "sha256": "ebb4a58ef517ae1661effba4387b102df64296c5f53d2f0d753602de75d386d5",
+  "extent": 263
+ },
+ "match": false,
+ "error": "unresolved symbol '_tb' at section+0x31",
+ "first_diff_offset": null
+}

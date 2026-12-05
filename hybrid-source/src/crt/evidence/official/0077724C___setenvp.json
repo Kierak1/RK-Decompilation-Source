@@ -1,0 +1,27 @@
+{
+ "address": "0x77724C",
+ "symbol_requested": "__setenvp",
+ "original": {
+  "size": 199,
+  "sha256": "42144e3237c4fe49a69ec6c336f96bd863d7b4675cc2e3a20d0e4c71eb93b1ef",
+  "bytes": "5333db391d1063a70056577505e8d9dbffff8b3508e7810033ff3bf37512eb303c3d74014756e82990ffff598d7406018a063ac375ea8d04bd0400000050e85f66ffff8bf83bfb59893dd8e68100750583c8ffeb588b3508e7810055eb2a56e8f08fffff8be845803e3d59741955e82f66ffff3bc359890774375650e8a395ffff595983c70403f5381e75d2ff3508e78100e87d4bffff891d08e78100891fc7050463a7000100000033c0595d5f5e5bc3ff35d8e68100e8584bffff891dd8e6810083c8ffebe4",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_stdenvp.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_stdenvp.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\stdenvp.obj"
+ },
+ "object_symbol": "__setenvp",
+ "section": ".text",
+ "compiled": {
+  "size": 199,
+  "sha256": "f1f3df49342093f01b8865a189e6ae898594b31c929678c8596d30775c8f136a",
+  "extent": 199
+ },
+ "match": false,
+ "error": "unresolved symbol '___mbctype_initialized' at section+0x5",
+ "first_diff_offset": null
+}

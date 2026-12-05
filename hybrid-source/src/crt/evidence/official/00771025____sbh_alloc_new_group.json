@@ -1,0 +1,42 @@
+{
+ "address": "0x771025",
+ "symbol_requested": "___sbh_alloc_new_group",
+ "original": {
+  "size": 262,
+  "sha256": "8abbbe97d902e2f193c59d7848db78ac0ac985031aa0a1d62155e88f60ff96ad",
+  "bytes": "558bec51518b4d088b410853568b71105733dbeb03d1e04385c07df98bc369c0040200008d8430440100006a3f8945f85a89400889400483c0084a75f46a048bfb6800100000c1e70f03790c680080000057ff15aca07a0085c0750883c8ffe99d0000008d97007000003bfa8955fc77438bca2bcfc1e90c8d4710418348f8ff8388ec0f0000ff8d90fc0f000089108d90fcefffffc740fcf00f0000895004c780e80f0000f00f000005001000004975cb8b55fc8b45f805f80100008d4f0c8948048941088d4a0c89480889410483649e440033ff4789bc9ec40000008a46438ac8fec184c08b4508884e437503097804ba000000808bcbd3eaf7d22150088bc35f5e5bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sbheap.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sbheap.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\sbheap.obj"
+ },
+ "object_symbol": "___sbh_alloc_new_group",
+ "section": ".text",
+ "compiled": {
+  "size": 262,
+  "sha256": "7d22d8e93367a5a7901d4cd1fc724fef6d657c23b059af985071cc338485cdf2",
+  "extent": 262,
+  "bytes": "558bec51518b4d088b410853568b71105733dbeb03d1e04385c07df98bc369c0040200008d8430440100006a3f8945f85a89400889400483c0084a75f46a048bfb6800100000c1e70f03790c680080000057ff15aca07a0085c0750883c8ffe99d0000008d97007000003bfa8955fc77438bca2bcfc1e90c8d4710418348f8ff8388ec0f0000ff8d90fc0f000089108d90fcefffffc740fcf00f0000895004c780e80f0000f00f000005001000004975cb8b55fc8b45f805f80100008d4f0c8948048941088d4a0c89480889410483649e440033ff4789bc9ec40000008a46438ac8fec184c08b4508884e437503097804ba000000808bcbd3eaf7d22150088bc35f5e5bc9c3"
+ },
+ "relocated_sha256": "8abbbe97d902e2f193c59d7848db78ac0ac985031aa0a1d62155e88f60ff96ad",
+ "relocations": [
+  {
+   "offset": "0x54",
+   "va": "0x771079",
+   "type": 6,
+   "symbol": "__imp__VirtualAlloc@16",
+   "candidates": [
+    "0x7AA0AC"
+   ],
+   "chosen": "0x7AA0AC",
+   "expected": "0x7AA0AC",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

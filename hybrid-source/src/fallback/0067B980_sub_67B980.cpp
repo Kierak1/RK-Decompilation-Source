@@ -1,0 +1,75 @@
+// Fallback naked assembly for 0x0067B980 (sub_67B980).
+#include <eh.h>
+
+extern "C" int SEH_797450;
+extern "C" void sub_599A30();
+extern "C" void sub_61D370();
+extern "C" void sub_67B830();
+
+extern "C" __declspec(naked) void sub_67B980()
+{
+    __asm
+    {
+        push ebp
+        mov ebp, esp
+        push 0FFFFFFFFh
+        push offset SEH_797450
+        mov eax, dword ptr fs:[0]
+        push eax
+        mov dword ptr fs:[0], esp
+        sub esp, 8
+        push ebx
+        push esi
+        push edi
+        mov edi, dword ptr [ebp+10h]
+        mov dword ptr [ebp-4h], 0
+        mov ebx, dword ptr [ebp+0Ch]
+        mov dword ptr [ebp-10h], esp
+        mov dword ptr [ebp-14h], edi
+        L67B9B1:
+        cmp edi, dword ptr [ebp+14h]
+        jz L67BA0F
+        mov eax, dword ptr [ebx+4]
+        push eax
+        lea esi, [edi+8]
+        push ebx
+        call sub_67B830
+        mov edx, dword ptr [ebp+8h]
+        mov ecx, 1
+        mov esi, eax
+        call sub_61D370
+        mov dword ptr [ebx+4], esi
+        mov ecx, dword ptr [esi+4]
+        mov dword ptr [ecx], esi
+        mov edi, dword ptr [edi]
+        mov dword ptr [ebp+10h], edi
+        jmp L67B9B1
+        mov ebx, dword ptr [ebp-14h]
+        cmp ebx, dword ptr [ebp+10h]
+        jz L67BA06
+        mov esi, dword ptr [ebp+8h]
+        align 16
+        L67B9F0:
+        mov edx, dword ptr [ebp+0Ch]
+        mov eax, dword ptr [edx+4]
+        push eax
+        lea edi, [ebp+8h]
+        call sub_599A30
+        mov ebx, dword ptr [ebx]
+        cmp ebx, dword ptr [ebp+10h]
+        jnz L67B9F0
+        L67BA06:
+        push 0
+        push 0
+        call _CxxThrowException
+        L67BA0F:
+        mov ecx, dword ptr [ebp-0Ch]
+        pop edi
+        pop esi
+        mov dword ptr fs:[0], ecx
+        pop ebx
+        mov esp, ebp
+        pop ebp
+        ret 14h
+    }
+}

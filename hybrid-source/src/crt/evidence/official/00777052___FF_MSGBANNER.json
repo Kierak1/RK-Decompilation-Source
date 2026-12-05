@@ -1,0 +1,27 @@
+{
+ "address": "0x777052",
+ "symbol_requested": "__FF_MSGBANNER",
+ "original": {
+  "size": 57,
+  "sha256": "ed7e2e33458ceebc0870d4fb403e493a4ea5345283244483ec7441f93c605f2d",
+  "bytes": "a110e7810083f801740d85c0752a833d047c800001752168fc000000e868feffffa1a4e9810085c0597402ffd068ff000000e852feffff59c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crt0msg.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crt0msg.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\crt0msg.obj"
+ },
+ "object_symbol": "__FF_MSGBANNER",
+ "section": ".text",
+ "compiled": {
+  "size": 57,
+  "sha256": "b0d5d716b5b7dbc999f7d07a5281f3bed5019bf7169c7d0fdd454b1ca866e9d5",
+  "extent": 57
+ },
+ "match": false,
+ "error": "unresolved symbol '___error_mode' at section+0x1",
+ "first_diff_offset": null
+}

@@ -1,0 +1,27 @@
+{
+ "address": "0x76CB39",
+ "symbol_requested": "__cinit",
+ "original": {
+  "size": 106,
+  "sha256": "5d16e9ebd6b99dc0860a4dbd7ace66520184b883b883e689a3fa3d27be26660d",
+  "bytes": "a1107c800085c07407ff742404ffd0595657b908128000bf2412800033c03bcf8bf1731785c0753f8b0e85c97402ffd183c6043bf772ed85c0752c68093f7700e833f4ffffbe001080008bc6bf041280003bc759730f8b0685c07402ffd083c6043bf772f133c05f5ec3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crt0dat.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crt0dat.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\crt0dat.obj"
+ },
+ "object_symbol": "__cinit",
+ "section": ".text",
+ "compiled": {
+  "size": 106,
+  "sha256": "a41b7df27eaacc857cb964a00bdb907103ee57594200f366df5cd5f72fb5f453",
+  "extent": 106
+ },
+ "match": false,
+ "error": "unresolved symbol '__FPinit' at section+0x1",
+ "first_diff_offset": null
+}

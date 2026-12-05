@@ -1,0 +1,29 @@
+{
+ "address": "0x779010",
+ "symbol_requested": "_memset",
+ "original": {
+  "size": 96,
+  "sha256": "c3010ed152f76e82a56de41e447b89eba25ae1fdcdfcf2ded2e14b231c21d7f1",
+  "bytes": "8b54240c8b4c240485d2744f33c08a442408578bf983fa047231f7d983e103740c2bd1880783c70183e90175f68bc8c1e00803c18bc8c1e01003c18bca83e203c1e9027406f3ab85d2740a880783c70183ea0175f68b4424085fc38b442404c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_memset.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_memset.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\memset.obj"
+ },
+ "object_symbol": "_memset",
+ "section": ".text",
+ "compiled": {
+  "size": 96,
+  "sha256": "c3010ed152f76e82a56de41e447b89eba25ae1fdcdfcf2ded2e14b231c21d7f1",
+  "extent": 96,
+  "bytes": "8b54240c8b4c240485d2744f33c08a442408578bf983fa047231f7d983e103740c2bd1880783c70183e90175f68bc8c1e00803c18bc8c1e01003c18bca83e203c1e9027406f3ab85d2740a880783c70183ea0175f68b4424085fc38b442404c3"
+ },
+ "relocated_sha256": "c3010ed152f76e82a56de41e447b89eba25ae1fdcdfcf2ded2e14b231c21d7f1",
+ "relocations": [],
+ "match": true,
+ "first_diff_offset": null
+}

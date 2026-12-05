@@ -1,0 +1,27 @@
+{
+ "address": "0x791DDD",
+ "symbol_requested": "start",
+ "original": {
+  "size": 174,
+  "sha256": "39fd3d62f1b72a08d712477ee6e22a3eed7ea0c7a829489c79d285722ba73b80",
+  "bytes": "529bd93c24746d66813c247f027405e8145bfeff3d0000f03f732bd9e8d8c1d9e8d8e2dec9d9fad9f3833d14e78100000f857b5bfeffba0e0000008d0d20da8100e9785bfeff773a8b44240c8bc825ffff0f000b442408752981e100000080ddd8db2dda83800074c0d9e0ebbce8cd5afeffeb1ba9ffff0f0075f2837c24080075ebddd8db2dd0838000b801000000833d14e78100000f85155bfeffba0e0000008d0d20da8100e81e5afeff5ac3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_asin.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_asin.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\asin.obj"
+ },
+ "object_symbol": "start",
+ "section": ".text",
+ "compiled": {
+  "size": 174,
+  "sha256": "dbc0f79c203d011a9ced564494400ea2861477cb5f1f75a4d2f859d0e748e1fb",
+  "extent": 174
+ },
+ "match": false,
+ "error": "unresolved symbol '___fastflag' at section+0x48",
+ "first_diff_offset": null
+}

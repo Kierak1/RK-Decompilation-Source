@@ -1,0 +1,27 @@
+{
+ "address": "0x77747F",
+ "symbol_requested": "__setargv",
+ "original": {
+  "size": 162,
+  "sha256": "2a89a6051c4aa196a94f78da17175ee39461b27ca25584278041b36d639e51bf",
+  "bytes": "558bec515153565733ff393d1063a7007505e8a1d9ffff6804010000bea8e981005657c605acea810000ff1524a17a00a1ec52a7003bc78935e8e6810074078038008bd875028bde8d45fc50578d75f833c98bc3e83bfeffff8b75fc8b45f8c1e60203c650e80564ffff8bf883c40c85ff750583c8ffeb258d45fc508d0c3e578d75f88bc3e80afeffff8b45fc4859a3cce6810059893dd0e6810033c05f5e5bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_stdargv.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_stdargv.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\stdargv.obj"
+ },
+ "object_symbol": "__setargv",
+ "section": ".text",
+ "compiled": {
+  "size": 162,
+  "sha256": "aef76496da9a30859be37e114eb13a2f3b95b2c4cf56d574edf473e4bef7f87e",
+  "extent": 162
+ },
+ "match": false,
+ "error": "unresolved symbol '___mbctype_initialized' at section+0xC",
+ "first_diff_offset": null
+}

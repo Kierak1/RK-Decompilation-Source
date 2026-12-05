@@ -1,0 +1,78 @@
+{
+ "address": "0x76BD0E",
+ "symbol_requested": "??0exception@@QAE@ABQBD@Z",
+ "original": {
+  "size": 61,
+  "sha256": "d6de9c9c597477b2f797662501d83db625ffc407679cd9927591b5646344b17c",
+  "bytes": "56578b7c240c8bf1c70600187b00ff37e87d4500004050e8c41b000085c05959894604740aff3750e8354b000059595fc74608010000008bc65ec20400",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_stdexcpt.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_stdexcpt.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\stdexcpt.obj"
+ },
+ "object_symbol": "??0exception@@QAE@ABQBD@Z",
+ "section": ".text",
+ "compiled": {
+  "size": 61,
+  "sha256": "98c19d9f3b4a81ac78ef6de1940e81ac95089d07bb936a159f3b8cb8e9dc9c19",
+  "extent": 61,
+  "bytes": "56578b7c240c8bf1c70600187b00ff37e87d4500004050e8c41b000085c05959894604740aff3750e8354b000059595fc74608010000008bc65ec20400"
+ },
+ "relocated_sha256": "d6de9c9c597477b2f797662501d83db625ffc407679cd9927591b5646344b17c",
+ "relocations": [
+  {
+   "offset": "0xA",
+   "va": "0x76BD18",
+   "type": 6,
+   "symbol": "??_7exception@@6B@",
+   "candidates": [
+    "0x7B1800"
+   ],
+   "chosen": "0x7B1800",
+   "expected": "0x7B1800",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x11",
+   "va": "0x76BD1F",
+   "type": 20,
+   "symbol": "_strlen",
+   "candidates": [
+    "0x7702A0"
+   ],
+   "chosen": "0x7702A0",
+   "expected": "0x457D",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x18",
+   "va": "0x76BD26",
+   "type": 20,
+   "symbol": "_malloc",
+   "candidates": [
+    "0x76D8EE"
+   ],
+   "chosen": "0x76D8EE",
+   "expected": "0x1BC4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x29",
+   "va": "0x76BD37",
+   "type": 20,
+   "symbol": "_strcpy",
+   "candidates": [
+    "0x770870"
+   ],
+   "chosen": "0x770870",
+   "expected": "0x4B35",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

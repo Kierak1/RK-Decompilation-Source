@@ -1,0 +1,27 @@
+{
+ "address": "0x770F6E",
+ "symbol_requested": "___sbh_alloc_new_region",
+ "original": {
+  "size": 183,
+  "sha256": "6018668e8a180d9cd7740c1a5934bc0c7a9f7d9e4b960dbcc72d3e8154a77e5c",
+  "bytes": "a1cc52a7008b0ddc52a7005733ff3bc175348d448950c1e00250ff35d052a70057ff35e452a700ff15b8a17a003bc7750433c05fc38305dc52a70010a3d052a700a1cc52a7008b0dd052a7005668c44100006a08ff35e452a7008d04808d3481ff1598a27a003bc7894610750433c0eb436a046800200000680000100057ff15aca07a003bc789460c7512ff761057ff35e452a700ff1590a27a00ebd0834e08ff893e897e04ff05cc52a7008b46108308ff8bc65e5fc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sbheap.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sbheap.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\sbheap.obj"
+ },
+ "object_symbol": "___sbh_alloc_new_region",
+ "section": ".text",
+ "compiled": {
+  "size": 183,
+  "sha256": "1467217669de0d3625327ffa6b1cb6594c31e561feceaf6f902fa9a11cbe534e",
+  "extent": 183
+ },
+ "match": false,
+ "error": "unresolved symbol '___sbh_cntHeaderList' at section+0x1",
+ "first_diff_offset": null
+}

@@ -1,0 +1,66 @@
+{
+ "address": "0x779330",
+ "symbol_requested": "__rt_probe_read4@4",
+ "original": {
+  "size": 66,
+  "sha256": "df6fb4935bf82f0724d4002d83717476d656ecc5cb21bff34ae157be323edd0f",
+  "bytes": "6a0c68d82a7b00e8d073ffff8365fc008b45088b0033c0408945e4eb198b45ec8b008b0033c93d050000c00f94c18bc1c38b65e833c0834dfcffe8d873ffffc20400",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sehsupp.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sehsupp.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\sehsupp.obj"
+ },
+ "object_symbol": "__rt_probe_read4@4",
+ "section": ".text",
+ "compiled": {
+  "size": 66,
+  "sha256": "73769c1e4bc72095fee47e8d35e19a8eeef35219ff95f60a9aa91f528e39c509",
+  "extent": 66,
+  "bytes": "6a0c68d82a7b00e8d073ffff8365fc008b45088b0033c0408945e4eb198b45ec8b008b0033c93d050000c00f94c18bc1c38b65e833c0834dfcffe8d873ffffc20400"
+ },
+ "relocated_sha256": "df6fb4935bf82f0724d4002d83717476d656ecc5cb21bff34ae157be323edd0f",
+ "relocations": [
+  {
+   "offset": "0x3",
+   "va": "0x779333",
+   "type": 6,
+   "symbol": "$T19221",
+   "candidates": [
+    "0x7B2AD8"
+   ],
+   "chosen": "0x7B2AD8",
+   "expected": "0x7B2AD8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8",
+   "va": "0x779338",
+   "type": 20,
+   "symbol": "__SEH_prolog",
+   "candidates": [
+    "0x77070C"
+   ],
+   "chosen": "0x77070C",
+   "expected": "0xFFFF73D0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x3B",
+   "va": "0x77936B",
+   "type": 20,
+   "symbol": "__SEH_epilog",
+   "candidates": [
+    "0x770747"
+   ],
+   "chosen": "0x770747",
+   "expected": "0xFFFF73D8",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

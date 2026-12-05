@@ -1,0 +1,78 @@
+{
+ "address": "0x76E02E",
+ "symbol_requested": "___inittime",
+ "original": {
+  "size": 55,
+  "sha256": "866d7ad771d611b52077c8d4ca8284606eabe5940ad4fdc0e977428873ae70f6",
+  "bytes": "558bec5151568d45f850ff159ca17a006a016a006a00ff75fce8c41f00008b4df833f603c113d6a300e78100891504e7810033c05ec9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_clock.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_clock.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\clock.obj"
+ },
+ "object_symbol": "___inittime",
+ "section": ".text",
+ "compiled": {
+  "size": 55,
+  "sha256": "598035b8ec44d454d769671e7b2a36bdc1c28f29876dc2a585993f07df949e22",
+  "extent": 55,
+  "bytes": "558bec5151568d45f850ff159ca17a006a016a006a00ff75fce8c41f00008b4df833f603c113d6a300e78100891504e7810033c05ec9c3"
+ },
+ "relocated_sha256": "866d7ad771d611b52077c8d4ca8284606eabe5940ad4fdc0e977428873ae70f6",
+ "relocations": [
+  {
+   "offset": "0xC",
+   "va": "0x76E03A",
+   "type": 6,
+   "symbol": "__imp__GetSystemTimeAsFileTime@4",
+   "candidates": [
+    "0x7AA19C"
+   ],
+   "chosen": "0x7AA19C",
+   "expected": "0x7AA19C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1A",
+   "va": "0x76E048",
+   "type": 20,
+   "symbol": "__allmul",
+   "candidates": [
+    "0x770010"
+   ],
+   "chosen": "0x770010",
+   "expected": "0x1FC4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x28",
+   "va": "0x76E056",
+   "type": 6,
+   "symbol": "_start_tics",
+   "candidates": [
+    "0x81E700"
+   ],
+   "chosen": "0x81E700",
+   "expected": "0x81E700",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2E",
+   "va": "0x76E05C",
+   "type": 6,
+   "symbol": "_start_tics",
+   "candidates": [
+    "0x81E700"
+   ],
+   "chosen": "0x81E700",
+   "expected": "0x81E704",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

@@ -1,0 +1,27 @@
+{
+ "address": "0x776EDB",
+ "symbol_requested": "__NMSG_WRITE",
+ "original": {
+  "size": 375,
+  "sha256": "f4a8698feb7132d44b315e2d60c55c2f6f02967962109bb16601d7be61515aec",
+  "bytes": "558dac2474ffffff81ec0c010000a1c88180008b8d94000000535689858800000033d25733c03b0cc59082800074064083f81372f18bf0c1e6033b8e908280000f8515010000a110e7810083f8010f84df0000003bc2750d833d047c8000010f84ce00000081f9fc0000000f84ea00000068040100008d45805052889584000000ff1524a17a0085c075108d45806830287b0050e8fc98ffff59598d7d808bc750e81f93ffff4083f83c5976228bc750e81093ffff8bf88d458083e83b6a0303f8682c287b0057e8a958ffff83c41057e8f092ffffffb6948280008bd8e8e392ffff8d44031c5983c0035983e0fce86283ffff8bdc6810287b0053e89598ffff5753e89e98ffff6860047c0053e89398ffffffb69482800053e88798ffff681020010068e8277b0053e8714c000083c42ceb28528d8594000000508db694828000ff36e87d92ffff5950ff366af4ff15fca17a0050ff1514a17a008da574ffffff8b8d88000000e8d4e1ffff5f5e5b81c58c000000c9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crt0msg.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crt0msg.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\crt0msg.obj"
+ },
+ "object_symbol": "__NMSG_WRITE",
+ "section": ".text",
+ "compiled": {
+  "size": 375,
+  "sha256": "673609a4eb501db314310d3ca13e95cf61d43687dddf6fa677840cbff5b61291",
+  "extent": 375
+ },
+ "match": false,
+ "error": "unresolved symbol '___security_cookie' at section+0xF",
+ "first_diff_offset": null
+}

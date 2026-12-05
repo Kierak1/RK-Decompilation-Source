@@ -1,0 +1,104 @@
+00470520|mov     edx, [esp+arg_4]
+00470524|push    ebx
+00470525|push    ebp
+00470526|push    esi
+00470527|mov     esi, [esp+0Ch+arg_0]
+0047052B|push    edi
+0047052C|mov     edi, [eax]
+0047052E|or      ebx, 0FFFFFFFFh
+00470531|cmp     edi, ebx
+00470533|jz      short loc_47055E
+00470535|mov     ebp, [eax+4]
+00470538|cmp     ebp, ebx
+0047053A|jz      short loc_47055E
+0047053C|mov     [ecx+ebp*4+28h], edi
+00470540|mov     edi, [eax+4]
+00470543|mov     ebp, [eax+8]
+00470546|mov     [ecx+edi*4+0A8h], ebp
+0047054D|mov     edi, [eax+4]
+00470550|mov     [ecx+edi*8+128h], esi
+00470557|mov     [ecx+edi*8+12Ch], edx
+0047055E|mov     edi, [eax+0Ch]
+00470561|cmp     edi, ebx
+00470563|jz      short loc_47058E
+00470565|mov     ebp, [eax+10h]
+00470568|cmp     ebp, ebx
+0047056A|jz      short loc_47058E
+0047056C|mov     [ecx+ebp*4+28h], edi
+00470570|mov     edi, [eax+10h]
+00470573|mov     ebp, [eax+14h]
+00470576|mov     [ecx+edi*4+0A8h], ebp
+0047057D|mov     edi, [eax+10h]
+00470580|mov     [ecx+edi*8+128h], esi
+00470587|mov     [ecx+edi*8+12Ch], edx
+0047058E|mov     edi, [eax+18h]
+00470591|cmp     edi, ebx
+00470593|jz      short loc_4705BE
+00470595|mov     ebp, [eax+1Ch]
+00470598|cmp     ebp, ebx
+0047059A|jz      short loc_4705BE
+0047059C|mov     [ecx+ebp*4+28h], edi
+004705A0|mov     edi, [eax+1Ch]
+004705A3|mov     ebp, [eax+20h]
+004705A6|mov     [ecx+edi*4+0A8h], ebp
+004705AD|mov     edi, [eax+1Ch]
+004705B0|mov     [ecx+edi*8+128h], esi
+004705B7|mov     [ecx+edi*8+12Ch], edx
+004705BE|mov     edi, [eax+24h]
+004705C1|cmp     edi, ebx
+004705C3|jz      short loc_4705EE
+004705C5|mov     ebp, [eax+28h]
+004705C8|cmp     ebp, ebx
+004705CA|jz      short loc_4705EE
+004705CC|mov     [ecx+ebp*4+28h], edi
+004705D0|mov     edi, [eax+28h]
+004705D3|mov     ebp, [eax+2Ch]
+004705D6|mov     [ecx+edi*4+0A8h], ebp
+004705DD|mov     edi, [eax+28h]
+004705E0|mov     [ecx+edi*8+128h], esi
+004705E7|mov     [ecx+edi*8+12Ch], edx
+004705EE|mov     edi, [eax+30h]
+004705F1|cmp     edi, ebx
+004705F3|jz      short loc_47061E
+004705F5|mov     ebp, [eax+34h]
+004705F8|cmp     ebp, ebx
+004705FA|jz      short loc_47061E
+004705FC|mov     [ecx+ebp*4+28h], edi
+00470600|mov     edi, [eax+34h]
+00470603|mov     ebp, [eax+38h]
+00470606|mov     [ecx+edi*4+0A8h], ebp
+0047060D|mov     edi, [eax+34h]
+00470610|mov     [ecx+edi*8+128h], esi
+00470617|mov     [ecx+edi*8+12Ch], edx
+0047061E|mov     edi, [eax+3Ch]
+00470621|cmp     edi, ebx
+00470623|jz      short loc_47064E
+00470625|mov     ebp, [eax+40h]
+00470628|cmp     ebp, ebx
+0047062A|jz      short loc_47064E
+0047062C|mov     [ecx+ebp*4+28h], edi
+00470630|mov     edi, [eax+40h]
+00470633|mov     ebp, [eax+44h]
+00470636|mov     [ecx+edi*4+0A8h], ebp
+0047063D|mov     edi, [eax+40h]
+00470640|mov     [ecx+edi*8+128h], esi
+00470647|mov     [ecx+edi*8+12Ch], edx
+0047064E|mov     edi, [eax+48h]
+00470651|cmp     edi, ebx
+00470653|jz      short loc_470680
+00470655|mov     ebp, [eax+4Ch]
+00470658|cmp     ebp, ebx
+0047065A|jz      short loc_470680
+0047065C|mov     ebx, ebp
+0047065E|mov     [ecx+ebx*4+28h], edi
+00470662|mov     edi, [eax+4Ch]
+00470665|mov     ebx, [eax+50h]
+00470668|mov     [ecx+edi*4+0A8h], ebx
+0047066F|mov     eax, [eax+4Ch]
+00470672|mov     [ecx+eax*8+128h], esi
+00470679|mov     [ecx+eax*8+12Ch], edx
+00470680|pop     edi
+00470681|pop     esi
+00470682|pop     ebp
+00470683|pop     ebx
+00470684|retn    8

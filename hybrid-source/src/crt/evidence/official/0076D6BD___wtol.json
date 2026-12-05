@@ -1,0 +1,54 @@
+{
+ "address": "0x76D6BD",
+ "symbol_requested": "__wtol",
+ "original": {
+  "size": 95,
+  "sha256": "71ca1d1c4817f8050004205a4d9deeea8a3a16ef5ffda52e1aa90a562852145a",
+  "bytes": "558bec568b750857eb02464633c0668b066a0850e8cdfcffff85c0595975eb0fb706464683f82d894508740583f82b75050fb706464633ffeb0b8d0cbf8d3c480fb706464650e8217b000083f8ff5975e9837d082d8bc77502f7d85f5e5dc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_wtox.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_wtox.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\wtox.obj"
+ },
+ "object_symbol": "__wtol",
+ "section": ".text",
+ "compiled": {
+  "size": 95,
+  "sha256": "3b8afcdd1dc923a7fd2841367a545f4b3f86b1bc792b9e04d9ece91a1553d98a",
+  "extent": 95,
+  "bytes": "558bec568b750857eb02464633c0668b066a0850e8cdfcffff85c0595975eb0fb706464683f82d894508740583f82b75050fb706464633ffeb0b8d0cbf8d3c480fb706464650e8217b000083f8ff5975e9837d082d8bc77502f7d85f5e5dc3"
+ },
+ "relocated_sha256": "71ca1d1c4817f8050004205a4d9deeea8a3a16ef5ffda52e1aa90a562852145a",
+ "relocations": [
+  {
+   "offset": "0x15",
+   "va": "0x76D6D2",
+   "type": 20,
+   "symbol": "_iswctype",
+   "candidates": [
+    "0x76D3A3"
+   ],
+   "chosen": "0x76D3A3",
+   "expected": "0xFFFFFCCD",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x47",
+   "va": "0x76D704",
+   "type": 20,
+   "symbol": "__wchartodigit",
+   "candidates": [
+    "0x775229"
+   ],
+   "chosen": "0x775229",
+   "expected": "0x7B21",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

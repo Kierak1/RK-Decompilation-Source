@@ -1,0 +1,150 @@
+{
+ "address": "0x76BE60",
+ "symbol_requested": "_free",
+ "original": {
+  "size": 113,
+  "sha256": "031b8093d4b99d61d60bcbd7f14e08e5b2587c76bf75d4d13d39ea78811adeb5",
+  "bytes": "6a0c6820187b00e8a04800008b750885f67458833de852a7000375406a04e8384c0000598365fc0056e89d4d0000598945e485c074095650e8b94d00005959834dfcffe80b000000837de400751dff7508eb0a6a04e84c4b000059c3566a00ff35e452a700ff1590a27a00e877480000c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_free.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_free.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\free.obj"
+ },
+ "object_symbol": "_free",
+ "section": ".text",
+ "compiled": {
+  "size": 113,
+  "sha256": "eb0874aa5de460923669e8f92476099cb63b29e4e10add24575a7cb7043b1f2a",
+  "extent": 113,
+  "bytes": "6a0c6820187b00e8a04800008b750885f67458833de852a7000375406a04e8384c0000598365fc0056e89d4d0000598945e485c074095650e8b94d00005959834dfcffe80b000000837de400751dff7508eb0a6a04e84c4b000059c3566a00ff35e452a700ff1590a27a00e877480000c3"
+ },
+ "relocated_sha256": "031b8093d4b99d61d60bcbd7f14e08e5b2587c76bf75d4d13d39ea78811adeb5",
+ "relocations": [
+  {
+   "offset": "0x3",
+   "va": "0x76BE63",
+   "type": 6,
+   "symbol": "$T19906",
+   "candidates": [
+    "0x7B1820"
+   ],
+   "chosen": "0x7B1820",
+   "expected": "0x7B1820",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8",
+   "va": "0x76BE68",
+   "type": 20,
+   "symbol": "__SEH_prolog",
+   "candidates": [
+    "0x77070C"
+   ],
+   "chosen": "0x77070C",
+   "expected": "0x48A0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x15",
+   "va": "0x76BE75",
+   "type": 6,
+   "symbol": "___active_heap",
+   "candidates": [
+    "0xA752E8"
+   ],
+   "chosen": "0xA752E8",
+   "expected": "0xA752E8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1F",
+   "va": "0x76BE7F",
+   "type": 20,
+   "symbol": "__lock",
+   "candidates": [
+    "0x770ABB"
+   ],
+   "chosen": "0x770ABB",
+   "expected": "0x4C38",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2A",
+   "va": "0x76BE8A",
+   "type": 20,
+   "symbol": "___sbh_find_block",
+   "candidates": [
+    "0x770C2B"
+   ],
+   "chosen": "0x770C2B",
+   "expected": "0x4D9D",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x39",
+   "va": "0x76BE99",
+   "type": 20,
+   "symbol": "___sbh_free_block",
+   "candidates": [
+    "0x770C56"
+   ],
+   "chosen": "0x770C56",
+   "expected": "0x4DB9",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x56",
+   "va": "0x76BEB6",
+   "type": 20,
+   "symbol": "__unlock",
+   "candidates": [
+    "0x770A06"
+   ],
+   "chosen": "0x770A06",
+   "expected": "0x4B4C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x61",
+   "va": "0x76BEC1",
+   "type": 6,
+   "symbol": "__crtheap",
+   "candidates": [
+    "0xA752E4"
+   ],
+   "chosen": "0xA752E4",
+   "expected": "0xA752E4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x67",
+   "va": "0x76BEC7",
+   "type": 6,
+   "symbol": "__imp__HeapFree@12",
+   "candidates": [
+    "0x7AA290"
+   ],
+   "chosen": "0x7AA290",
+   "expected": "0x7AA290",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x6C",
+   "va": "0x76BECC",
+   "type": 20,
+   "symbol": "__SEH_epilog",
+   "candidates": [
+    "0x770747"
+   ],
+   "chosen": "0x770747",
+   "expected": "0x4877",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

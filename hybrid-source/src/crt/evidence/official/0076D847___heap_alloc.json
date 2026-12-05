@@ -1,0 +1,27 @@
+{
+ "address": "0x76D847",
+ "symbol_requested": "__heap_alloc",
+ "original": {
+  "size": 123,
+  "sha256": "0a48d9235539eac50b8d200d6dbc42c4b5d4f2f80a9404afd1052a3922885c54",
+  "bytes": "6a0c6820197b00e8b92e00008b7508833de852a70003752e3b35d452a70077266a04e84d320000598365fc0056e8aa3e0000598945e4834dfcffe8330000008b45e485c0752385f6750146833de852a70001740683c60f83e6f0566a00ff35e452a700ff1598a27a00e8922e0000c38b75086a04e84631000059c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_malloc.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_malloc.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\malloc.obj"
+ },
+ "object_symbol": "__heap_alloc",
+ "section": ".text",
+ "compiled": {
+  "size": 123,
+  "sha256": "12f9039a92e10c848b7e9842a4ea9001e273daa2a3758014845e11e60172898e",
+  "extent": 123
+ },
+ "match": false,
+ "error": "unresolved symbol '___active_heap' at section+0x11",
+ "first_diff_offset": null
+}

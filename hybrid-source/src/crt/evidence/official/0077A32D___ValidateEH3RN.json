@@ -1,0 +1,27 @@
+{
+ "address": "0x77A32D",
+ "symbol_requested": "__ValidateEH3RN",
+ "original": {
+  "size": 553,
+  "sha256": "228cc8654672c30b8561308cce289e2012c99ebdd36728b9ec3f9f718bc73076",
+  "bytes": "558bec83ec2053568b75088b5e08f6c303751b64a1180000008945088b45088b48083bd9894dfc720c3b5804730733c0e9f0010000578b7e0c83ffff750833c040e9de01000033d28955088bc38b0883f9ff74083bca0f8345010000837804007403ff45084283c00c3bd776e0837d080074148b46f83b45fc0f82220100003bc60f831a010000a130eb81008bfb81e700f0ffff33f685c07e12393cb538eb81000f84fe000000463bf07cee6a1c8d45e05053ff159ca27a0085c00f8460010000817df8000000010f8553010000f645f4cc74568b4de46681394d5a0f853f0100008b413c03c18138504500000f852e010000668178180b010f85220100002bd966837806000fb748148d4c01180f860d0100008b410c3bd8720f8b510803d03bda7306f641278075776a016878eb8100ff1588a27a0085c00f85fffeffff8b0d30eb810085c98bd17e138d048d34eb8100393874084a83e80485d27ff485d2752d6a0f5b3bcb7f028bd933d285db7c128d049538eb81008b30423bd389388bfe7eee83f9107d0741890d30eb81006a006878eb8100ff1588a27a00e99dfeffff33c0eb7f85f60f8e91feffff8b1d88a27a006a016878eb8100ffd385c00f857afeffff393cb538eb8100742ea130eb81008d70ff85f67c10393cb538eb810074034e79f485f67d1083f8107d0640a330eb81008d70ffeb02741833c985f67c128d048d38eb81008b10413bce89388bfa7eee6a006878eb8100ffd3e91dfeffff83c8ff5f5e5bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_eh3valid.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_eh3valid.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\eh3valid.obj"
+ },
+ "object_symbol": "__ValidateEH3RN",
+ "section": ".text",
+ "compiled": {
+  "size": 553,
+  "sha256": "4dd51b0bd4df03dffd1fba9a3775fc11ba490fb0224a8e0c57bb0559b0c3ccc5",
+  "extent": 553
+ },
+ "match": false,
+ "error": "unresolved symbol '_nValidPages' at section+0x88",
+ "first_diff_offset": null
+}

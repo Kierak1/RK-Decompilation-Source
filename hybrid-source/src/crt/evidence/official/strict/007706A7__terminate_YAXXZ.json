@@ -1,0 +1,90 @@
+{
+ "address": "0x7706A7",
+ "symbol_requested": "?terminate@@YAXXZ",
+ "original": {
+  "size": 53,
+  "sha256": "efb520faaaa4e6004f3488e246b7360663046124a560f03006b5202962a0fafd",
+  "bytes": "6a0868c01b7b00e859000000e82e1d000083786c0074198365fc00e81f1d0000ff506ceb0733c040c38b65e8834dfcffe9399c0000",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_hooks.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_hooks.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\hooks.obj"
+ },
+ "object_symbol": "?terminate@@YAXXZ",
+ "section": ".text",
+ "compiled": {
+  "size": 53,
+  "sha256": "c34159030eda2d476f342c05ef0214b3ef02279108c93c8a9a0ca499b6d6d0da",
+  "extent": 53,
+  "bytes": "6a0868c01b7b00e859000000e82e1d000083786c0074198365fc00e81f1d0000ff506ceb0733c040c38b65e8834dfcffe9399c0000"
+ },
+ "relocated_sha256": "efb520faaaa4e6004f3488e246b7360663046124a560f03006b5202962a0fafd",
+ "relocations": [
+  {
+   "offset": "0x3",
+   "va": "0x7706AA",
+   "type": 6,
+   "symbol": "$T18927",
+   "candidates": [
+    "0x7B1BC0"
+   ],
+   "chosen": "0x7B1BC0",
+   "expected": "0x7B1BC0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8",
+   "va": "0x7706AF",
+   "type": 20,
+   "symbol": "__SEH_prolog",
+   "candidates": [
+    "0x77070C"
+   ],
+   "chosen": "0x77070C",
+   "expected": "0x59",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xD",
+   "va": "0x7706B4",
+   "type": 20,
+   "symbol": "__getptd",
+   "candidates": [
+    "0x7723E6"
+   ],
+   "chosen": "0x7723E6",
+   "expected": "0x1D2E",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1C",
+   "va": "0x7706C3",
+   "type": 20,
+   "symbol": "__getptd",
+   "candidates": [
+    "0x7723E6"
+   ],
+   "chosen": "0x7723E6",
+   "expected": "0x1D1F",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x31",
+   "va": "0x7706D8",
+   "type": 20,
+   "symbol": "_abort",
+   "candidates": [
+    "0x77A315"
+   ],
+   "chosen": "0x77A315",
+   "expected": "0x9C39",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

@@ -1,0 +1,27 @@
+{
+ "address": "0x776571",
+ "symbol_requested": "__lock_fhandle",
+ "original": {
+  "size": 160,
+  "sha256": "a12c73d18c82621540203e0b428184121eb8ed055dac05b0b441b64de4841409",
+  "bytes": "6a0868f0237b00e88fa1ffff8b7d088bcfc1f9058bc783e01f8d04c08b0c8dc051a7008d348133db395e0875416a0ae816a5ffff59895dfc395e08752868a00f00008d460c50e8aa3f0000595985c075116aff8d45f050e8bd91ffff595933c0eb2cff4608834dfcffe8290000008bc7c1f80583e71f8d0cff8b0485c051a7008d44880c50ff1564a27a0033c040e843a1ffffc38b7d086a0ae8f7a3ffff59c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_osfinfo.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_osfinfo.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\osfinfo.obj"
+ },
+ "object_symbol": "__lock_fhandle",
+ "section": ".text",
+ "compiled": {
+  "size": 160,
+  "sha256": "a1259758af41d32fd7704cfb120ab9261da578d1cad87f9c586f2b8d4364a6f0",
+  "extent": 160
+ },
+ "match": false,
+ "error": "unresolved symbol '___pioinfo' at section+0x1F",
+ "first_diff_offset": null
+}

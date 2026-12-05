@@ -1,0 +1,27 @@
+{
+ "address": "0x774210",
+ "symbol_requested": "___sse2_available_init",
+ "original": {
+  "size": 206,
+  "sha256": "dff398597e2343757892fbf4e7b4afa40f18dc462d0291605311c04c0cdbf9b5",
+  "bytes": "558bec83ec20a1c88180008945fc33c053568945e48945e88845ec539c588bc83500002000509d9c5a2bd1741f519d33c00fa28945e0895dec8955f0894df4b8010000000fa28955e48945e85b8325c452a700008325c052a70000f645e704745fe865ffffff85c074566a0c8d45ec33f650466870cc7d008935c452a700e8bd82ffff83c40c85c075308b4de88bc1c1f80883e00fc1f9148bd083ea0f81e1ff000000f7da1bd2f7d223d103d083ea0ff7da1bd2428955e075068935c052a7008b4dfc33c0e8410f00005e5bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_cpu_disp.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_cpu_disp.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\cpu_disp.obj"
+ },
+ "object_symbol": "___sse2_available_init",
+ "section": ".text",
+ "compiled": {
+  "size": 206,
+  "sha256": "3615fc8f10bb437f4e5874742814fcbec97b9745139bb369eed9cd7a576a86ca",
+  "extent": 206
+ },
+ "match": false,
+ "error": "unresolved symbol '___security_cookie' at section+0x7",
+ "first_diff_offset": null
+}

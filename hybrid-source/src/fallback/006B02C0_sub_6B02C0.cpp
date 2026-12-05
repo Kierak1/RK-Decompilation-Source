@@ -1,0 +1,143 @@
+// Fallback naked assembly for 0x006B02C0 (sub_6B02C0).
+extern "C" int off_7DDEA0;
+
+extern "C" __declspec(naked) void sub_6B02C0()
+{
+    __asm
+    {
+        mov dword ptr [eax], offset off_7DDEA0
+        or ecx, 0FFFFFFFFh
+        mov dword ptr [eax+84h], ecx
+        mov dword ptr [eax+80h], ecx
+        mov dword ptr [eax+7Ch], ecx
+        xor ecx, ecx
+        mov dword ptr [eax+90h], ecx
+        mov dword ptr [eax+8Ch], ecx
+        mov word ptr [eax+8Ah], cx
+        mov word ptr [eax+88h], cx
+        mov edx, 1
+        mov dword ptr [eax+98h], edx
+        mov dword ptr [eax+94h], edx
+        mov byte ptr [eax+6], cl
+        mov byte ptr [eax+5], cl
+        mov byte ptr [eax+4], cl
+        mov byte ptr [eax+7], cl
+        mov byte ptr [eax+2Eh], cl
+        mov byte ptr [eax+2Dh], cl
+        mov byte ptr [eax+2Ch], cl
+        mov byte ptr [eax+2Fh], cl
+        mov byte ptr [eax+56h], cl
+        mov byte ptr [eax+55h], cl
+        mov byte ptr [eax+54h], cl
+        mov byte ptr [eax+57h], cl
+        mov byte ptr [eax+0Ah], cl
+        mov byte ptr [eax+9], cl
+        mov byte ptr [eax+8], cl
+        mov byte ptr [eax+0Bh], cl
+        mov byte ptr [eax+32h], cl
+        mov byte ptr [eax+31h], cl
+        mov byte ptr [eax+30h], cl
+        mov byte ptr [eax+33h], cl
+        mov byte ptr [eax+5Ah], cl
+        mov byte ptr [eax+59h], cl
+        mov byte ptr [eax+58h], cl
+        mov byte ptr [eax+5Bh], cl
+        mov byte ptr [eax+0Eh], cl
+        mov byte ptr [eax+0Dh], cl
+        mov byte ptr [eax+0Ch], cl
+        mov byte ptr [eax+0Fh], cl
+        mov byte ptr [eax+36h], cl
+        mov byte ptr [eax+35h], cl
+        mov byte ptr [eax+34h], cl
+        mov byte ptr [eax+37h], cl
+        mov byte ptr [eax+5Eh], cl
+        mov byte ptr [eax+5Dh], cl
+        mov byte ptr [eax+5Ch], cl
+        mov byte ptr [eax+5Fh], cl
+        mov byte ptr [eax+12h], cl
+        mov byte ptr [eax+11h], cl
+        mov byte ptr [eax+10h], cl
+        mov byte ptr [eax+13h], cl
+        mov byte ptr [eax+3Ah], cl
+        mov byte ptr [eax+39h], cl
+        mov byte ptr [eax+38h], cl
+        mov byte ptr [eax+3Bh], cl
+        mov byte ptr [eax+62h], cl
+        mov byte ptr [eax+61h], cl
+        mov byte ptr [eax+60h], cl
+        mov byte ptr [eax+63h], cl
+        mov byte ptr [eax+16h], cl
+        mov byte ptr [eax+15h], cl
+        mov byte ptr [eax+14h], cl
+        mov byte ptr [eax+17h], cl
+        mov byte ptr [eax+3Eh], cl
+        mov byte ptr [eax+3Dh], cl
+        mov byte ptr [eax+3Ch], cl
+        mov byte ptr [eax+3Fh], cl
+        mov byte ptr [eax+66h], cl
+        mov byte ptr [eax+65h], cl
+        mov byte ptr [eax+64h], cl
+        mov byte ptr [eax+67h], cl
+        mov byte ptr [eax+1Ah], cl
+        mov byte ptr [eax+19h], cl
+        mov byte ptr [eax+18h], cl
+        mov byte ptr [eax+1Bh], cl
+        mov byte ptr [eax+42h], cl
+        mov byte ptr [eax+41h], cl
+        mov byte ptr [eax+40h], cl
+        mov byte ptr [eax+43h], cl
+        mov byte ptr [eax+6Ah], cl
+        mov byte ptr [eax+69h], cl
+        mov byte ptr [eax+68h], cl
+        mov byte ptr [eax+6Bh], cl
+        mov byte ptr [eax+1Eh], cl
+        mov byte ptr [eax+1Dh], cl
+        mov byte ptr [eax+1Ch], cl
+        mov byte ptr [eax+1Fh], cl
+        mov byte ptr [eax+46h], cl
+        mov byte ptr [eax+45h], cl
+        mov byte ptr [eax+44h], cl
+        mov byte ptr [eax+47h], cl
+        mov byte ptr [eax+6Eh], cl
+        mov byte ptr [eax+6Dh], cl
+        mov byte ptr [eax+6Ch], cl
+        mov byte ptr [eax+6Fh], cl
+        mov byte ptr [eax+22h], cl
+        mov byte ptr [eax+21h], cl
+        mov byte ptr [eax+20h], cl
+        mov byte ptr [eax+23h], cl
+        mov byte ptr [eax+4Ah], cl
+        mov byte ptr [eax+49h], cl
+        mov byte ptr [eax+48h], cl
+        mov byte ptr [eax+4Bh], cl
+        mov byte ptr [eax+72h], cl
+        mov byte ptr [eax+71h], cl
+        mov byte ptr [eax+70h], cl
+        mov byte ptr [eax+73h], cl
+        mov byte ptr [eax+26h], cl
+        mov byte ptr [eax+25h], cl
+        mov byte ptr [eax+24h], cl
+        mov byte ptr [eax+27h], cl
+        mov byte ptr [eax+4Eh], cl
+        mov byte ptr [eax+4Dh], cl
+        mov byte ptr [eax+4Ch], cl
+        mov byte ptr [eax+4Fh], cl
+        mov byte ptr [eax+76h], cl
+        mov byte ptr [eax+75h], cl
+        mov byte ptr [eax+74h], cl
+        mov byte ptr [eax+77h], cl
+        mov byte ptr [eax+2Ah], cl
+        mov byte ptr [eax+29h], cl
+        mov byte ptr [eax+28h], cl
+        mov byte ptr [eax+2Bh], cl
+        mov byte ptr [eax+52h], cl
+        mov byte ptr [eax+51h], cl
+        mov byte ptr [eax+50h], cl
+        mov byte ptr [eax+53h], cl
+        mov byte ptr [eax+7Ah], cl
+        mov byte ptr [eax+79h], cl
+        mov byte ptr [eax+78h], cl
+        mov byte ptr [eax+7Bh], cl
+        ret
+    }
+}

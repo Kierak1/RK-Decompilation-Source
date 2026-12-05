@@ -1,0 +1,90 @@
+{
+ "address": "0x774933",
+ "symbol_requested": "_setSBCS",
+ "original": {
+  "size": 41,
+  "sha256": "0cd2a35d97494e18d1beab2a9eaf5547989494ceff4b36d8e53756118d0544a6",
+  "bytes": "576a4033c059bf804fa700f3abaa33c0a38450a700a3784fa700a3704fa700bf9050a700ababab5fc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mbctype.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mbctype.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\mbctype.obj"
+ },
+ "object_symbol": "_setSBCS",
+ "section": ".text",
+ "compiled": {
+  "size": 41,
+  "sha256": "96e6b2a70274a0cb64bcd391b224daa159058b5558857793a215207c2198d4d8",
+  "extent": 41,
+  "bytes": "576a4033c059bf804fa700f3abaa33c0a38450a700a3784fa700a3704fa700bf9050a700ababab5fc3"
+ },
+ "relocated_sha256": "0cd2a35d97494e18d1beab2a9eaf5547989494ceff4b36d8e53756118d0544a6",
+ "relocations": [
+  {
+   "offset": "0x7",
+   "va": "0x77493A",
+   "type": 6,
+   "symbol": "__mbctype",
+   "candidates": [
+    "0xA74F80"
+   ],
+   "chosen": "0xA74F80",
+   "expected": "0xA74F80",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x11",
+   "va": "0x774944",
+   "type": 6,
+   "symbol": "___mbcodepage",
+   "candidates": [
+    "0xA75084"
+   ],
+   "chosen": "0xA75084",
+   "expected": "0xA75084",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x16",
+   "va": "0x774949",
+   "type": 6,
+   "symbol": "___ismbcodepage",
+   "candidates": [
+    "0xA74F78"
+   ],
+   "chosen": "0xA74F78",
+   "expected": "0xA74F78",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1B",
+   "va": "0x77494E",
+   "type": 6,
+   "symbol": "___mblcid",
+   "candidates": [
+    "0xA74F70"
+   ],
+   "chosen": "0xA74F70",
+   "expected": "0xA74F70",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x20",
+   "va": "0x774953",
+   "type": 6,
+   "symbol": "___mbulinfo",
+   "candidates": [
+    "0xA75090"
+   ],
+   "chosen": "0xA75090",
+   "expected": "0xA75090",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

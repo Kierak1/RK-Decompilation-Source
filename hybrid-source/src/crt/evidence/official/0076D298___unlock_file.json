@@ -1,0 +1,27 @@
+{
+ "address": "0x76D298",
+ "symbol_requested": "__unlock_file",
+ "original": {
+  "size": 47,
+  "sha256": "b44b4aaf1f231e23000c4247161aa2566223b6b7c9a77c26d212e8cea521e5d9",
+  "bytes": "8b442404b9807980003bc172173de07b800077102bc1c1f80583c01050e84c37000059c383c02050ff1570a27a00c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj__file.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj__file.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\_file.obj"
+ },
+ "object_symbol": "__unlock_file",
+ "section": ".text",
+ "compiled": {
+  "size": 47,
+  "sha256": "e44aac5e4deac093ec2490f46d3168d7e2a018c2f741e08b54b6cb4cf93e1f61",
+  "extent": 47
+ },
+ "match": false,
+ "error": "unresolved symbol '__iob' at section+0x5",
+ "first_diff_offset": null
+}

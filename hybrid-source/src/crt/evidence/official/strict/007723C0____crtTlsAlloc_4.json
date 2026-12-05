@@ -1,0 +1,42 @@
+{
+ "address": "0x7723C0",
+ "symbol_requested": "___crtTlsAlloc@4",
+ "original": {
+  "size": 9,
+  "sha256": "a95cf561d5298af8f59a75ef5e275ef9a552429555c9dedd63e35d56059ccd28",
+  "bytes": "ff15e0a17a00c20400",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tidtable.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tidtable.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\tidtable.obj"
+ },
+ "object_symbol": "___crtTlsAlloc@4",
+ "section": ".text",
+ "compiled": {
+  "size": 9,
+  "sha256": "712835d1898714079d0d3beb8dd06f625f08ef3b21058daa717fe8a1bedbc755",
+  "extent": 9,
+  "bytes": "ff15e0a17a00c20400"
+ },
+ "relocated_sha256": "a95cf561d5298af8f59a75ef5e275ef9a552429555c9dedd63e35d56059ccd28",
+ "relocations": [
+  {
+   "offset": "0x2",
+   "va": "0x7723C2",
+   "type": 6,
+   "symbol": "__imp__TlsAlloc@0",
+   "candidates": [
+    "0x7AA1E0"
+   ],
+   "chosen": "0x7AA1E0",
+   "expected": "0x7AA1E0",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

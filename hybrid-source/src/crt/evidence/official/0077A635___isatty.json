@@ -1,0 +1,27 @@
+{
+ "address": "0x77A635",
+ "symbol_requested": "__isatty",
+ "original": {
+  "size": 42,
+  "sha256": "15e855c71b477dd91d6a8bba9f0d7b8ed84c9156c5c1cf3d2a4efb2ed5b4d895",
+  "bytes": "8b4424043b05a051a700720333c0c38bc883e01fc1f9058b0c8dc051a7008d04c00fbe44810483e040c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_isatty.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_isatty.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\isatty.obj"
+ },
+ "object_symbol": "__isatty",
+ "section": ".text",
+ "compiled": {
+  "size": 42,
+  "sha256": "e12916b3620de922f86c2c251391e2cc2d264b5394f642136b1ea0bd33020099",
+  "extent": 42
+ },
+ "match": false,
+ "error": "unresolved symbol '__nhandle' at section+0x6",
+ "first_diff_offset": null
+}

@@ -1,0 +1,27 @@
+{
+ "address": "0x7745AF",
+ "symbol_requested": "__fcloseall",
+ "original": {
+  "size": 155,
+  "sha256": "ad8e02b71d30527d897e95443ce1e958199237c4260a85c07fa4496a39e097f3",
+  "bytes": "6a1068001e7b00e851c1ffff33db895de46a01e8f4c4ffff59895dfc6a035f897de03b3d0063a7007d568bf7c1e602a1f052a7008b04063bc37442f6400c83740f50e80482ffff5983f8ff7403ff45e483ff147c28a1f052a7008b040683c02050ff1558a27a00a1f052a700ff3406e83d78ffff59a1f052a700891c0647eb9f834dfcffe8090000008b45e4e807c1ffffc36a01e8bec3ffff59c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_closeall.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_closeall.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\closeall.obj"
+ },
+ "object_symbol": "__fcloseall",
+ "section": ".text",
+ "compiled": {
+  "size": 155,
+  "sha256": "43f0b09a4d498caa2999c5cc152a93ef3562125ed0b548172262fe8461b4e6e0",
+  "extent": 155
+ },
+ "match": false,
+ "error": "unresolved symbol '__nstream' at section+0x24",
+ "first_diff_offset": null
+}

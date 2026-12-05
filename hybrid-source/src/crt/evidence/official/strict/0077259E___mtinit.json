@@ -1,0 +1,402 @@
+{
+ "address": "0x77259E",
+ "symbol_requested": "__mtinit",
+ "original": {
+  "size": 239,
+  "sha256": "e4008f1b462f78683a6fa8dec41f27d4bd85a590218cf4786564525fd8c5c976",
+  "bytes": "e8c5e3ffff85c07508e81dfeffff33c0c35657682c057e00ff15b0a17a008bf885ff746b8b3530a17a0068a01c7b0057ffd668941c7b0057a380e88100ffd668881c7b0057a384e88100ffd668801c7b0057a388e88100ffd6833d84e8810000a38ce881007528a1f0a17a00a384e88100a1e8a17a00a388e88100a1e4a17a00c70580e88100c0237700a38ce881006857247700ff1580e8810083f8ffa32c7f8000744133ff688c0000004757e8cfd7ffff8bf085f65959742b56ff352c7f8000ff1588e8810085c0741ac7465428838000897e14ff1538a17a00834e04ff89068bc7eb07e841fdffff33c05f5ec3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tidtable.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tidtable.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\tidtable.obj"
+ },
+ "object_symbol": "__mtinit",
+ "section": ".text",
+ "compiled": {
+  "size": 239,
+  "sha256": "c22b2a62b61627119f11638279d0c94e783717e1ca372a5729dde65e1d5d873f",
+  "extent": 239,
+  "bytes": "e8c5e3ffff85c07508e81dfeffff33c0c35657682c057e00ff15b0a17a008bf885ff746b8b3530a17a0068a01c7b0057ffd668941c7b0057a380e88100ffd668881c7b0057a384e88100ffd668801c7b0057a388e88100ffd6833d84e8810000a38ce881007528a1f0a17a00a384e88100a1e8a17a00a388e88100a1e4a17a00c70580e88100c0237700a38ce881006857247700ff1580e8810083f8ffa32c7f8000744133ff688c0000004757e8cfd7ffff8bf085f65959742b56ff352c7f8000ff1588e8810085c0741ac7465428838000897e14ff1538a17a00834e04ff89068bc7eb07e841fdffff33c05f5ec3"
+ },
+ "relocated_sha256": "e4008f1b462f78683a6fa8dec41f27d4bd85a590218cf4786564525fd8c5c976",
+ "relocations": [
+  {
+   "offset": "0x1",
+   "va": "0x77259F",
+   "type": 20,
+   "symbol": "__mtinitlocks",
+   "candidates": [
+    "0x770968"
+   ],
+   "chosen": "0x770968",
+   "expected": "0xFFFFE3C5",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xA",
+   "va": "0x7725A8",
+   "type": 20,
+   "symbol": "__mtterm",
+   "candidates": [
+    "0x7723C9"
+   ],
+   "chosen": "0x7723C9",
+   "expected": "0xFFFFFE1D",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x14",
+   "va": "0x7725B2",
+   "type": 6,
+   "symbol": "??_C@_0N@MDJJJHMB@kernel32?4dll?$AA@",
+   "candidates": [
+    "0x7E052C"
+   ],
+   "chosen": "0x7E052C",
+   "expected": "0x7E052C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1A",
+   "va": "0x7725B8",
+   "type": 6,
+   "symbol": "__imp__GetModuleHandleA@4",
+   "candidates": [
+    "0x7AA1B0"
+   ],
+   "chosen": "0x7AA1B0",
+   "expected": "0x7AA1B0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x26",
+   "va": "0x7725C4",
+   "type": 6,
+   "symbol": "__imp__GetProcAddress@8",
+   "candidates": [
+    "0x7AA130"
+   ],
+   "chosen": "0x7AA130",
+   "expected": "0x7AA130",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2B",
+   "va": "0x7725C9",
+   "type": 6,
+   "symbol": "??_C@_08KNHFBNJ@FlsAlloc?$AA@",
+   "candidates": [
+    "0x7B1CA0"
+   ],
+   "chosen": "0x7B1CA0",
+   "expected": "0x7B1CA0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x33",
+   "va": "0x7725D1",
+   "type": 6,
+   "symbol": "??_C@_0M@GDNOONDI@FlsGetValue?$AA@",
+   "candidates": [
+    "0x7B1C94"
+   ],
+   "chosen": "0x7B1C94",
+   "expected": "0x7B1C94",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x39",
+   "va": "0x7725D7",
+   "type": 6,
+   "symbol": "_gpFlsAlloc",
+   "candidates": [
+    "0x81E880"
+   ],
+   "chosen": "0x81E880",
+   "expected": "0x81E880",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x40",
+   "va": "0x7725DE",
+   "type": 6,
+   "symbol": "??_C@_0M@JCPCPOEF@FlsSetValue?$AA@",
+   "candidates": [
+    "0x7B1C88"
+   ],
+   "chosen": "0x7B1C88",
+   "expected": "0x7B1C88",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x46",
+   "va": "0x7725E4",
+   "type": 6,
+   "symbol": "_gpFlsGetValue",
+   "candidates": [
+    "0x81E884"
+   ],
+   "chosen": "0x81E884",
+   "expected": "0x81E884",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x4D",
+   "va": "0x7725EB",
+   "type": 6,
+   "symbol": "??_C@_07PEJMOBNF@FlsFree?$AA@",
+   "candidates": [
+    "0x7B1C80"
+   ],
+   "chosen": "0x7B1C80",
+   "expected": "0x7B1C80",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x53",
+   "va": "0x7725F1",
+   "type": 6,
+   "symbol": "_gpFlsSetValue",
+   "candidates": [
+    "0x81E888"
+   ],
+   "chosen": "0x81E888",
+   "expected": "0x81E888",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x5B",
+   "va": "0x7725F9",
+   "type": 6,
+   "symbol": "_gpFlsGetValue",
+   "candidates": [
+    "0x81E884"
+   ],
+   "chosen": "0x81E884",
+   "expected": "0x81E884",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x61",
+   "va": "0x7725FF",
+   "type": 6,
+   "symbol": "_gpFlsFree",
+   "candidates": [
+    "0x81E88C"
+   ],
+   "chosen": "0x81E88C",
+   "expected": "0x81E88C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x68",
+   "va": "0x772606",
+   "type": 6,
+   "symbol": "__imp__TlsGetValue@4",
+   "candidates": [
+    "0x7AA1F0"
+   ],
+   "chosen": "0x7AA1F0",
+   "expected": "0x7AA1F0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x6D",
+   "va": "0x77260B",
+   "type": 6,
+   "symbol": "_gpFlsGetValue",
+   "candidates": [
+    "0x81E884"
+   ],
+   "chosen": "0x81E884",
+   "expected": "0x81E884",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x72",
+   "va": "0x772610",
+   "type": 6,
+   "symbol": "__imp__TlsSetValue@8",
+   "candidates": [
+    "0x7AA1E8"
+   ],
+   "chosen": "0x7AA1E8",
+   "expected": "0x7AA1E8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x77",
+   "va": "0x772615",
+   "type": 6,
+   "symbol": "_gpFlsSetValue",
+   "candidates": [
+    "0x81E888"
+   ],
+   "chosen": "0x81E888",
+   "expected": "0x81E888",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x7C",
+   "va": "0x77261A",
+   "type": 6,
+   "symbol": "__imp__TlsFree@4",
+   "candidates": [
+    "0x7AA1E4"
+   ],
+   "chosen": "0x7AA1E4",
+   "expected": "0x7AA1E4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x82",
+   "va": "0x772620",
+   "type": 6,
+   "symbol": "_gpFlsAlloc",
+   "candidates": [
+    "0x81E880"
+   ],
+   "chosen": "0x81E880",
+   "expected": "0x81E880",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x86",
+   "va": "0x772624",
+   "type": 6,
+   "symbol": "___crtTlsAlloc@4",
+   "candidates": [
+    "0x7723C0"
+   ],
+   "chosen": "0x7723C0",
+   "expected": "0x7723C0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8B",
+   "va": "0x772629",
+   "type": 6,
+   "symbol": "_gpFlsFree",
+   "candidates": [
+    "0x81E88C"
+   ],
+   "chosen": "0x81E88C",
+   "expected": "0x81E88C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x90",
+   "va": "0x77262E",
+   "type": 6,
+   "symbol": "__freefls@4",
+   "candidates": [
+    "0x772457"
+   ],
+   "chosen": "0x772457",
+   "expected": "0x772457",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x96",
+   "va": "0x772634",
+   "type": 6,
+   "symbol": "_gpFlsAlloc",
+   "candidates": [
+    "0x81E880"
+   ],
+   "chosen": "0x81E880",
+   "expected": "0x81E880",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x9E",
+   "va": "0x77263C",
+   "type": 6,
+   "symbol": "___tlsindex",
+   "candidates": [
+    "0x807F2C"
+   ],
+   "chosen": "0x807F2C",
+   "expected": "0x807F2C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xAE",
+   "va": "0x77264C",
+   "type": 20,
+   "symbol": "_calloc",
+   "candidates": [
+    "0x76FE1F"
+   ],
+   "chosen": "0x76FE1F",
+   "expected": "0xFFFFD7CF",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xBD",
+   "va": "0x77265B",
+   "type": 6,
+   "symbol": "___tlsindex",
+   "candidates": [
+    "0x807F2C"
+   ],
+   "chosen": "0x807F2C",
+   "expected": "0x807F2C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xC3",
+   "va": "0x772661",
+   "type": 6,
+   "symbol": "_gpFlsSetValue",
+   "candidates": [
+    "0x81E888"
+   ],
+   "chosen": "0x81E888",
+   "expected": "0x81E888",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xCE",
+   "va": "0x77266C",
+   "type": 6,
+   "symbol": "__XcptActTab",
+   "candidates": [
+    "0x808328"
+   ],
+   "chosen": "0x808328",
+   "expected": "0x808328",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xD7",
+   "va": "0x772675",
+   "type": 6,
+   "symbol": "__imp__GetCurrentThreadId@0",
+   "candidates": [
+    "0x7AA138"
+   ],
+   "chosen": "0x7AA138",
+   "expected": "0x7AA138",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xE6",
+   "va": "0x772684",
+   "type": 20,
+   "symbol": "__mtterm",
+   "candidates": [
+    "0x7723C9"
+   ],
+   "chosen": "0x7723C9",
+   "expected": "0xFFFFFD41",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

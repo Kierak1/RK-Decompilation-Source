@@ -1,0 +1,54 @@
+{
+ "address": "0x76F5E0",
+ "symbol_requested": "?_GetRangeOfTrysToCheck@@YAPBU_s_TryBlockMapEntry@@PBU_s_FuncInfo@@HHPAI1@Z",
+ "original": {
+  "size": 122,
+  "sha256": "15a0e4983cbe45339d195b003ee38428d2ff6660292d3025029f8a39ab9307d0",
+  "bytes": "558bec51837d0c005356578b7d088b770c8b5f108bc68945fc8975087c3883feff7505e8d41000008b4d104e8d04b68d04833948047d053b48087e0583feff750c8b4508ff4d0c8945fc897508837d0c007dcb8b45fc8b4d144689318b4d1889013b470c77043bf07605e88d1000005f8d04b65e8d04835bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_trnsctrl.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_trnsctrl.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\trnsctrl.obj"
+ },
+ "object_symbol": "?_GetRangeOfTrysToCheck@@YAPBU_s_TryBlockMapEntry@@PBU_s_FuncInfo@@HHPAI1@Z",
+ "section": ".text",
+ "compiled": {
+  "size": 122,
+  "sha256": "8446a63a5a09207e54b1d5f5d927f57e48a893da938558e23bbe8bad9bb97e43",
+  "extent": 122,
+  "bytes": "558bec51837d0c005356578b7d088b770c8b5f108bc68945fc8975087c3883feff7505e8d41000008b4d104e8d04b68d04833948047d053b48087e0583feff750c8b4508ff4d0c8945fc897508837d0c007dcb8b45fc8b4d144689318b4d1889013b470c77043bf07605e88d1000005f8d04b65e8d04835bc9c3"
+ },
+ "relocated_sha256": "15a0e4983cbe45339d195b003ee38428d2ff6660292d3025029f8a39ab9307d0",
+ "relocations": [
+  {
+   "offset": "0x24",
+   "va": "0x76F604",
+   "type": 20,
+   "symbol": "?_inconsistency@@YAXXZ",
+   "candidates": [
+    "0x7706DC"
+   ],
+   "chosen": "0x7706DC",
+   "expected": "0x10D4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x6B",
+   "va": "0x76F64B",
+   "type": 20,
+   "symbol": "?_inconsistency@@YAXXZ",
+   "candidates": [
+    "0x7706DC"
+   ],
+   "chosen": "0x7706DC",
+   "expected": "0x108D",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

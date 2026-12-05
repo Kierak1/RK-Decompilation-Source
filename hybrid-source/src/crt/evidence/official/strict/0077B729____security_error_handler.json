@@ -1,0 +1,368 @@
+{
+ "address": "0x77B729",
+ "symbol_requested": "___security_error_handler",
+ "original": {
+  "size": 328,
+  "sha256": "075930fb708fe777f2bbbbd7e896e932bfddcdf0153da3d46c97fd2543cc77b9",
+  "bytes": "68180100006860697b00e8d44fffffa1c88180008945e4a184eb810033c93bc1741f894dfcff750cff7508ffd05959834dfcffe90801000033c040c38b65e8ebee8b4508487416bf3c697b00c785d8feffff88687b00bed4000000eb14bf68687b00c785d8feffffc8677b00beb9000000884de068040100008d85dcfeffff5051ff1524a17a0085c075136830287b008d85dcfeffff50e8ab50ffff59598d9ddcfeffff8bc350e8cb4affff5983c00b83f83c76258bc350e8ba4affff8bd88d85dcfeffff83e83103d86a03682c287b0053e85010ffff83c41053e8974affff598d44300c83c00383e0fce8173bffff8965e88bf45756e84b50ffffbf60047c005756e84f50ffff68bc677b0056e84450ffff5356e83d50ffff5756e83650ffffffb5d8feffff56e82a50ffff681020010068e8277b0056e81404000083c43c6a03e80714ffffcc",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_secfail.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_secfail.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\secfail.obj"
+ },
+ "object_symbol": "___security_error_handler",
+ "section": ".text",
+ "compiled": {
+  "size": 328,
+  "sha256": "876dcd21013b6d71d08f97ad9ec3b8a028f15b03c53d19e4288c5c2735ac4fa3",
+  "extent": 328,
+  "bytes": "68180100006860697b00e8d44fffffa1c88180008945e4a184eb810033c93bc1741f894dfcff750cff7508ffd05959834dfcffe90801000033c040c38b65e8ebee8b4508487416bf3c697b00c785d8feffff88687b00bed4000000eb14bf68687b00c785d8feffffc8677b00beb9000000884de068040100008d85dcfeffff5051ff1524a17a0085c075136830287b008d85dcfeffff50e8ab50ffff59598d9ddcfeffff8bc350e8cb4affff5983c00b83f83c76258bc350e8ba4affff8bd88d85dcfeffff83e83103d86a03682c287b0053e85010ffff83c41053e8974affff598d44300c83c00383e0fce8173bffff8965e88bf45756e84b50ffffbf60047c005756e84f50ffff68bc677b0056e84450ffff5356e83d50ffff5756e83650ffffffb5d8feffff56e82a50ffff681020010068e8277b0056e81404000083c43c6a03e80714ffffcc"
+ },
+ "relocated_sha256": "075930fb708fe777f2bbbbd7e896e932bfddcdf0153da3d46c97fd2543cc77b9",
+ "relocations": [
+  {
+   "offset": "0x6",
+   "va": "0x77B72F",
+   "type": 6,
+   "symbol": "$T20027",
+   "candidates": [
+    "0x7B6960"
+   ],
+   "chosen": "0x7B6960",
+   "expected": "0x7B6960",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xB",
+   "va": "0x77B734",
+   "type": 20,
+   "symbol": "__SEH_prolog",
+   "candidates": [
+    "0x77070C"
+   ],
+   "chosen": "0x77070C",
+   "expected": "0xFFFF4FD4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x10",
+   "va": "0x77B739",
+   "type": 6,
+   "symbol": "___security_cookie",
+   "candidates": [
+    "0x8081C8"
+   ],
+   "chosen": "0x8081C8",
+   "expected": "0x8081C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x18",
+   "va": "0x77B741",
+   "type": 6,
+   "symbol": "_user_handler",
+   "candidates": [
+    "0x81EB84"
+   ],
+   "chosen": "0x81EB84",
+   "expected": "0x81EB84",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x48",
+   "va": "0x77B771",
+   "type": 6,
+   "symbol": "??_C@_0CD@GMKACBEK@Unknown?5security?5failure?5detecte@",
+   "candidates": [
+    "0x7B693C"
+   ],
+   "chosen": "0x7B693C",
+   "expected": "0x7B693C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x52",
+   "va": "0x77B77B",
+   "type": 6,
+   "symbol": "??_C@_0LB@BPLHHLFD@A?5security?5error?5of?5unknown?5caus@",
+   "candidates": [
+    "0x7B6888"
+   ],
+   "chosen": "0x7B6888",
+   "expected": "0x7B6888",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x5E",
+   "va": "0x77B787",
+   "type": 6,
+   "symbol": "??_C@_0BJ@MDEKIEOJ@Buffer?5overrun?5detected?$CB?$AA@",
+   "candidates": [
+    "0x7B6868"
+   ],
+   "chosen": "0x7B6868",
+   "expected": "0x7B6868",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x68",
+   "va": "0x77B791",
+   "type": 6,
+   "symbol": "??_C@_0KA@JEHFIFGP@A?5buffer?5overrun?5has?5been?5detect@",
+   "candidates": [
+    "0x7B67C8"
+   ],
+   "chosen": "0x7B67C8",
+   "expected": "0x7B67C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x83",
+   "va": "0x77B7AC",
+   "type": 6,
+   "symbol": "__imp__GetModuleFileNameA@12",
+   "candidates": [
+    "0x7AA124"
+   ],
+   "chosen": "0x7AA124",
+   "expected": "0x7AA124",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8C",
+   "va": "0x77B7B5",
+   "type": 6,
+   "symbol": "??_C@_0BH@DNAGHKFM@?$DMprogram?5name?5unknown?$DO?$AA@",
+   "candidates": [
+    "0x7B2830"
+   ],
+   "chosen": "0x7B2830",
+   "expected": "0x7B2830",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x98",
+   "va": "0x77B7C1",
+   "type": 20,
+   "symbol": "_strcpy",
+   "candidates": [
+    "0x770870"
+   ],
+   "chosen": "0x770870",
+   "expected": "0xFFFF50AB",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xA8",
+   "va": "0x77B7D1",
+   "type": 20,
+   "symbol": "_strlen",
+   "candidates": [
+    "0x7702A0"
+   ],
+   "chosen": "0x7702A0",
+   "expected": "0xFFFF4ACB",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xB9",
+   "va": "0x77B7E2",
+   "type": 20,
+   "symbol": "_strlen",
+   "candidates": [
+    "0x7702A0"
+   ],
+   "chosen": "0x7702A0",
+   "expected": "0xFFFF4ABA",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xCD",
+   "va": "0x77B7F6",
+   "type": 6,
+   "symbol": "??_C@_03KHICJKCI@?4?4?4?$AA@",
+   "candidates": [
+    "0x7B282C"
+   ],
+   "chosen": "0x7B282C",
+   "expected": "0x7B282C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xD3",
+   "va": "0x77B7FC",
+   "type": 20,
+   "symbol": "_strncpy",
+   "candidates": [
+    "0x76C850"
+   ],
+   "chosen": "0x76C850",
+   "expected": "0xFFFF1050",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xDC",
+   "va": "0x77B805",
+   "type": 20,
+   "symbol": "_strlen",
+   "candidates": [
+    "0x7702A0"
+   ],
+   "chosen": "0x7702A0",
+   "expected": "0xFFFF4A97",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xEC",
+   "va": "0x77B815",
+   "type": 20,
+   "symbol": "__alloca_probe",
+   "candidates": [
+    "0x76F330"
+   ],
+   "chosen": "0x76F330",
+   "expected": "0xFFFF3B17",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xF8",
+   "va": "0x77B821",
+   "type": 20,
+   "symbol": "_strcpy",
+   "candidates": [
+    "0x770870"
+   ],
+   "chosen": "0x770870",
+   "expected": "0xFFFF504B",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xFD",
+   "va": "0x77B826",
+   "type": 6,
+   "symbol": "??_C@_02PHMGELLB@?6?6?$AA@",
+   "candidates": [
+    "0x7C0460"
+   ],
+   "chosen": "0x7C0460",
+   "expected": "0x7C0460",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x104",
+   "va": "0x77B82D",
+   "type": 20,
+   "symbol": "_strcat",
+   "candidates": [
+    "0x770880"
+   ],
+   "chosen": "0x770880",
+   "expected": "0xFFFF504F",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x109",
+   "va": "0x77B832",
+   "type": 6,
+   "symbol": "??_C@_09KLGCKDOD@Program?3?5?$AA@",
+   "candidates": [
+    "0x7B67BC"
+   ],
+   "chosen": "0x7B67BC",
+   "expected": "0x7B67BC",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x10F",
+   "va": "0x77B838",
+   "type": 20,
+   "symbol": "_strcat",
+   "candidates": [
+    "0x770880"
+   ],
+   "chosen": "0x770880",
+   "expected": "0xFFFF5044",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x116",
+   "va": "0x77B83F",
+   "type": 20,
+   "symbol": "_strcat",
+   "candidates": [
+    "0x770880"
+   ],
+   "chosen": "0x770880",
+   "expected": "0xFFFF503D",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x11D",
+   "va": "0x77B846",
+   "type": 20,
+   "symbol": "_strcat",
+   "candidates": [
+    "0x770880"
+   ],
+   "chosen": "0x770880",
+   "expected": "0xFFFF5036",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x129",
+   "va": "0x77B852",
+   "type": 20,
+   "symbol": "_strcat",
+   "candidates": [
+    "0x770880"
+   ],
+   "chosen": "0x770880",
+   "expected": "0xFFFF502A",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x133",
+   "va": "0x77B85C",
+   "type": 6,
+   "symbol": "??_C@_0CF@GOGNBNAK@Microsoft?5Visual?5C?$CL?$CL?5Runtime?5Lib@",
+   "candidates": [
+    "0x7B27E8"
+   ],
+   "chosen": "0x7B27E8",
+   "expected": "0x7B27E8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x139",
+   "va": "0x77B862",
+   "type": 20,
+   "symbol": "___crtMessageBoxA",
+   "candidates": [
+    "0x77BC7A"
+   ],
+   "chosen": "0x77BC7A",
+   "expected": "0x414",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x143",
+   "va": "0x77B86C",
+   "type": 20,
+   "symbol": "__exit",
+   "candidates": [
+    "0x76CC77",
+    "0x76CC66",
+    "0x76F1D8"
+   ],
+   "chosen": "0x76CC77",
+   "expected": "0xFFFF1407",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

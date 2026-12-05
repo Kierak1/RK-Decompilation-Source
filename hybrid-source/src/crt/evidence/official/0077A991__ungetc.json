@@ -1,0 +1,42 @@
+{
+ "address": "0x77A991",
+ "symbol_requested": "_ungetc",
+ "original": {
+  "size": 108,
+  "sha256": "3195df3c65abc7afcb3c5a5af40e3ab26c7aaeed8b22e06f543fd3572b3dedb0",
+  "bytes": "538b5c240883fbff5674418b7424108b460ca801750884c07932a802752e837e0800750756e836fcffff598b063b46087509837e04007514408906ff0ef6460c408b06740d3818740b40890683c8ff5e5bc388188b460cff460483e0ef83c80189460c8bc325ff000000ebe3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libc.lib_build_intel_st_obj_ungetc.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libc.lib_build_intel_st_obj_ungetc.obj",
+  "library": "libc.lib",
+  "member": "build\\intel\\st_obj\\ungetc.obj"
+ },
+ "object_symbol": "_ungetc",
+ "section": ".text",
+ "compiled": {
+  "size": 108,
+  "sha256": "32cb272c26d8147bab099455c6d97f5cf655013c941fc798dca5adb160430b28",
+  "extent": 108,
+  "bytes": "538b5c240883fbff5674418b7424108b460ca801750884c07932a802752e837e0800750756e836fcffff598b063b46087509837e04007514408906ff0ef6460c408b06740d3818740b40890683c8ff5e5bc388188b460cff460483e0ef83c80189460c8bc325ff000000ebe3"
+ },
+ "relocated_sha256": "3195df3c65abc7afcb3c5a5af40e3ab26c7aaeed8b22e06f543fd3572b3dedb0",
+ "relocations": [
+  {
+   "offset": "0x26",
+   "va": "0x77A9B7",
+   "type": 20,
+   "symbol": "__getbuf",
+   "candidates": [
+    "0x77A5F1"
+   ],
+   "chosen": "0x77A5F1",
+   "expected": "0xFFFFFC36",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

@@ -1,0 +1,42 @@
+{
+ "address": "0x77517F",
+ "symbol_requested": "__itoa",
+ "original": {
+  "size": 42,
+  "sha256": "b72167cbb54be4f87b2e790295f390fe5cc759f291427dbb9009e96d922e9962",
+  "bytes": "558bec837d100a8b4508750a85c07d066a016a0aeb056a00ff75108b4d0ce89fffffff8b450c59595dc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_xtoa.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_xtoa.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\xtoa.obj"
+ },
+ "object_symbol": "__itoa",
+ "section": ".text",
+ "compiled": {
+  "size": 42,
+  "sha256": "4b1a621ae10a52f44290663518213ccf899afe07661053edefdb46fd152e2900",
+  "extent": 42,
+  "bytes": "558bec837d100a8b4508750a85c07d066a016a0aeb056a00ff75108b4d0ce89fffffff8b450c59595dc3"
+ },
+ "relocated_sha256": "b72167cbb54be4f87b2e790295f390fe5cc759f291427dbb9009e96d922e9962",
+ "relocations": [
+  {
+   "offset": "0x1F",
+   "va": "0x77519E",
+   "type": 20,
+   "symbol": "_xtoa",
+   "candidates": [
+    "0x775141"
+   ],
+   "chosen": "0x775141",
+   "expected": "0xFFFFFF9F",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

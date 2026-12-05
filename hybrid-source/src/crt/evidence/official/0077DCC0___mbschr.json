@@ -1,0 +1,27 @@
+{
+ "address": "0x77DCC0",
+ "symbol_requested": "__mbschr",
+ "original": {
+  "size": 123,
+  "sha256": "8b60e514f638ac286b5277f146e0416348b448096e247b4944e2d79f43a46708",
+  "bytes": "558bece81e47ffff8b40603b05744fa7007405e8106effff8378080075065de9ace3feff8b4d085356eb2f0fb6f2f644061d04741c418a1984db743b0fb7d20fb6f3c1e2080bd639550c750d8d41ffeb220fb7f239750c740a41660fb6116685d275c88b450c0fb7d22bc2f7d81bc0f7d023c15e5b5dc333c0ebf8",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mbschr.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mbschr.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\mbschr.obj"
+ },
+ "object_symbol": "__mbschr",
+ "section": ".text",
+ "compiled": {
+  "size": 123,
+  "sha256": "0bbe7f1e4f1fa1a8c14a345eda9f4080d269856ec76c77c3bf632a19bfd50a79",
+  "extent": 123
+ },
+ "match": false,
+ "error": "unresolved symbol '___ptmbcinfo' at section+0xD",
+ "first_diff_offset": null
+}

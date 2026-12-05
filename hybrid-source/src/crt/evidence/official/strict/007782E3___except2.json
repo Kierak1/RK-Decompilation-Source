@@ -1,0 +1,138 @@
+{
+ "address": "0x7782E3",
+ "symbol_requested": "__except2",
+ "original": {
+  "size": 201,
+  "sha256": "8ac9933ac70dec7dd7b849c51d14f32c6c60b98c5bbe48ed71683c0627ce90ba",
+  "bytes": "558bec83e4f081ec80000000a1c8818000ff7528898424800000008d452050ff7508e858fbffff83c40c85c075348b442440dd451883e0e3dd5c243083c803894424408d4520508d451050ff750c8d4528ff7508508d44241450e87bf8ffff83c418ff7508e861fdffff83c404833d6087800000752c85c07428ff7528dd452083ec18dd5c2410dd4518dd5c2408dd4510dd1c24ff750c50e85bfdffff83c424eb1a50e8fbfcffffc70424ffff0000ff7528e829000000dd452059598b4c247ce873ceffff8be55dc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_fpexcept.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_fpexcept.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\fpexcept.obj"
+ },
+ "object_symbol": "__except2",
+ "section": ".text",
+ "compiled": {
+  "size": 201,
+  "sha256": "5ac6ae290131d7eccc5b871ab80fb56c0b6fd9c4b09fea86e148b07c02112c08",
+  "extent": 201,
+  "bytes": "558bec83e4f081ec80000000a1c8818000ff7528898424800000008d452050ff7508e858fbffff83c40c85c075348b442440dd451883e0e3dd5c243083c803894424408d4520508d451050ff750c8d4528ff7508508d44241450e87bf8ffff83c418ff7508e861fdffff83c404833d6087800000752c85c07428ff7528dd452083ec18dd5c2410dd4518dd5c2408dd4510dd1c24ff750c50e85bfdffff83c424eb1a50e8fbfcffffc70424ffff0000ff7528e829000000dd452059598b4c247ce873ceffff8be55dc3"
+ },
+ "relocated_sha256": "8ac9933ac70dec7dd7b849c51d14f32c6c60b98c5bbe48ed71683c0627ce90ba",
+ "relocations": [
+  {
+   "offset": "0xD",
+   "va": "0x7782F0",
+   "type": 6,
+   "symbol": "___security_cookie",
+   "candidates": [
+    "0x8081C8"
+   ],
+   "chosen": "0x8081C8",
+   "expected": "0x8081C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x23",
+   "va": "0x778306",
+   "type": 20,
+   "symbol": "__handle_exc",
+   "candidates": [
+    "0x777E62"
+   ],
+   "chosen": "0x777E62",
+   "expected": "0xFFFFFB58",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x5B",
+   "va": "0x77833E",
+   "type": 20,
+   "symbol": "__raise_exc",
+   "candidates": [
+    "0x777BBD"
+   ],
+   "chosen": "0x777BBD",
+   "expected": "0xFFFFF87B",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x66",
+   "va": "0x778349",
+   "type": 20,
+   "symbol": "__errcode",
+   "candidates": [
+    "0x7780AE"
+   ],
+   "chosen": "0x7780AE",
+   "expected": "0xFFFFFD61",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x6F",
+   "va": "0x778352",
+   "type": 6,
+   "symbol": "__matherr_flag",
+   "candidates": [
+    "0x808760"
+   ],
+   "chosen": "0x808760",
+   "expected": "0x808760",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x99",
+   "va": "0x77837C",
+   "type": 20,
+   "symbol": "__umatherr",
+   "candidates": [
+    "0x7780DB"
+   ],
+   "chosen": "0x7780DB",
+   "expected": "0xFFFFFD5B",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xA4",
+   "va": "0x778387",
+   "type": 20,
+   "symbol": "__set_errno",
+   "candidates": [
+    "0x778086"
+   ],
+   "chosen": "0x778086",
+   "expected": "0xFFFFFCFB",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xB3",
+   "va": "0x778396",
+   "type": 20,
+   "symbol": "__ctrlfp",
+   "candidates": [
+    "0x7783C3"
+   ],
+   "chosen": "0x7783C3",
+   "expected": "0x29",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xC1",
+   "va": "0x7783A4",
+   "type": 20,
+   "symbol": "@__security_check_cookie@4",
+   "candidates": [
+    "0x77521B"
+   ],
+   "chosen": "0x77521B",
+   "expected": "0xFFFFCE73",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

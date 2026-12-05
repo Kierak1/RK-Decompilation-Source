@@ -1,0 +1,29 @@
+{
+ "address": "0x77008B",
+ "symbol_requested": "RETSIGN",
+ "original": {
+  "size": 6,
+  "sha256": "50aa8b0f37435e1702a33385edb6072ae50e99d14869b536e56f7d8bc73d93e9",
+  "bytes": "c1fa1f8bc2c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_llshr.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_llshr.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\llshr.obj"
+ },
+ "object_symbol": "RETSIGN",
+ "section": ".text",
+ "compiled": {
+  "size": 6,
+  "sha256": "50aa8b0f37435e1702a33385edb6072ae50e99d14869b536e56f7d8bc73d93e9",
+  "extent": 6,
+  "bytes": "c1fa1f8bc2c3"
+ },
+ "relocated_sha256": "50aa8b0f37435e1702a33385edb6072ae50e99d14869b536e56f7d8bc73d93e9",
+ "relocations": [],
+ "match": true,
+ "first_diff_offset": null
+}

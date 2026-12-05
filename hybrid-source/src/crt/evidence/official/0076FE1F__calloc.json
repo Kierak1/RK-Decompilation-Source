@@ -1,0 +1,27 @@
+{
+ "address": "0x76FE1F",
+ "symbol_requested": "_calloc",
+ "original": {
+  "size": 187,
+  "sha256": "1ebdcfda850f3edc45c40232474c04c7e46149631d9e9dfc3d8afd85065cc3f7",
+  "bytes": "6a1068901b7b00e8e10800008b75080faf750c8975e085f675014633ff897de483fee07765833de852a70003754783c60f83e6f089750c8b5de03b1dd452a70077336a04e8530c000059217dfc53e8b1180000598945e4834dfcffe84a0000008b7de485ff7412ff75e06a0057e87f91000083c40c85ff753a566a08ff35e452a700ff1598a27a008bf885ff7525393da8e88100741d56e8c10300005985c00f8576ffffffeb0e8b750c6a04e8360b000059c38bc7e86e080000c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_calloc.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_calloc.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\calloc.obj"
+ },
+ "object_symbol": "_calloc",
+ "section": ".text",
+ "compiled": {
+  "size": 187,
+  "sha256": "2cb1ce53305d7c20da5dfd8c283218c327e38c7c43b06c152268d0f42b2846a2",
+  "extent": 187
+ },
+ "match": false,
+ "error": "unresolved symbol '___active_heap' at section+0x27",
+ "first_diff_offset": null
+}

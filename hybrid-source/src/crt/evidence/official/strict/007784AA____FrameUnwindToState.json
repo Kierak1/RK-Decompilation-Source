@@ -1,0 +1,150 @@
+{
+ "address": "0x7784AA",
+ "symbol_requested": "___FrameUnwindToState",
+ "original": {
+  "size": 206,
+  "sha256": "832e2dce301605d4bbcae877411047ff6422ae050e1d0918d68052eeb4ce3076",
+  "bytes": "6a106850297b00e85682ffff8b5d088b73088975e4e8229fffff0584000000ff008365fc008b7d103b7514746483feff7e053b77047c05e8f681ffff8bc6c1e0038b4f0803c88b318975e0c745fc010000008379040074158973086803010000538b4f08ff740104e8d90700008365fc00eb198b45ece867ffffffc38b65e88365fc008b7d108b5d088b75e08975e4eb97834dfcffe8190000003b75147405e88e81ffff897308e8f181ffffc38b5d088b75e4e8849effff83b884000000007e0ce8769effff0584000000ff08c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_frame.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_frame.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\frame.obj"
+ },
+ "object_symbol": "___FrameUnwindToState",
+ "section": ".text",
+ "compiled": {
+  "size": 206,
+  "sha256": "bc96c8ec992daac10c6a796c719104cb7814f611ed60e5b37986df153d1d4e8c",
+  "extent": 206,
+  "bytes": "6a106850297b00e85682ffff8b5d088b73088975e4e8229fffff0584000000ff008365fc008b7d103b7514746483feff7e053b77047c05e8f681ffff8bc6c1e0038b4f0803c88b318975e0c745fc010000008379040074158973086803010000538b4f08ff740104e8d90700008365fc00eb198b45ece867ffffffc38b65e88365fc008b7d108b5d088b75e08975e4eb97834dfcffe8190000003b75147405e88e81ffff897308e8f181ffffc38b5d088b75e4e8849effff83b884000000007e0ce8769effff0584000000ff08c3"
+ },
+ "relocated_sha256": "832e2dce301605d4bbcae877411047ff6422ae050e1d0918d68052eeb4ce3076",
+ "relocations": [
+  {
+   "offset": "0x3",
+   "va": "0x7784AD",
+   "type": 6,
+   "symbol": "$T19981",
+   "candidates": [
+    "0x7B2950"
+   ],
+   "chosen": "0x7B2950",
+   "expected": "0x7B2950",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8",
+   "va": "0x7784B2",
+   "type": 20,
+   "symbol": "__SEH_prolog",
+   "candidates": [
+    "0x77070C"
+   ],
+   "chosen": "0x77070C",
+   "expected": "0xFFFF8256",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x16",
+   "va": "0x7784C0",
+   "type": 20,
+   "symbol": "__getptd",
+   "candidates": [
+    "0x7723E6"
+   ],
+   "chosen": "0x7723E6",
+   "expected": "0xFFFF9F22",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x38",
+   "va": "0x7784E2",
+   "type": 20,
+   "symbol": "?_inconsistency@@YAXXZ",
+   "candidates": [
+    "0x7706DC"
+   ],
+   "chosen": "0x7706DC",
+   "expected": "0xFFFF81F6",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x69",
+   "va": "0x778513",
+   "type": 20,
+   "symbol": "__CallSettingFrame@12",
+   "candidates": [
+    "0x778CF0"
+   ],
+   "chosen": "0x778CF0",
+   "expected": "0x7D9",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x77",
+   "va": "0x778521",
+   "type": 20,
+   "symbol": "?FrameUnwindFilter@@YAHPAU_EXCEPTION_POINTERS@@@Z",
+   "candidates": [
+    "0x77848C"
+   ],
+   "chosen": "0x77848C",
+   "expected": "0xFFFFFF67",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xA0",
+   "va": "0x77854A",
+   "type": 20,
+   "symbol": "?_inconsistency@@YAXXZ",
+   "candidates": [
+    "0x7706DC"
+   ],
+   "chosen": "0x7706DC",
+   "expected": "0xFFFF818E",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xA8",
+   "va": "0x778552",
+   "type": 20,
+   "symbol": "__SEH_epilog",
+   "candidates": [
+    "0x770747"
+   ],
+   "chosen": "0x770747",
+   "expected": "0xFFFF81F1",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xB4",
+   "va": "0x77855E",
+   "type": 20,
+   "symbol": "__getptd",
+   "candidates": [
+    "0x7723E6"
+   ],
+   "chosen": "0x7723E6",
+   "expected": "0xFFFF9E84",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xC2",
+   "va": "0x77856C",
+   "type": 20,
+   "symbol": "__getptd",
+   "candidates": [
+    "0x7723E6"
+   ],
+   "chosen": "0x7723E6",
+   "expected": "0xFFFF9E76",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

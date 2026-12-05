@@ -1,0 +1,90 @@
+{
+ "address": "0x7756C0",
+ "symbol_requested": "__cftof2",
+ "original": {
+  "size": 156,
+  "sha256": "bd77e24298e4e4ea3c468a2775b42c617676cf87e0deccf535735beae6a50b00",
+  "bytes": "558bec53568bf08b460448807d100057741b3b450c751633c9833e2d0f94c103c8034d088bc1c60030c6400100833e2d8b5d087504c6032d438b460433ff4785c07f0d8bc3e87ffeffffc6033043eb0203d8837d0c007e3c8bc3e86afeffffa0d081800088038b76044385f67d26f7de807d1000750539750c7c0389750c8b7d0c8bc3e841feffff576a3053e8bf38000083c40c8b45085f5e5b5dc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_cvt.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_cvt.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\cvt.obj"
+ },
+ "object_symbol": "__cftof2",
+ "section": ".text",
+ "compiled": {
+  "size": 156,
+  "sha256": "ac7a05bf0d88eafed39b58045c5cf611d9cdcb1519b5d027b3fe3b96ebb5e5f4",
+  "extent": 156,
+  "bytes": "558bec53568bf08b460448807d100057741b3b450c751633c9833e2d0f94c103c8034d088bc1c60030c6400100833e2d8b5d087504c6032d438b460433ff4785c07f0d8bc3e87ffeffffc6033043eb0203d8837d0c007e3c8bc3e86afeffffa0d081800088038b76044385f67d26f7de807d1000750539750c7c0389750c8b7d0c8bc3e841feffff576a3053e8bf38000083c40c8b45085f5e5b5dc3"
+ },
+ "relocated_sha256": "bd77e24298e4e4ea3c468a2775b42c617676cf87e0deccf535735beae6a50b00",
+ "relocations": [
+  {
+   "offset": "0x46",
+   "va": "0x775706",
+   "type": 20,
+   "symbol": "__shift",
+   "candidates": [
+    "0x775589"
+   ],
+   "chosen": "0x775589",
+   "expected": "0xFFFFFE7F",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x5B",
+   "va": "0x77571B",
+   "type": 20,
+   "symbol": "__shift",
+   "candidates": [
+    "0x775589"
+   ],
+   "chosen": "0x775589",
+   "expected": "0xFFFFFE6A",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x60",
+   "va": "0x775720",
+   "type": 6,
+   "symbol": "___decimal_point",
+   "candidates": [
+    "0x8081D0"
+   ],
+   "chosen": "0x8081D0",
+   "expected": "0x8081D0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x84",
+   "va": "0x775744",
+   "type": 20,
+   "symbol": "__shift",
+   "candidates": [
+    "0x775589"
+   ],
+   "chosen": "0x775589",
+   "expected": "0xFFFFFE41",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8D",
+   "va": "0x77574D",
+   "type": 20,
+   "symbol": "_memset",
+   "candidates": [
+    "0x779010"
+   ],
+   "chosen": "0x779010",
+   "expected": "0x38BF",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

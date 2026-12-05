@@ -1,0 +1,90 @@
+{
+ "address": "0x76DFEB",
+ "symbol_requested": "_clock",
+ "original": {
+  "size": 67,
+  "sha256": "afc671345cab5c5f3d30a32a265365372dea8a2fa7a5f0227e9208fe4a84ab7b",
+  "bytes": "558bec5151578d45f850ff159ca17a006a016a006a00ff75fce8072000002b0500e781008b4df81b1504e7810033ff5703c1681027000013d75250e8a57900005fc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_clock.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_clock.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\clock.obj"
+ },
+ "object_symbol": "_clock",
+ "section": ".text",
+ "compiled": {
+  "size": 67,
+  "sha256": "8f0f693fedc52032a82a189c10a602733a2342219f385075bf0444653bcf28d8",
+  "extent": 67,
+  "bytes": "558bec5151578d45f850ff159ca17a006a016a006a00ff75fce8072000002b0500e781008b4df81b1504e7810033ff5703c1681027000013d75250e8a57900005fc9c3"
+ },
+ "relocated_sha256": "afc671345cab5c5f3d30a32a265365372dea8a2fa7a5f0227e9208fe4a84ab7b",
+ "relocations": [
+  {
+   "offset": "0xC",
+   "va": "0x76DFF7",
+   "type": 6,
+   "symbol": "__imp__GetSystemTimeAsFileTime@4",
+   "candidates": [
+    "0x7AA19C"
+   ],
+   "chosen": "0x7AA19C",
+   "expected": "0x7AA19C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1A",
+   "va": "0x76E005",
+   "type": 20,
+   "symbol": "__allmul",
+   "candidates": [
+    "0x770010"
+   ],
+   "chosen": "0x770010",
+   "expected": "0x2007",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x20",
+   "va": "0x76E00B",
+   "type": 6,
+   "symbol": "_start_tics",
+   "candidates": [
+    "0x81E700"
+   ],
+   "chosen": "0x81E700",
+   "expected": "0x81E700",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x29",
+   "va": "0x76E014",
+   "type": 6,
+   "symbol": "_start_tics",
+   "candidates": [
+    "0x81E700"
+   ],
+   "chosen": "0x81E700",
+   "expected": "0x81E704",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x3C",
+   "va": "0x76E027",
+   "type": 20,
+   "symbol": "__aulldiv",
+   "candidates": [
+    "0x7759D0"
+   ],
+   "chosen": "0x7759D0",
+   "expected": "0x79A5",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

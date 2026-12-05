@@ -1,0 +1,186 @@
+{
+ "address": "0x77A566",
+ "symbol_requested": "___crtInitCritSecAndSpinCount",
+ "original": {
+  "size": 139,
+  "sha256": "479ec5bb8c936c3c28602cf576dc413b9513f649f80cec0c14737eb9441e0cc9",
+  "bytes": "6a106880677b00e89a61ffffa17ceb810085c07537833db8e68100017424682c057e00ff15b0a17a0085c074156858677b0050ff1530a17a00a37ceb810085c0750ab856a57700a37ceb81008365fc00ff750cff7508ffd08945e0eb248b45ec8b008b008945e433c040c38b65e8817de4170000c075086a08ff158ca17a0033c0834dfcffe85761ffffc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_initcrit.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_initcrit.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\initcrit.obj"
+ },
+ "object_symbol": "___crtInitCritSecAndSpinCount",
+ "section": ".text",
+ "compiled": {
+  "size": 139,
+  "sha256": "2730ad81688f8e789833dd7d2a8048bfd9e4e26f51a09d0d2161ff3b4123cc43",
+  "extent": 139,
+  "bytes": "6a106880677b00e89a61ffffa17ceb810085c07537833db8e68100017424682c057e00ff15b0a17a0085c074156858677b0050ff1530a17a00a37ceb810085c0750ab856a57700a37ceb81008365fc00ff750cff7508ffd08945e0eb248b45ec8b008b008945e433c040c38b65e8817de4170000c075086a08ff158ca17a0033c0834dfcffe85761ffffc3"
+ },
+ "relocated_sha256": "479ec5bb8c936c3c28602cf576dc413b9513f649f80cec0c14737eb9441e0cc9",
+ "relocations": [
+  {
+   "offset": "0x3",
+   "va": "0x77A569",
+   "type": 6,
+   "symbol": "$T19908",
+   "candidates": [
+    "0x7B6780"
+   ],
+   "chosen": "0x7B6780",
+   "expected": "0x7B6780",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8",
+   "va": "0x77A56E",
+   "type": 20,
+   "symbol": "__SEH_prolog",
+   "candidates": [
+    "0x77070C"
+   ],
+   "chosen": "0x77070C",
+   "expected": "0xFFFF619A",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xD",
+   "va": "0x77A573",
+   "type": 6,
+   "symbol": "?__crtInitCritSecAndSpinCount@?1??0@@9@9",
+   "candidates": [
+    "0x81EB7C"
+   ],
+   "chosen": "0x81EB7C",
+   "expected": "0x81EB7C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x17",
+   "va": "0x77A57D",
+   "type": 6,
+   "symbol": "__osplatform",
+   "candidates": [
+    "0x81E6B8"
+   ],
+   "chosen": "0x81E6B8",
+   "expected": "0x81E6B8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1F",
+   "va": "0x77A585",
+   "type": 6,
+   "symbol": "??_C@_0N@MDJJJHMB@kernel32?4dll?$AA@",
+   "candidates": [
+    "0x7E052C"
+   ],
+   "chosen": "0x7E052C",
+   "expected": "0x7E052C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x25",
+   "va": "0x77A58B",
+   "type": 6,
+   "symbol": "__imp__GetModuleHandleA@4",
+   "candidates": [
+    "0x7AA1B0"
+   ],
+   "chosen": "0x7AA1B0",
+   "expected": "0x7AA1B0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2E",
+   "va": "0x77A594",
+   "type": 6,
+   "symbol": "??_C@_0CG@PKBDLMEO@InitializeCriticalSectionAndSpin@",
+   "candidates": [
+    "0x7B6758"
+   ],
+   "chosen": "0x7B6758",
+   "expected": "0x7B6758",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x35",
+   "va": "0x77A59B",
+   "type": 6,
+   "symbol": "__imp__GetProcAddress@8",
+   "candidates": [
+    "0x7AA130"
+   ],
+   "chosen": "0x7AA130",
+   "expected": "0x7AA130",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x3A",
+   "va": "0x77A5A0",
+   "type": 6,
+   "symbol": "?__crtInitCritSecAndSpinCount@?1??0@@9@9",
+   "candidates": [
+    "0x81EB7C"
+   ],
+   "chosen": "0x81EB7C",
+   "expected": "0x81EB7C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x43",
+   "va": "0x77A5A9",
+   "type": 6,
+   "symbol": "___crtInitCritSecNoSpinCount@8",
+   "candidates": [
+    "0x77A556"
+   ],
+   "chosen": "0x77A556",
+   "expected": "0x77A556",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x48",
+   "va": "0x77A5AE",
+   "type": 6,
+   "symbol": "?__crtInitCritSecAndSpinCount@?1??0@@9@9",
+   "candidates": [
+    "0x81EB7C"
+   ],
+   "chosen": "0x81EB7C",
+   "expected": "0x81EB7C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x7B",
+   "va": "0x77A5E1",
+   "type": 6,
+   "symbol": "__imp__SetLastError@4",
+   "candidates": [
+    "0x7AA18C"
+   ],
+   "chosen": "0x7AA18C",
+   "expected": "0x7AA18C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x86",
+   "va": "0x77A5EC",
+   "type": 20,
+   "symbol": "__SEH_epilog",
+   "candidates": [
+    "0x770747"
+   ],
+   "chosen": "0x770747",
+   "expected": "0xFFFF6157",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

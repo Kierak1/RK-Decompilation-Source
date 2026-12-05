@@ -1,0 +1,54 @@
+{
+ "address": "0x77521B",
+ "symbol_requested": "@__security_check_cookie@4",
+ "original": {
+  "size": 14,
+  "sha256": "948a39760b73b08c444ae1675b25fe320de2606c29f5e8b6caa7d9f8f60324b3",
+  "bytes": "3b0dc88180007501c3e9c1ffffff",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_secchk.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_secchk.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\secchk.obj"
+ },
+ "object_symbol": "@__security_check_cookie@4",
+ "section": ".text",
+ "compiled": {
+  "size": 14,
+  "sha256": "257ee7804525c227e05a52da8cb796f7c952b4cbee7faed6f98f5f1b1f480129",
+  "extent": 14,
+  "bytes": "3b0dc88180007501c3e9c1ffffff"
+ },
+ "relocated_sha256": "948a39760b73b08c444ae1675b25fe320de2606c29f5e8b6caa7d9f8f60324b3",
+ "relocations": [
+  {
+   "offset": "0x2",
+   "va": "0x77521D",
+   "type": 6,
+   "symbol": "___security_cookie",
+   "candidates": [
+    "0x8081C8"
+   ],
+   "chosen": "0x8081C8",
+   "expected": "0x8081C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xA",
+   "va": "0x775225",
+   "type": 20,
+   "symbol": "_report_failure",
+   "candidates": [
+    "0x7751EA"
+   ],
+   "chosen": "0x7751EA",
+   "expected": "0xFFFFFFC1",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

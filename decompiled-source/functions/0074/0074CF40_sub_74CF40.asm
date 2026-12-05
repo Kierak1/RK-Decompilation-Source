@@ -1,0 +1,132 @@
+0074CF40|push    ebp
+0074CF41|mov     ebp, esp
+0074CF43|mov     eax, [ebp+arg_0]
+0074CF46|movaps  xmm0, xmmword ptr [eax]
+0074CF49|lea     esi, [esi+0]
+0074CF4C|movaps  xmm1, xmm0
+0074CF4F|movaps  xmm6, xmm0
+0074CF52|andps   xmm0, xmmword_803900
+0074CF59|andps   xmm1, xmmword_8038F0
+0074CF60|movaps  xmm2, xmm0
+0074CF63|movaps  xmm7, xmm0
+0074CF66|mulps   xmm0, xmmword_8038E0
+0074CF6D|movaps  xmm4, xmmword_8038D0
+0074CF74|movaps  xmm5, xmmword_8038C0
+0074CF7B|mov     edx, esp
+0074CF7D|add     edx, 0FFFFFFC0h
+0074CF80|and     edx, 0FFFFFFF0h
+0074CF83|movaps  xmm6, xmmword_8038B0
+0074CF8A|movaps  xmm7, xmmword_8038A0
+0074CF91|addps   xmm0, xmmword_803890
+0074CF98|movaps  xmm3, xmm0
+0074CF9B|subps   xmm0, xmmword_803890
+0074CFA2|mulps   xmm4, xmm0
+0074CFA5|mulps   xmm5, xmm0
+0074CFA8|mulps   xmm6, xmm0
+0074CFAB|mulps   xmm7, xmm0
+0074CFAE|subps   xmm2, xmm4
+0074CFB1|subps   xmm2, xmm5
+0074CFB4|movaps  xmm5, xmmword_803880
+0074CFBB|subps   xmm2, xmm6
+0074CFBE|movaps  xmm6, xmmword_803870
+0074CFC5|subps   xmm2, xmm7
+0074CFC8|movaps  xmm4, xmm2
+0074CFCB|mulps   xmm4, xmm4
+0074CFCE|andps   xmm3, xmmword_803860
+0074CFD5|movaps  xmm0, xmm3
+0074CFD8|movaps  xmm7, xmm3
+0074CFDB|andps   xmm0, xmmword_803850
+0074CFE2|movaps  xmmword ptr [edx], xmm0
+0074CFE5|movaps  xmmword ptr [edx+10h], xmm3
+0074CFE9|movaps  xmmword ptr [edx+20h], xmm7
+0074CFED|mov     eax, [edx+10h]
+0074CFF0|sub     eax, [edx]
+0074CFF2|and     eax, dword_803840
+0074CFF8|shl     eax, 1Eh
+0074CFFB|mov     [edx+10h], eax
+0074CFFE|mov     eax, [edx+14h]
+0074D001|sub     eax, [edx+4]
+0074D004|and     eax, dword_803840
+0074D00A|shl     eax, 1Eh
+0074D00D|mov     [edx+14h], eax
+0074D010|mov     eax, [edx+18h]
+0074D013|sub     eax, [edx+8]
+0074D016|and     eax, dword_803840
+0074D01C|shl     eax, 1Eh
+0074D01F|mov     [edx+18h], eax
+0074D022|mov     eax, [edx+1Ch]
+0074D025|sub     eax, [edx+0Ch]
+0074D028|and     eax, dword_803840
+0074D02E|shl     eax, 1Eh
+0074D031|mov     [edx+1Ch], eax
+0074D034|mov     eax, [edx+20h]
+0074D037|add     eax, [edx]
+0074D039|and     eax, dword_803840
+0074D03F|shl     eax, 1Eh
+0074D042|mov     [edx+20h], eax
+0074D045|mov     eax, [edx+24h]
+0074D048|add     eax, [edx+4]
+0074D04B|and     eax, dword_803840
+0074D051|shl     eax, 1Eh
+0074D054|mov     [edx+24h], eax
+0074D057|mov     eax, [edx+28h]
+0074D05A|add     eax, [edx+8]
+0074D05D|and     eax, dword_803840
+0074D063|shl     eax, 1Eh
+0074D066|mov     [edx+28h], eax
+0074D069|mov     eax, [edx+2Ch]
+0074D06C|add     eax, [edx+0Ch]
+0074D06F|and     eax, dword_803840
+0074D075|shl     eax, 1Eh
+0074D078|mov     [edx+2Ch], eax
+0074D07B|mov     eax, [edx]
+0074D07D|shl     eax, 1Eh
+0074D080|mov     [edx], eax
+0074D082|mov     eax, [edx+4]
+0074D085|shl     eax, 1Eh
+0074D088|mov     [edx+4], eax
+0074D08B|mov     eax, [edx+8]
+0074D08E|shl     eax, 1Eh
+0074D091|mov     [edx+8], eax
+0074D094|mov     eax, [edx+0Ch]
+0074D097|shl     eax, 1Eh
+0074D09A|mov     [edx+0Ch], eax
+0074D09D|movaps  xmm3, xmmword ptr [edx+10h]
+0074D0A1|movaps  xmm7, xmmword ptr [edx+20h]
+0074D0A5|movaps  xmm0, xmmword ptr [edx]
+0074D0A8|xorps   xmm3, xmm1
+0074D0AB|xorps   xmm1, xmm1
+0074D0AE|cmpneqps xmm0, xmm1
+0074D0B2|mulps   xmm5, xmm4
+0074D0B5|mulps   xmm6, xmm4
+0074D0B8|addps   xmm5, xmmword_803830
+0074D0BF|addps   xmm6, xmmword_803820
+0074D0C6|mulps   xmm5, xmm4
+0074D0C9|mulps   xmm6, xmm4
+0074D0CC|addps   xmm5, xmmword_803810
+0074D0D3|addps   xmm6, xmmword_803800
+0074D0DA|mulps   xmm5, xmm4
+0074D0DD|mulps   xmm6, xmm4
+0074D0E0|addps   xmm5, xmmword_8037F0
+0074D0E7|addps   xmm6, xmmword_8037E0
+0074D0EE|mulps   xmm5, xmm2
+0074D0F1|mulps   xmm6, xmm4
+0074D0F4|addps   xmm6, xmmword_8037D0
+0074D0FB|movaps  xmm1, xmm0
+0074D0FE|movaps  xmm2, xmm0
+0074D101|andnps  xmm1, xmm5
+0074D104|andps   xmm2, xmm6
+0074D107|orps    xmm1, xmm2
+0074D10A|movaps  xmm2, xmm0
+0074D10D|andps   xmm0, xmm5
+0074D110|andnps  xmm2, xmm6
+0074D113|orps    xmm0, xmm2
+0074D116|xorps   xmm0, xmm7
+0074D119|xorps   xmm1, xmm3
+0074D11C|mov     eax, [ebp+arg_4]
+0074D11F|mov     edx, [ebp+arg_8]
+0074D122|movaps  xmmword ptr [eax], xmm1
+0074D125|movaps  xmmword ptr [edx], xmm0
+0074D128|mov     esp, ebp
+0074D12A|pop     ebp
+0074D12B|retn

@@ -1,0 +1,27 @@
+{
+ "address": "0x77A6BF",
+ "symbol_requested": "_wctomb",
+ "original": {
+  "size": 39,
+  "sha256": "6e32f9b91262aab240d0b7dbeaf04b26423a91525d2e4883df70e97ab106454c",
+  "bytes": "e8227dffff8b40643b059c7c80007405e83f53ffffff742408ff74240850e87dffffff83c40cc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_wctomb.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_wctomb.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\wctomb.obj"
+ },
+ "object_symbol": "_wctomb",
+ "section": ".text",
+ "compiled": {
+  "size": 39,
+  "sha256": "bec4b408eb7b2c4bdd04cd602f2e115876915b50c3a09d22c2a7f051545a3bd0",
+  "extent": 39
+ },
+ "match": false,
+ "error": "unresolved symbol '___ptlocinfo' at section+0xA",
+ "first_diff_offset": null
+}

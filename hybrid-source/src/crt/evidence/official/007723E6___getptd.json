@@ -1,0 +1,27 @@
+{
+ "address": "0x7723E6",
+ "symbol_requested": "__getptd",
+ "original": {
+  "size": 113,
+  "sha256": "f940f6cdc228a465d15f761e569b84adb69ad35ffb24868ba955f60d67bd7991",
+  "bytes": "5356ff1568a27a00ff352c7f80008bd8ff1584e881008bf085f67549688c0000006a01e811daffff8bf085f65959742d56ff352c7f8000ff1588e8810085c0741cc7465428838000c7461401000000ff1538a17a00834e04ff8906eb086a10e8cbcaffff5953ff158ca17a008bc65e5bc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tidtable.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tidtable.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\tidtable.obj"
+ },
+ "object_symbol": "__getptd",
+ "section": ".text",
+ "compiled": {
+  "size": 113,
+  "sha256": "c3e3cca22602482d1ceece0865aaf3581082d4e9528a933ec221d5d449307769",
+  "extent": 113
+ },
+ "match": false,
+ "error": "unresolved symbol '_gpFlsGetValue' at section+0x12",
+ "first_diff_offset": null
+}

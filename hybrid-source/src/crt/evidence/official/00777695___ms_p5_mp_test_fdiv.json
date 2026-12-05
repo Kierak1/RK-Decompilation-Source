@@ -1,0 +1,91 @@
+{
+ "address": "0x777695",
+ "symbol_requested": "__ms_p5_mp_test_fdiv",
+ "original": {
+  "size": 41,
+  "sha256": "8324ac0e801bd819fdf2804803f422e3c7031e079e4fceb8e3e74f1d624225db",
+  "bytes": "6874287b00ff15b0a17a0085c074156858287b0050ff1530a17a0085c074056a00ffd0c3e997ffffff",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_testfdiv.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_testfdiv.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\testfdiv.obj"
+ },
+ "object_symbol": "__ms_p5_mp_test_fdiv",
+ "section": ".text",
+ "compiled": {
+  "size": 41,
+  "sha256": "2e254c52c637064cb57467b55091a61f9daf68dbac7c106dba9a2c6b250727ba",
+  "extent": 41,
+  "bytes": "6874287b00ff15b0a17a0085c074156858287b0050ff1530a17a0085c074056a00ffd0c3e997ffffff"
+ },
+ "relocated_sha256": "8324ac0e801bd819fdf2804803f422e3c7031e079e4fceb8e3e74f1d624225db",
+ "relocations": [
+  {
+   "offset": "0x1",
+   "va": "0x777696",
+   "type": 6,
+   "symbol": "??_C@_08CPNIBGIE@KERNEL32?$AA@",
+   "candidates": [
+    "0x7B2874"
+   ],
+   "chosen": "0x7B2874",
+   "expected": "0x7B2874",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x7",
+   "va": "0x77769C",
+   "type": 6,
+   "symbol": "__imp__GetModuleHandleA@4",
+   "candidates": [
+    "0x7AA1B0"
+   ],
+   "chosen": "0x7AA1B0",
+   "expected": "0x7AA1B0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x10",
+   "va": "0x7776A5",
+   "type": 6,
+   "symbol": "??_C@_0BK@NHEOCAHP@IsProcessorFeaturePresent?$AA@",
+   "candidates": [
+    "0x7B2858",
+    "0x8002FE"
+   ],
+   "chosen": "0x7B2858",
+   "expected": "0x7B2858",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x17",
+   "va": "0x7776AC",
+   "type": 6,
+   "symbol": "__imp__GetProcAddress@8",
+   "candidates": [
+    "0x7AA130"
+   ],
+   "chosen": "0x7AA130",
+   "expected": "0x7AA130",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x25",
+   "va": "0x7776BA",
+   "type": 20,
+   "symbol": "__ms_p5_test_fdiv",
+   "candidates": [
+    "0x777655"
+   ],
+   "chosen": "0x777655",
+   "expected": "0xFFFFFF97",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

@@ -1,0 +1,78 @@
+{
+ "address": "0x76D298",
+ "symbol_requested": "__unlock_file",
+ "original": {
+  "size": 47,
+  "sha256": "b44b4aaf1f231e23000c4247161aa2566223b6b7c9a77c26d212e8cea521e5d9",
+  "bytes": "8b442404b9807980003bc172173de07b800077102bc1c1f80583c01050e84c37000059c383c02050ff1570a27a00c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj__file.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj__file.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\_file.obj"
+ },
+ "object_symbol": "__unlock_file",
+ "section": ".text",
+ "compiled": {
+  "size": 47,
+  "sha256": "e44aac5e4deac093ec2490f46d3168d7e2a018c2f741e08b54b6cb4cf93e1f61",
+  "extent": 47,
+  "bytes": "8b442404b9807980003bc172173de07b800077102bc1c1f80583c01050e84c37000059c383c02050ff1570a27a00c3"
+ },
+ "relocated_sha256": "b44b4aaf1f231e23000c4247161aa2566223b6b7c9a77c26d212e8cea521e5d9",
+ "relocations": [
+  {
+   "offset": "0x5",
+   "va": "0x76D29D",
+   "type": 6,
+   "symbol": "__iob",
+   "candidates": [
+    "0x807980"
+   ],
+   "chosen": "0x807980",
+   "expected": "0x807980",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xE",
+   "va": "0x76D2A6",
+   "type": 6,
+   "symbol": "__iob",
+   "candidates": [
+    "0x807980"
+   ],
+   "chosen": "0x807980",
+   "expected": "0x807BE0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1E",
+   "va": "0x76D2B6",
+   "type": 20,
+   "symbol": "__unlock",
+   "candidates": [
+    "0x770A06"
+   ],
+   "chosen": "0x770A06",
+   "expected": "0x374C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2A",
+   "va": "0x76D2C2",
+   "type": 6,
+   "symbol": "__imp__LeaveCriticalSection@4",
+   "candidates": [
+    "0x7AA270"
+   ],
+   "chosen": "0x7AA270",
+   "expected": "0x7AA270",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

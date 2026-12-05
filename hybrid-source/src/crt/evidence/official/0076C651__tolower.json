@@ -1,0 +1,27 @@
+{
+ "address": "0x76C651",
+ "symbol_requested": "_tolower",
+ "original": {
+  "size": 34,
+  "sha256": "01fb62887a14a0ddbdf90fafcebcbff0c66aafecae8f0136083bd7d0ff2800a7",
+  "bytes": "e8905d00008b40643b059c7c80007405e8ad330000ff74240450e819ffffff5959c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tolower.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tolower.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\tolower.obj"
+ },
+ "object_symbol": "_tolower",
+ "section": ".text",
+ "compiled": {
+  "size": 34,
+  "sha256": "ec7639550762f89d114fe73f7074fa9ecb15ec0bf386c992d624e149aa4c721f",
+  "extent": 34
+ },
+ "match": false,
+ "error": "unresolved symbol '___ptlocinfo' at section+0xA",
+ "first_diff_offset": null
+}

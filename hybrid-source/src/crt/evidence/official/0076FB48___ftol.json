@@ -1,0 +1,29 @@
+{
+ "address": "0x76FB48",
+ "symbol_requested": "__ftol",
+ "original": {
+  "size": 39,
+  "sha256": "d0a2aca68648a0ae9d5cbfae1b276d4a64d4f797fc0c60f28b64096cdfa3148c",
+  "bytes": "558bec83c4f49bd97dfe9b668b45fe80cc0c668945fcd96dfcdf7df4d96dfe8b45f48b55f8c9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_ftol.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_ftol.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\ftol.obj"
+ },
+ "object_symbol": "__ftol",
+ "section": ".text",
+ "compiled": {
+  "size": 39,
+  "sha256": "d0a2aca68648a0ae9d5cbfae1b276d4a64d4f797fc0c60f28b64096cdfa3148c",
+  "extent": 39,
+  "bytes": "558bec83c4f49bd97dfe9b668b45fe80cc0c668945fcd96dfcdf7df4d96dfe8b45f48b55f8c9c3"
+ },
+ "relocated_sha256": "d0a2aca68648a0ae9d5cbfae1b276d4a64d4f797fc0c60f28b64096cdfa3148c",
+ "relocations": [],
+ "match": true,
+ "first_diff_offset": null
+}

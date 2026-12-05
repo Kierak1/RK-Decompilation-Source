@@ -1,0 +1,653 @@
+{
+ "available.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\root__available.obj"
+ },
+ "chat\\chatAddCallback.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatAddCallback.obj"
+ },
+ "chat\\chatAddJOINFilter.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatAddJOINFilter.obj"
+ },
+ "chat\\chatAddNAMESFilter.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatAddNAMESFilter.obj"
+ },
+ "chat\\chatAddTOPICFilter.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatAddTOPICFilter.obj"
+ },
+ "chat\\chatAddWHOISFilter.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatAddWHOISFilter.obj"
+ },
+ "chat\\chatCallbacks.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatCallbacks.obj"
+ },
+ "chat\\chatCallCallbacks.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatCallCallbacks.obj"
+ },
+ "chat\\chatChannel.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatChannel.obj"
+ },
+ "chat\\chatChannelEntered.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatChannelEntered.obj"
+ },
+ "chat\\chatChannelListUsers.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatChannelListUsers.obj"
+ },
+ "chat\\chatClearAllUsers.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatClearAllUsers.obj"
+ },
+ "chat\\chatControlHandlers.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatControlHandlers.obj"
+ },
+ "chat\\chatCrypt.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatCrypt.obj"
+ },
+ "chat\\chatDisconnect.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatDisconnect.obj"
+ },
+ "chat\\chatDisconnectAll.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatDisconnectAll.obj"
+ },
+ "chat\\chatGetUserBasicInfo.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatGetUserBasicInfo.obj"
+ },
+ "chat\\chatGetUserBasicInfoMap.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatGetUserBasicInfoMap.obj"
+ },
+ "chat\\chatHandlersRpl.c": {
+  "rc": 2,
+  "errors": [
+   "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\bfme\\game\\GameEngine\\Source\\GameNetwork\\GameSpy\\chat\\chatHandlersRpl.c(2449) : error C2375: '_stricmp' : redefinition; different linkage",
+   "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\bfme\\game\\GameEngine\\Source\\GameNetwork\\GameSpy\\chat\\chatHandlersRpl.c(2450) : error C2375: 'strncpy' : redefinition; different linkage",
+   "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\bfme\\game\\GameEngine\\Source\\GameNetwork\\GameSpy\\chat\\chatHandlersRpl.c(2836) : error C2375: 'strncpy' : redefinition; different linkage"
+  ],
+  "obj": null
+ },
+ "chat\\chatMain.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatMain.obj"
+ },
+ "chat\\ChatMessagePump.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__ChatMessagePump.obj"
+ },
+ "chat\\chatParseMode.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatParseMode.obj"
+ },
+ "chat\\chatPrivmsgHandler.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatPrivmsgHandler.obj"
+ },
+ "chat\\ChatSendLogin.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__ChatSendLogin.obj"
+ },
+ "chat\\chatSetChannelMode.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatSetChannelMode.obj"
+ },
+ "chat\\chatSetUserBasicInfo.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatSetUserBasicInfo.obj"
+ },
+ "chat\\chatTranslateNickA.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatTranslateNickA.obj"
+ },
+ "chat\\chatUserChangedMode.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatUserChangedMode.obj"
+ },
+ "chat\\chatUserChangedNick.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatUserChangedNick.obj"
+ },
+ "chat\\chatUserEnteredChannel.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatUserEnteredChannel.obj"
+ },
+ "chat\\chatUserEnumChannels.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__chatUserEnumChannels.obj"
+ },
+ "chat\\Rva0086DAE0CiInviteHandler.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__Rva0086DAE0CiInviteHandler.obj"
+ },
+ "chat\\Rva00872510CiUserInChannel.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__Rva00872510CiUserInChannel.obj"
+ },
+ "chat\\Rva008725B0CiGetUserMode.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\chat__Rva008725B0CiGetUserMode.obj"
+ },
+ "darray.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\root__darray.obj"
+ },
+ "ghttp\\ghttpBuffer.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\ghttp__ghttpBuffer.obj"
+ },
+ "ghttp\\ghttpCallbacks.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\ghttp__ghttpCallbacks.obj"
+ },
+ "ghttp\\ghttpCommon.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\ghttp__ghttpCommon.obj"
+ },
+ "ghttp\\ghttpConnection.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\ghttp__ghttpConnection.obj"
+ },
+ "ghttp\\ghttpMain.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\ghttp__ghttpMain.obj"
+ },
+ "ghttp\\ghttpPost.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\ghttp__ghttpPost.obj"
+ },
+ "ghttp\\ghttpProcess.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\ghttp__ghttpProcess.obj"
+ },
+ "gp\\gp.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\gp__gp.obj"
+ },
+ "gp\\gpi.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\gp__gpi.obj"
+ },
+ "gp\\gpiBuddy.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\gp__gpiBuddy.obj"
+ },
+ "gp\\gpiBuffer.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\gp__gpiBuffer.obj"
+ },
+ "gp\\gpiCallback.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\gp__gpiCallback.obj"
+ },
+ "gp\\gpiConnect.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\gp__gpiConnect.obj"
+ },
+ "gp\\gpiInfo.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\gp__gpiInfo.obj"
+ },
+ "gp\\gpiOperation.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\gp__gpiOperation.obj"
+ },
+ "gp\\gpiPeer.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\gp__gpiPeer.obj"
+ },
+ "gp\\gpiProfile.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\gp__gpiProfile.obj"
+ },
+ "gp\\gpiSearch.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\gp__gpiSearch.obj"
+ },
+ "gp\\gpiTransfer.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\gp__gpiTransfer.obj"
+ },
+ "gp\\gpiUnique.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\gp__gpiUnique.obj"
+ },
+ "gp\\gpiUtility.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\gp__gpiUtility.obj"
+ },
+ "gstats\\gbucket.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\gstats__gbucket.obj"
+ },
+ "gstats\\gstats.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\gstats__gstats.obj"
+ },
+ "hashtable.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\root__hashtable.obj"
+ },
+ "md5c.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\root__md5c.obj"
+ },
+ "nonport.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\root__nonport.obj"
+ },
+ "peer\\peerAutoMatch.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerAutoMatch.obj"
+ },
+ "peer\\peerAutoMatchClean.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerAutoMatchClean.obj"
+ },
+ "peer\\peerAutoMatchCreateRoom.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerAutoMatchCreateRoom.obj"
+ },
+ "peer\\peerAutoMatchJoinRoom.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerAutoMatchJoinRoom.obj"
+ },
+ "peer\\peerAutoMatchSetStatus.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerAutoMatchSetStatus.obj"
+ },
+ "peer\\peerAutoMatchStartReporting.c": {
+  "rc": 2,
+  "errors": [
+   "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\bfme\\game\\GameEngine\\Source\\GameNetwork\\GameSpy\\peer\\peerAutoMatchStartReporting.c(65) : error C2375: 'strncpy' : redefinition; different linkage",
+   "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\bfme\\game\\GameEngine\\Source\\GameNetwork\\GameSpy\\peer\\peerAutoMatchStartReporting.c(67) : error C2375: 'strncat' : redefinition; different linkage"
+  ],
+  "obj": null
+ },
+ "peer\\peerAutoMatchStop.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerAutoMatchStop.obj"
+ },
+ "peer\\peerCallbacks.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerCallbacks.obj"
+ },
+ "peer\\peerCallbacksFinished.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerCallbacksFinished.obj"
+ },
+ "peer\\peerGlobalCallbacksSetChannel.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerGlobalCallbacksSetChannel.obj"
+ },
+ "peer\\peerHost.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerHost.obj"
+ },
+ "peer\\peerKeysCleanup.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerKeysCleanup.obj"
+ },
+ "peer\\peerKeysGetWatchKey.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerKeysGetWatchKey.obj"
+ },
+ "peer\\peerMainConnectPreAuth.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerMainConnectPreAuth.obj"
+ },
+ "peer\\peerMainCrossPing.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerMainCrossPing.obj"
+ },
+ "peer\\peerMainFixNick.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerMainFixNick.obj"
+ },
+ "peer\\peerMainLeaveRoom.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerMainLeaveRoom.obj"
+ },
+ "peer\\peerMainTranslateNick.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerMainTranslateNick.obj"
+ },
+ "peer\\peerMainUTMPlayer.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerMainUTMPlayer.obj"
+ },
+ "peer\\peerMainWatchKeys.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerMainWatchKeys.obj"
+ },
+ "peer\\peerMangle.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerMangle.obj"
+ },
+ "peer\\peerOperations.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerOperations.obj"
+ },
+ "peer\\peerOperationsGetNextID.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerOperationsGetNextID.obj"
+ },
+ "peer\\peerParseUTM.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerParseUTM.obj"
+ },
+ "peer\\peerPing.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerPing.obj"
+ },
+ "peer\\peerPingPlayerJoinedRoom.c": {
+  "rc": 2,
+  "errors": [
+   "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\bfme\\game\\GameEngine\\Source\\GameNetwork\\GameSpy\\peer\\peerPingPlayerJoinedRoom.c(129) : error C2375: '_strcmpi' : redefinition; different linkage"
+  ],
+  "obj": null
+ },
+ "peer\\peerPlayersRoomFlags.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerPlayersRoomFlags.obj"
+ },
+ "peer\\peerQRAddErrorCallback.c": {
+  "rc": 0,
+  "errors": [
+   "peerQRAddErrorCallback.c"
+  ],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerQRAddErrorCallback.obj"
+ },
+ "peer\\peerQRCountCallback.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerQRCountCallback.obj"
+ },
+ "peer\\peerQRKeyListCallback.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerQRKeyListCallback.obj"
+ },
+ "peer\\peerQRNatNegotiateCallback.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerQRNatNegotiateCallback.obj"
+ },
+ "peer\\peerQRPlayerKeyCallback.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerQRPlayerKeyCallback.obj"
+ },
+ "peer\\peerQRPublicAddressCallback.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerQRPublicAddressCallback.obj"
+ },
+ "peer\\peerQRServerKeyCallback.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerQRServerKeyCallback.obj"
+ },
+ "peer\\peerQRStartReporting.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerQRStartReporting.obj"
+ },
+ "peer\\peerQRTeamKeyCallback.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerQRTeamKeyCallback.obj"
+ },
+ "peer\\peerQRThink.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerQRThink.obj"
+ },
+ "peer\\peerRoomsInit.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerRoomsInit.obj"
+ },
+ "peer\\peerSBAutoMatchRateCallback.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerSBAutoMatchRateCallback.obj"
+ },
+ "peer\\peerSBAutoMatchRating.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerSBAutoMatchRating.obj"
+ },
+ "peer\\peerSBCleanup.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerSBCleanup.obj"
+ },
+ "peer\\peerSBCloneServer.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerSBCloneServer.obj"
+ },
+ "peer\\peerSBGamesEngineCallback.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerSBGamesEngineCallback.obj"
+ },
+ "peer\\peerSBGamesListCallback.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerSBGamesListCallback.obj"
+ },
+ "peer\\peerSBGroupsListCallback.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerSBGroupsListCallback.obj"
+ },
+ "peer\\peerSBInit.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerSBInit.obj"
+ },
+ "peer\\peerSBStartListingAutoMatches.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerSBStartListingAutoMatches.obj"
+ },
+ "peer\\peerSBStartListingGames.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerSBStartListingGames.obj"
+ },
+ "peer\\peerSBStartListingGroups.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerSBStartListingGroups.obj"
+ },
+ "peer\\peerSBStopListingGames.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerSBStopListingGames.obj"
+ },
+ "peer\\peerSBStopListingGroups.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerSBStopListingGroups.obj"
+ },
+ "peer\\peerSBThink.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerSBThink.obj"
+ },
+ "peer\\peerSBUpdateGame.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerSBUpdateGame.obj"
+ },
+ "peer\\peerSendNatNegotiateCookie.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerSendNatNegotiateCookie.obj"
+ },
+ "peer\\peerUserChangedNickCallback.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__peerUserChangedNickCallback.obj"
+ },
+ "peer\\Rva008572C0InlineName.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__Rva008572C0InlineName.obj"
+ },
+ "peer\\Rva0086B2D0Disconnected.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\peer__Rva0086B2D0Disconnected.obj"
+ },
+ "pinger\\pingerMain.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\pinger__pingerMain.obj"
+ },
+ "qr2\\qr2.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\qr2__qr2.obj"
+ },
+ "qr2\\qr2regkeys.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\qr2__qr2regkeys.obj"
+ },
+ "Rva0085A660TimeString.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\root__Rva0085A660TimeString.obj"
+ },
+ "serverbrowsing\\sb_crypt.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\serverbrowsing__sb_crypt.obj"
+ },
+ "serverbrowsing\\sb_queryengine.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\serverbrowsing__sb_queryengine.obj"
+ },
+ "serverbrowsing\\sb_server.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\serverbrowsing__sb_server.obj"
+ },
+ "serverbrowsing\\sb_serverbrowsing.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\serverbrowsing__sb_serverbrowsing.obj"
+ },
+ "serverbrowsing\\sb_serverlist.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\serverbrowsing__sb_serverlist.obj"
+ },
+ "stringutil.c": {
+  "rc": 0,
+  "errors": [],
+  "obj": "D:\\Dev\\RK Decompilation\\work\\thirdparty\\gamespy\\build_old_all\\root__stringutil.obj"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "address": "0x76BED1",
+ "symbol_requested": "__onexit_lk",
+ "original": {
+  "size": 128,
+  "sha256": "d5fa990b1abf4b9de69708c180cf2787fce04171ae2dd7ed97063cf364f38494",
+  "bytes": "56ff350c63a700e8f41b0000598b0d0863a7008bf0a10c63a7008bd12bd083c2043bf2734eb9000800003bf173028bce03ce5150e83d1c000085c05959751783c61056ff350c63a700e8281c000085c0595975025ec38b0d0863a7002b0d0c63a700a30c63a700c1f9028d0c88890d0863a700893983050863a700048bc75ec3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_onexit.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_onexit.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\onexit.obj"
+ },
+ "object_symbol": "__onexit_lk",
+ "section": ".text",
+ "compiled": {
+  "size": 128,
+  "sha256": "866ade47c19a5c8bbfe3ca63aabe28492267b744db6fe49a5797a2e755718702",
+  "extent": 128
+ },
+ "match": false,
+ "error": "unresolved symbol '___onexitbegin' at section+0x3",
+ "first_diff_offset": null
+}

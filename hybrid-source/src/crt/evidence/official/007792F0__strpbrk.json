@@ -1,0 +1,29 @@
+{
+ "address": "0x7792F0",
+ "symbol_requested": "_strpbrk",
+ "original": {
+  "size": 64,
+  "sha256": "a16dfe25ad12e05a7697f94c0a3001966cf8ff212eb4cfd4156cbfa82b56f9b5",
+  "bytes": "558bec5633c050505050505050508b550c8d49008a020ac0740983c2010fab0424ebf18b75088bff8a060ac0740c83c6010fa3042473f18d46ff83c4205ec9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_strpbrk.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_strpbrk.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\strpbrk.obj"
+ },
+ "object_symbol": "_strpbrk",
+ "section": ".text",
+ "compiled": {
+  "size": 64,
+  "sha256": "a16dfe25ad12e05a7697f94c0a3001966cf8ff212eb4cfd4156cbfa82b56f9b5",
+  "extent": 64,
+  "bytes": "558bec5633c050505050505050508b550c8d49008a020ac0740983c2010fab0424ebf18b75088bff8a060ac0740c83c6010fa3042473f18d46ff83c4205ec9c3"
+ },
+ "relocated_sha256": "a16dfe25ad12e05a7697f94c0a3001966cf8ff212eb4cfd4156cbfa82b56f9b5",
+ "relocations": [],
+ "match": true,
+ "first_diff_offset": null
+}

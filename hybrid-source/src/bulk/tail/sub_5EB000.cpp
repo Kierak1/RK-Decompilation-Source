@@ -1,0 +1,7 @@
+extern "C" void sub_69EEA0();
+
+// thiscall target; naked jump forwards the incoming frame unchanged.
+extern "C" __declspec(naked) void __cdecl sub_5EB000()
+{
+    __asm jmp sub_69EEA0
+}

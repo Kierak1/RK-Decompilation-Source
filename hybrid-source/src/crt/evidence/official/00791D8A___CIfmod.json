@@ -1,0 +1,54 @@
+{
+ "address": "0x791D8A",
+ "symbol_requested": "__CIfmod",
+ "original": {
+  "size": 10,
+  "sha256": "2a189e2472add279e0d30800f803bdf92e668eab40b0b0d6d298a52558f48508",
+  "bytes": "bad0d98100e9fc000000",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_87fmod.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_87fmod.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\87fmod.obj"
+ },
+ "object_symbol": "__CIfmod",
+ "section": ".text",
+ "compiled": {
+  "size": 10,
+  "sha256": "1d337f7d526ef64511c35ee72352ef0d72c6c72b27ca677df617e4b979605f01",
+  "extent": 10,
+  "bytes": "bad0d98100e9fc000000"
+ },
+ "relocated_sha256": "2a189e2472add279e0d30800f803bdf92e668eab40b0b0d6d298a52558f48508",
+ "relocations": [
+  {
+   "offset": "0x1",
+   "va": "0x791D8B",
+   "type": 6,
+   "symbol": "__OP_FMODjmptab",
+   "candidates": [
+    "0x81D9D0"
+   ],
+   "chosen": "0x81D9D0",
+   "expected": "0x81D9D0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x6",
+   "va": "0x791D90",
+   "type": 20,
+   "symbol": "__cintrindisp2",
+   "candidates": [
+    "0x791E90"
+   ],
+   "chosen": "0x791E90",
+   "expected": "0xFC",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

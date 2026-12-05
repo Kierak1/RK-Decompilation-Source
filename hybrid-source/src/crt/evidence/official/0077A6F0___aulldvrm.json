@@ -1,0 +1,29 @@
+{
+ "address": "0x77A6F0",
+ "symbol_requested": "__aulldvrm",
+ "original": {
+  "size": 149,
+  "sha256": "106b501e819fc91bbe63e9d1399d58966a0ad64e9db30078334ccdf21f01fdf8",
+  "bytes": "568b4424140bc075288b4c24108b44240c33d2f7f18bd88b442408f7f18bf08bc3f76424108bc88bc6f764241003d1eb478bc88b5c24108b54240c8b442408d1e9d1dbd1ead1d80bc975f4f7f38bf0f76424148bc88b442410f7e603d1720e3b54240c7708720f3b44240876094e2b4424101b54241433db2b4424081b54240cf7daf7d883da008bca8bd38bd98bc88bc65ec21000",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_ulldvrm.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_ulldvrm.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\ulldvrm.obj"
+ },
+ "object_symbol": "__aulldvrm",
+ "section": ".text",
+ "compiled": {
+  "size": 149,
+  "sha256": "106b501e819fc91bbe63e9d1399d58966a0ad64e9db30078334ccdf21f01fdf8",
+  "extent": 149,
+  "bytes": "568b4424140bc075288b4c24108b44240c33d2f7f18bd88b442408f7f18bf08bc3f76424108bc88bc6f764241003d1eb478bc88b5c24108b54240c8b442408d1e9d1dbd1ead1d80bc975f4f7f38bf0f76424148bc88b442410f7e603d1720e3b54240c7708720f3b44240876094e2b4424101b54241433db2b4424081b54240cf7daf7d883da008bca8bd38bd98bc88bc65ec21000"
+ },
+ "relocated_sha256": "106b501e819fc91bbe63e9d1399d58966a0ad64e9db30078334ccdf21f01fdf8",
+ "relocations": [],
+ "match": true,
+ "first_diff_offset": null
+}

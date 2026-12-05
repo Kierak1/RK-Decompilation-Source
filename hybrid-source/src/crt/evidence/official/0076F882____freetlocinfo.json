@@ -1,0 +1,27 @@
+{
+ "address": "0x76F882",
+ "symbol_requested": "___freetlocinfo",
+ "original": {
+  "size": 208,
+  "sha256": "047afbaf1f5a5d44dcc9466c6d4fae335568869347c3c314ed1a4f2f66971dc5",
+  "bytes": "568b7424088b463c5733ff3b05bcea810074633bc7745f8b462c393875588b46343bc7741c393875183b05684fa700741050e8a7c5ffffff763ce86a96000059598b46303bc7741c393875183b056c4fa700741050e884c5ffffff763ce8e89500005959ff762ce872c5ffffff763ce86ac5ffff59598b46403b05644fa700741e3bc7741a3938751650e84fc5ffff8b46442dfe00000050e841c5ffff59598b46503b05b8ea8100741c3bc7741839b8b4000000751050e8fe930000ff7650e81ac5ffff595956e812c5ffff595f5ec3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_setlocal.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_setlocal.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\setlocal.obj"
+ },
+ "object_symbol": "___freetlocinfo",
+ "section": ".text",
+ "compiled": {
+  "size": 208,
+  "sha256": "be35f01ac7f91a1776878dc518cf5a27e4ea68960e6c189b86aba7e98373ad4b",
+  "extent": 208
+ },
+ "match": false,
+ "error": "unresolved symbol '___lconv_intl' at section+0xD",
+ "first_diff_offset": null
+}

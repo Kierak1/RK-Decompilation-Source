@@ -1,0 +1,27 @@
+{
+ "address": "0x76D3A3",
+ "symbol_requested": "_iswctype",
+ "original": {
+  "size": 82,
+  "sha256": "407f6beffdc785e6cf197c50a308158e76be43eaff7c7ee386f1812c18721ebd",
+  "bytes": "568b7424086681fe000173168b0dc88080000fb7c60fb704410fb74c240c23c15ec36681feffff750433c05ec3e8115000008b40643b059c7c80007405e82e260000ff74240c5650e85cffffff83c40c5ec3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_iswctype.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_iswctype.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\iswctype.obj"
+ },
+ "object_symbol": "_iswctype",
+ "section": ".text",
+ "compiled": {
+  "size": 82,
+  "sha256": "f4e05bd4b1632a9f0b66a97167503869c5e8c9418e3d6913f274bdaf33dbf5a6",
+  "extent": 82
+ },
+ "match": false,
+ "error": "unresolved symbol '__pwctype' at section+0xE",
+ "first_diff_offset": null
+}

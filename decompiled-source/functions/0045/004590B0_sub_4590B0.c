@@ -1,0 +1,42 @@
+int __thiscall sub_4590B0(_DWORD *this, int a2)
+{
+  *(_DWORD *)(a2 + 24) = 15;
+  *(_DWORD *)(a2 + 20) = 0;
+  *(_BYTE *)(a2 + 4) = 0;
+  sub_4019A0(this: (std::_String_base *)a2, a2: (std::_String_base *)this, a3: 0, a4: 0xFFFFFFFF);
+  *(_DWORD *)(a2 + 52) = 15;
+  *(_DWORD *)(a2 + 48) = 0;
+  *(_BYTE *)(a2 + 32) = 0;
+  sub_4019A0(this: (std::_String_base *)(a2 + 28), a2: (std::_String_base *)(this + 7), a3: 0, a4: 0xFFFFFFFF);
+  *(_DWORD *)(a2 + 80) = 15;
+  *(_DWORD *)(a2 + 76) = 0;
+  *(_BYTE *)(a2 + 60) = 0;
+  sub_4019A0(this: (std::_String_base *)(a2 + 56), a2: (std::_String_base *)(this + 14), a3: 0, a4: 0xFFFFFFFF);
+  *(_DWORD *)(a2 + 84) = *(this + 21);
+  *(_DWORD *)(a2 + 112) = 15;
+  *(_DWORD *)(a2 + 108) = 0;
+  *(_BYTE *)(a2 + 92) = 0;
+  sub_4019A0(this: (std::_String_base *)(a2 + 88), a2: (std::_String_base *)(this + 22), a3: 0, a4: 0xFFFFFFFF);
+  *(_DWORD *)(a2 + 140) = 15;
+  *(_DWORD *)(a2 + 136) = 0;
+  *(_BYTE *)(a2 + 120) = 0;
+  sub_4019A0(this: (std::_String_base *)(a2 + 116), a2: (std::_String_base *)(this + 29), a3: 0, a4: 0xFFFFFFFF);
+  *(_DWORD *)(a2 + 168) = 15;
+  *(_DWORD *)(a2 + 164) = 0;
+  *(_BYTE *)(a2 + 148) = 0;
+  sub_4019A0(this: (std::_String_base *)(a2 + 144), a2: (std::_String_base *)(this + 36), a3: 0, a4: 0xFFFFFFFF);
+  *(_DWORD *)(a2 + 172) = *(this + 43);
+  *(_DWORD *)(a2 + 200) = 15;
+  *(_DWORD *)(a2 + 196) = 0;
+  *(_BYTE *)(a2 + 180) = 0;
+  sub_4019A0(this: (std::_String_base *)(a2 + 176), a2: (std::_String_base *)(this + 44), a3: 0, a4: 0xFFFFFFFF);
+  *(_DWORD *)(a2 + 228) = 15;
+  *(_DWORD *)(a2 + 224) = 0;
+  *(_BYTE *)(a2 + 208) = 0;
+  sub_4019A0(this: (std::_String_base *)(a2 + 204), a2: (std::_String_base *)(this + 51), a3: 0, a4: 0xFFFFFFFF);
+  *(_DWORD *)(a2 + 256) = 15;
+  *(_DWORD *)(a2 + 252) = 0;
+  *(_BYTE *)(a2 + 236) = 0;
+  sub_4019A0(this: (std::_String_base *)(a2 + 232), a2: (std::_String_base *)(this + 58), a3: 0, a4: 0xFFFFFFFF);
+  return a2;
+}

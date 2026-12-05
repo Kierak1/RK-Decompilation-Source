@@ -1,0 +1,27 @@
+{
+ "address": "0x77BB76",
+ "symbol_requested": "_getenv",
+ "original": {
+  "size": 129,
+  "sha256": "2d326ceeb188de19bacf1aabe4173598cde37107351c82f99ed400543e8beb87",
+  "bytes": "833d0463a70000568b35d8e68100750433c05ec385f65357751b3935e0e681007451e8041a000085c075488b35d8e6810085f6743e8b5c241085db743653e8e746ffff598bf8eb2550e8dc46ffff3bc75976178b06803c383d750f575350e87a19000083c40c85c0740f83c6048b0685c075d533c05f5b5ec38b068d443801ebf4",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libc.lib_build_intel_st_obj_getenv.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libc.lib_build_intel_st_obj_getenv.obj",
+  "library": "libc.lib",
+  "member": "build\\intel\\st_obj\\getenv.obj"
+ },
+ "object_symbol": "_getenv",
+ "section": ".text",
+ "compiled": {
+  "size": 129,
+  "sha256": "c635dcc75af50720d84c8771f4dae66113f4b708e343ae2793e2ce5131431525",
+  "extent": 129
+ },
+ "match": false,
+ "error": "unresolved symbol '___env_initialized' at section+0x2",
+ "first_diff_offset": null
+}

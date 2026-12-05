@@ -1,0 +1,90 @@
+{
+ "address": "0x76FA50",
+ "symbol_requested": "_longjmp",
+ "original": {
+  "size": 120,
+  "sha256": "0629bf8f4da009ac0083ce6a3e53f3f20c9aa1b592ac7b2e15b05b594661cb74",
+  "bytes": "8b5c24048b2b8b7318643b3500000000740956e8e0fcffff83c40483fe0074308d432050e8b79800000bc074168b43203d30324356750c8b43240bc0741253ffd0eb0d8b431c5056e8edfcffff83c4086a008b4314e874fdffff8bd38b5a048b7a088b720c8b44240883f80183d0008b621083c404ff6214",
+  "size_source": "override"
+ },
+ "object": "src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_longjmp.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_longjmp.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\longjmp.obj"
+ },
+ "object_symbol": "_longjmp",
+ "section": ".text",
+ "compiled": {
+  "size": 120,
+  "sha256": "2b506f5f8afdcec7e49a7130b57285814cf654ea389f6e29096af0bfc3b2812e",
+  "extent": 120,
+  "bytes": "8b5c24048b2b8b7318643b3500000000740956e8e0fcffff83c40483fe0074308d432050e8b79800000bc074168b43203d30324356750c8b43240bc0741253ffd0eb0d8b431c5056e8edfcffff83c4086a008b4314e874fdffff8bd38b5a048b7a088b720c8b44240883f80183d0008b621083c404ff6214"
+ },
+ "relocated_sha256": "0629bf8f4da009ac0083ce6a3e53f3f20c9aa1b592ac7b2e15b05b594661cb74",
+ "relocations": [
+  {
+   "offset": "0xC",
+   "va": "0x76FA5C",
+   "type": 6,
+   "symbol": "__except_list",
+   "candidates": [
+    "0x0"
+   ],
+   "chosen": "0x0",
+   "expected": "0x0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x14",
+   "va": "0x76FA64",
+   "type": 20,
+   "symbol": "__global_unwind2",
+   "candidates": [
+    "0x76F748"
+   ],
+   "chosen": "0x76F748",
+   "expected": "0xFFFFFCE0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x25",
+   "va": "0x76FA75",
+   "type": 20,
+   "symbol": "__rt_probe_read4@4",
+   "candidates": [
+    "0x779330"
+   ],
+   "chosen": "0x779330",
+   "expected": "0x98B7",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x49",
+   "va": "0x76FA99",
+   "type": 20,
+   "symbol": "__local_unwind2",
+   "candidates": [
+    "0x76F78A"
+   ],
+   "chosen": "0x76F78A",
+   "expected": "0xFFFFFCED",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x56",
+   "va": "0x76FAA6",
+   "type": 20,
+   "symbol": "__NLG_Notify",
+   "candidates": [
+    "0x76F81E"
+   ],
+   "chosen": "0x76F81E",
+   "expected": "0xFFFFFD74",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

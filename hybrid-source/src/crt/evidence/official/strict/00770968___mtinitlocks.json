@@ -1,0 +1,90 @@
+{
+ "address": "0x770968",
+ "symbol_requested": "__mtinitlocks",
+ "original": {
+  "size": 73,
+  "sha256": "842fbf0a790a6589371417e6ddb928273ee96145c4e199715f8a85631cfe76eb",
+  "bytes": "565733f6bf30e78100833cf5047e800001751e8d04f5007e8000893868a00f0000ff3083c718e8d39b000085c05959740c4683fe247cd233c0405f5ec38324f5007e80000033c0ebf1",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mlock.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mlock.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\mlock.obj"
+ },
+ "object_symbol": "__mtinitlocks",
+ "section": ".text",
+ "compiled": {
+  "size": 73,
+  "sha256": "279f41aaf62b585f8f3ccbad63d94ed01be8348872cb2ab76258bb58fb7dbb89",
+  "extent": 73,
+  "bytes": "565733f6bf30e78100833cf5047e800001751e8d04f5007e8000893868a00f0000ff3083c718e8d39b000085c05959740c4683fe247cd233c0405f5ec38324f5007e80000033c0ebf1"
+ },
+ "relocated_sha256": "842fbf0a790a6589371417e6ddb928273ee96145c4e199715f8a85631cfe76eb",
+ "relocations": [
+  {
+   "offset": "0x5",
+   "va": "0x77096D",
+   "type": 6,
+   "symbol": "_lclcritsects",
+   "candidates": [
+    "0x81E730"
+   ],
+   "chosen": "0x81E730",
+   "expected": "0x81E730",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xC",
+   "va": "0x770974",
+   "type": 6,
+   "symbol": "__locktable",
+   "candidates": [
+    "0x807E00"
+   ],
+   "chosen": "0x807E00",
+   "expected": "0x807E04",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x16",
+   "va": "0x77097E",
+   "type": 6,
+   "symbol": "__locktable",
+   "candidates": [
+    "0x807E00"
+   ],
+   "chosen": "0x807E00",
+   "expected": "0x807E00",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x27",
+   "va": "0x77098F",
+   "type": 20,
+   "symbol": "___crtInitCritSecAndSpinCount",
+   "candidates": [
+    "0x77A566"
+   ],
+   "chosen": "0x77A566",
+   "expected": "0x9BD3",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x40",
+   "va": "0x7709A8",
+   "type": 6,
+   "symbol": "__locktable",
+   "candidates": [
+    "0x807E00"
+   ],
+   "chosen": "0x807E00",
+   "expected": "0x807E00",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

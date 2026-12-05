@@ -1,0 +1,78 @@
+{
+ "address": "0x76D647",
+ "symbol_requested": "__itow",
+ "original": {
+  "size": 59,
+  "sha256": "7bb8174e0318b5b77272cd059b4f7879c38be14552a53e2bf696dfe98b9f2d9d",
+  "bytes": "558bec83ec2ca1c8818000ff75108945fc8d45d450ff7508e81b7b00006a288d45d450ff750ce8aa0100008b4dfc8b450c83c418e89b7b0000c9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_xtow.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_xtow.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\xtow.obj"
+ },
+ "object_symbol": "__itow",
+ "section": ".text",
+ "compiled": {
+  "size": 59,
+  "sha256": "405c722709d4b426c8ce2a7b93b9bb717fc499f2fc3e4f5d33361785ef3b3b2a",
+  "extent": 59,
+  "bytes": "558bec83ec2ca1c8818000ff75108945fc8d45d450ff7508e81b7b00006a288d45d450ff750ce8aa0100008b4dfc8b450c83c418e89b7b0000c9c3"
+ },
+ "relocated_sha256": "7bb8174e0318b5b77272cd059b4f7879c38be14552a53e2bf696dfe98b9f2d9d",
+ "relocations": [
+  {
+   "offset": "0x7",
+   "va": "0x76D64E",
+   "type": 6,
+   "symbol": "___security_cookie",
+   "candidates": [
+    "0x8081C8"
+   ],
+   "chosen": "0x8081C8",
+   "expected": "0x8081C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x19",
+   "va": "0x76D660",
+   "type": 20,
+   "symbol": "__itoa",
+   "candidates": [
+    "0x77517F"
+   ],
+   "chosen": "0x77517F",
+   "expected": "0x7B1B",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x27",
+   "va": "0x76D66E",
+   "type": 20,
+   "symbol": "_mbstowcs",
+   "candidates": [
+    "0x76D81C"
+   ],
+   "chosen": "0x76D81C",
+   "expected": "0x1AA",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x35",
+   "va": "0x76D67C",
+   "type": 20,
+   "symbol": "@__security_check_cookie@4",
+   "candidates": [
+    "0x77521B"
+   ],
+   "chosen": "0x77521B",
+   "expected": "0x7B9B",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

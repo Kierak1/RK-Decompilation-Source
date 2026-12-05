@@ -1,0 +1,54 @@
+{
+ "address": "0x76FBB0",
+ "symbol_requested": "__CIpow",
+ "original": {
+  "size": 84,
+  "sha256": "b69081b49c4feae20e93a41a48b624cf34dce041cfdad28b813e918304f6a576",
+  "bytes": "833dc052a70000743283ec080fae5c24048b44240425801f00003d801f0000750fd93c24668b04246683e07f6683f87f8d6424087505e99597000083ec14d9c9dd1c24dd5424088b44240ce80d00000083c414c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_pow.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_pow.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\pow.obj"
+ },
+ "object_symbol": "__CIpow",
+ "section": ".text",
+ "compiled": {
+  "size": 84,
+  "sha256": "2dfd1229d3cc9a6ad622e841ea49f37e9d9856990aaaf12a7d50b86b5935c334",
+  "extent": 84,
+  "bytes": "833dc052a70000743283ec080fae5c24048b44240425801f00003d801f0000750fd93c24668b04246683e07f6683f87f8d6424087505e99597000083ec14d9c9dd1c24dd5424088b44240ce80d00000083c414c3"
+ },
+ "relocated_sha256": "b69081b49c4feae20e93a41a48b624cf34dce041cfdad28b813e918304f6a576",
+ "relocations": [
+  {
+   "offset": "0x2",
+   "va": "0x76FBB2",
+   "type": 6,
+   "symbol": "___use_sse2_mathfcns",
+   "candidates": [
+    "0xA752C0"
+   ],
+   "chosen": "0xA752C0",
+   "expected": "0xA752C0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x37",
+   "va": "0x76FBE7",
+   "type": 20,
+   "symbol": "__CIpow_pentium4",
+   "candidates": [
+    "0x779380"
+   ],
+   "chosen": "0x779380",
+   "expected": "0x9795",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

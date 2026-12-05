@@ -1,0 +1,27 @@
+{
+ "address": "0x76DAD1",
+ "symbol_requested": "__msize",
+ "original": {
+  "size": 118,
+  "sha256": "da609f1fa3a9c4a5f59d1f7a63f9b97fd183ab70dbfc88d59309430cb3514482",
+  "bytes": "6a106830197b00e82f2c0000833de852a70003753a6a04e8ce2f0000598365fc008b750856e830310000598945e085c0740b8b76fc83ee098975e4eb038b75e4834dfcffe824000000837de0007513ff75086a00ff35e452a700ff15b4a17a008bf08bc6e80d2c0000c38b75e46a04e8c12e000059c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_msize.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_msize.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\msize.obj"
+ },
+ "object_symbol": "__msize",
+ "section": ".text",
+ "compiled": {
+  "size": 118,
+  "sha256": "59c5fba19170e6e668344f9177287b665cfa6baf3ec3882e96eacc02be16bfcb",
+  "extent": 118
+ },
+ "match": false,
+ "error": "unresolved symbol '___active_heap' at section+0xE",
+ "first_diff_offset": null
+}

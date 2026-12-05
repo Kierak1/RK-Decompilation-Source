@@ -1,0 +1,35 @@
+0073A3B0|mov     eax, [esp+arg_0]
+0073A3B4|mov     dword ptr [eax], offset sub_740CB0
+0073A3BA|mov     dword ptr [eax+4], offset sub_740E40
+0073A3C1|mov     dword ptr [eax+8], offset sub_740FE0
+0073A3C8|mov     dword ptr [eax+0Ch], offset sub_741090
+0073A3CF|mov     dword ptr [eax+10h], offset sub_741570
+0073A3D6|mov     dword ptr [eax+14h], offset sub_740D50
+0073A3DD|mov     dword ptr [eax+18h], offset sub_740D90
+0073A3E4|mov     dword ptr [eax+24h], offset sub_740CF0
+0073A3EB|mov     dword ptr [eax+28h], offset sub_740EF0
+0073A3F2|mov     dword ptr [eax+1Ch], offset sub_7411D0
+0073A3F9|mov     dword ptr [eax+20h], offset sub_741760
+0073A400|mov     dword ptr [eax+54h], offset sub_741290
+0073A407|mov     dword ptr [eax+40h], offset sub_7416C0
+0073A40E|mov     dword ptr [eax+50h], offset sub_742230
+0073A415|mov     dword ptr [eax+0B0h], offset sub_7422D0
+0073A41F|mov     dword ptr [eax+4Ch], offset sub_7421A0
+0073A426|mov     dword ptr [eax+60h], offset sub_742340
+0073A42D|mov     dword ptr [eax+64h], offset sub_742460
+0073A434|mov     dword ptr [eax+58h], offset sub_741D00
+0073A43B|mov     dword ptr [eax+48h], offset sub_741360
+0073A442|mov     dword ptr [eax+0C4h], offset sub_741A00
+0073A44C|mov     dword ptr [eax+0C8h], offset sub_741800
+0073A456|mov     dword ptr [eax+0CCh], offset sub_741BF0
+0073A460|mov     dword ptr [eax+0D0h], offset sub_741AC0
+0073A46A|mov     dword ptr [eax+0D4h], offset sub_741950
+0073A474|mov     dword ptr [eax+0D8h], offset sub_741C50
+0073A47E|mov     dword ptr [eax+44h], offset sub_741B60
+0073A485|mov     dword ptr [eax+0BCh], offset sub_7418C0
+0073A48F|mov     dword ptr [eax+0C0h], offset sub_741CA0
+0073A499|mov     dword ptr [eax+2Ch], offset sub_741DC0
+0073A4A0|mov     dword ptr [eax+6Ch], offset sub_741F60
+0073A4A7|mov     dword ptr [eax+34h], offset sub_741E80
+0073A4AE|mov     dword ptr [eax+70h], offset sub_7420D0
+0073A4B5|retn

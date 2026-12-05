@@ -1,0 +1,27 @@
+{
+ "address": "0x76DB47",
+ "symbol_requested": "_realloc",
+ "original": {
+  "size": 429,
+  "sha256": "27b516431d4047450adc82b14732bb095c3ded8caf8d97b04bf0a4d816d7ff9d",
+  "bytes": "6a146840197b00e8b92b00008b7d0833db3bfb750eff750ce88afdffff59e9840100008b750c3bf3750c57e8e9e2ffff59e96f010000833de852a700030f852e010000895de483fee00f87f10000006a04e81e2f000059895dfc57e884300000598945e03bc30f84a40000003b35d452a700774c565750e86835000083c40c85c07405897de4eb3856e84e3b0000598945e43bc3742a8b47fc488945dc3bc672028bc65057ff75e4e83c27000057e8313000008945e05750e85230000083c418395de4754b3bf3750633f64689750c83c60f83e6f089750c5653ff35e452a700ff1598a27a008945e43bc374238b47fc488945dc3bc672028bc65057ff75e4e8e526000057ff75e0e80230000083c414834dfcffe84f000000395de075223bf3750333f64683c60f83e6f089750c565753ff35e452a700ff15b8a17a008945e48b45e43bc37560391da8e88100745856e8e02500005985c00f85e5feffffeb4533db8b750c8b7d086a04e8502d000059c333c083fee077163bf3750333f646565753ff35e452a700ff15b8a17a003bc37515391da8e88100740d56e8952500005985c075cc33c0e8542a0000c3",
+  "size_source": "override"
+ },
+ "object": "src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_realloc.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_realloc.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\realloc.obj"
+ },
+ "object_symbol": "_realloc",
+ "section": ".text",
+ "compiled": {
+  "size": 429,
+  "sha256": "7096522e5410854049e7116a57bf182e8bf66acef0c4b3d1bfcf59af66b3cf61",
+  "extent": 429
+ },
+ "match": false,
+ "error": "unresolved symbol '___active_heap' at section+0x38",
+ "first_diff_offset": null
+}

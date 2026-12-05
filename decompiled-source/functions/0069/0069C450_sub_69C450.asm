@@ -1,0 +1,2 @@
+0069C450|mov     eax, off_80D7F4; "TRUNCFAIL"
+0069C455|retn

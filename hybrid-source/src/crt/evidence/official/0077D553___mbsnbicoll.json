@@ -1,0 +1,27 @@
+{
+ "address": "0x77D553",
+ "symbol_requested": "__mbsnbicoll",
+ "original": {
+  "size": 78,
+  "sha256": "105fa30bb9c5094ff4d7954128ff01f16bf1a734d3c56095f4477ce676b4d3ba",
+  "bytes": "558bece88b4effff8b40603b05744fa7007405e87d75ffff837d1000750433c05dc3ff7004ff7510ff750cff7510ff75086a01ff700ce82b01000083c41c85c07507b8ffffff7f5dc383c0fe5dc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mbsnbico.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mbsnbico.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\mbsnbico.obj"
+ },
+ "object_symbol": "__mbsnbicoll",
+ "section": ".text",
+ "compiled": {
+  "size": 78,
+  "sha256": "b54f3829df9048731409561f602a0d0909f1763efe93eb208746d07dcdf5d7ec",
+  "extent": 78
+ },
+ "match": false,
+ "error": "unresolved symbol '___ptmbcinfo' at section+0xD",
+ "first_diff_offset": null
+}

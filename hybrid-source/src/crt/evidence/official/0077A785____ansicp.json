@@ -1,0 +1,27 @@
+{
+ "address": "0x77A785",
+ "symbol_requested": "___ansicp",
+ "original": {
+  "size": 67,
+  "sha256": "4e9ae5f1127ebb76e34b22275aa37dbddf80d7498bd199a069dd5e61e2b1e018",
+  "bytes": "558bec83ec0ca1c88180006a068945fc8d45f4506804100000ff7508c645fa00ff15d4a07a0085c0750583c8ffeb0a8d45f450e8701bffff598b4dfce855aaffffc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_convrtcp.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_convrtcp.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\convrtcp.obj"
+ },
+ "object_symbol": "___ansicp",
+ "section": ".text",
+ "compiled": {
+  "size": 67,
+  "sha256": "9dfef8a84a86c7fe646801fbcb2355c033374fbfeb066734ee1d886cf9faf39d",
+  "extent": 67
+ },
+ "match": false,
+ "error": "unresolved symbol '___security_cookie' at section+0x7",
+ "first_diff_offset": null
+}

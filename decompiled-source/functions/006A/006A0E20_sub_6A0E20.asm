@@ -1,0 +1,19 @@
+006A0E20|mov     eax, [ecx+28h]
+006A0E23|test    al, 20h
+006A0E25|jz      short loc_6A0E2D
+006A0E27|or      eax, 10h
+006A0E2A|mov     [ecx+28h], eax
+006A0E2D|mov     eax, [ecx+20h]
+006A0E30|test    eax, eax
+006A0E32|jz      short loc_6A0E38
+006A0E34|mov     ecx, eax
+006A0E36|jmp     short sub_6A0E20
+006A0E38|mov     eax, [ecx+18h]
+006A0E3B|test    eax, eax
+006A0E3D|jnz     short loc_6A0E47
+006A0E3F|mov     ecx, [ecx+0Ch]
+006A0E42|test    ecx, ecx
+006A0E44|jnz     short loc_6A0E38
+006A0E46|retn
+006A0E47|mov     ecx, [ecx+18h]
+006A0E4A|jmp     short sub_6A0E20

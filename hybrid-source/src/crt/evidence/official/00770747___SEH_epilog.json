@@ -1,0 +1,29 @@
+{
+ "address": "0x770747",
+ "symbol_requested": "__SEH_epilog",
+ "original": {
+  "size": 17,
+  "sha256": "6e914ba12848b264526c84faf2e95ada281f321bd5b8e492879c17af034c76e2",
+  "bytes": "8b4df064890d00000000595f5e5bc951c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sehprolg.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sehprolg.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\sehprolg.obj"
+ },
+ "object_symbol": "__SEH_epilog",
+ "section": ".text",
+ "compiled": {
+  "size": 17,
+  "sha256": "6e914ba12848b264526c84faf2e95ada281f321bd5b8e492879c17af034c76e2",
+  "extent": 17,
+  "bytes": "8b4df064890d00000000595f5e5bc951c3"
+ },
+ "relocated_sha256": "6e914ba12848b264526c84faf2e95ada281f321bd5b8e492879c17af034c76e2",
+ "relocations": [],
+ "match": true,
+ "first_diff_offset": null
+}

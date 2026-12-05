@@ -1,0 +1,282 @@
+{
+ "address": "0x77BC7A",
+ "symbol_requested": "___crtMessageBoxA",
+ "original": {
+  "size": 249,
+  "sha256": "6e9da3300d5277e19eb84ffb595e2ce78c6c09ad9a1557e831fd680a10f5d88d",
+  "bytes": "558bec83ec105333db391d88eb81005657756d68f0697b00ff1534a17a008bf83bfb0f84930000008b3530a17a0068e4697b0057ffd685c0a388eb8100747c68d4697b0057ffd668c0697b0057a38ceb8100ffd6833db8e6810002a390eb8100751e68a4697b0057ffd685c0a398eb8100740d688c697b0057ffd6a394eb8100a194eb810085c0743cffd085c0741d8d4dfc516a0c8d4df0516a0150ff1598eb810085c07406f645f8017519833dc4e6810004720a804d1220eb2933c0eb35804d1204eb1fa18ceb810085c07416ffd08bd885db740ea190eb810085c0740553ffd08bd8ff7510ff750cff750853ff1588eb81005f5e5bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crtmbox.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crtmbox.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\crtmbox.obj"
+ },
+ "object_symbol": "___crtMessageBoxA",
+ "section": ".text",
+ "compiled": {
+  "size": 249,
+  "sha256": "c39c94d14db2ad41df736263012f7a31314925869103033cbabd2cb550d137cf",
+  "extent": 249,
+  "bytes": "558bec83ec105333db391d88eb81005657756d68f0697b00ff1534a17a008bf83bfb0f84930000008b3530a17a0068e4697b0057ffd685c0a388eb8100747c68d4697b0057ffd668c0697b0057a38ceb8100ffd6833db8e6810002a390eb8100751e68a4697b0057ffd685c0a398eb8100740d688c697b0057ffd6a394eb8100a194eb810085c0743cffd085c0741d8d4dfc516a0c8d4df0516a0150ff1598eb810085c07406f645f8017519833dc4e6810004720a804d1220eb2933c0eb35804d1204eb1fa18ceb810085c07416ffd08bd885db740ea190eb810085c0740553ffd08bd8ff7510ff750cff750853ff1588eb81005f5e5bc9c3"
+ },
+ "relocated_sha256": "6e9da3300d5277e19eb84ffb595e2ce78c6c09ad9a1557e831fd680a10f5d88d",
+ "relocations": [
+  {
+   "offset": "0xB",
+   "va": "0x77BC85",
+   "type": 6,
+   "symbol": "?pfnMessageBoxA@?1??__crtMessageBoxA@@9@9",
+   "candidates": [
+    "0x81EB88"
+   ],
+   "chosen": "0x81EB88",
+   "expected": "0x81EB88",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x14",
+   "va": "0x77BC8E",
+   "type": 6,
+   "symbol": "??_C@_0L@GMPLCCII@user32?4dll?$AA@",
+   "candidates": [
+    "0x7B69F0"
+   ],
+   "chosen": "0x7B69F0",
+   "expected": "0x7B69F0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1A",
+   "va": "0x77BC94",
+   "type": 6,
+   "symbol": "__imp__LoadLibraryA@4",
+   "candidates": [
+    "0x7AA134"
+   ],
+   "chosen": "0x7AA134",
+   "expected": "0x7AA134",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2A",
+   "va": "0x77BCA4",
+   "type": 6,
+   "symbol": "__imp__GetProcAddress@8",
+   "candidates": [
+    "0x7AA130"
+   ],
+   "chosen": "0x7AA130",
+   "expected": "0x7AA130",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2F",
+   "va": "0x77BCA9",
+   "type": 6,
+   "symbol": "??_C@_0M@CHKKJDAI@MessageBoxA?$AA@",
+   "candidates": [
+    "0x7B69E4"
+   ],
+   "chosen": "0x7B69E4",
+   "expected": "0x7B69E4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x39",
+   "va": "0x77BCB3",
+   "type": 6,
+   "symbol": "?pfnMessageBoxA@?1??__crtMessageBoxA@@9@9",
+   "candidates": [
+    "0x81EB88"
+   ],
+   "chosen": "0x81EB88",
+   "expected": "0x81EB88",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x40",
+   "va": "0x77BCBA",
+   "type": 6,
+   "symbol": "??_C@_0BA@HNOPNCHB@GetActiveWindow?$AA@",
+   "candidates": [
+    "0x7B69D4"
+   ],
+   "chosen": "0x7B69D4",
+   "expected": "0x7B69D4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x48",
+   "va": "0x77BCC2",
+   "type": 6,
+   "symbol": "??_C@_0BD@HHGDFDBJ@GetLastActivePopup?$AA@",
+   "candidates": [
+    "0x7B69C0"
+   ],
+   "chosen": "0x7B69C0",
+   "expected": "0x7B69C0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x4E",
+   "va": "0x77BCC8",
+   "type": 6,
+   "symbol": "?pfnGetActiveWindow@?1??__crtMessageBoxA@@9@9",
+   "candidates": [
+    "0x81EB8C"
+   ],
+   "chosen": "0x81EB8C",
+   "expected": "0x81EB8C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x56",
+   "va": "0x77BCD0",
+   "type": 6,
+   "symbol": "__osplatform",
+   "candidates": [
+    "0x81E6B8"
+   ],
+   "chosen": "0x81E6B8",
+   "expected": "0x81E6B8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x5C",
+   "va": "0x77BCD6",
+   "type": 6,
+   "symbol": "?pfnGetLastActivePopup@?1??__crtMessageBoxA@@9@9",
+   "candidates": [
+    "0x81EB90"
+   ],
+   "chosen": "0x81EB90",
+   "expected": "0x81EB90",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x63",
+   "va": "0x77BCDD",
+   "type": 6,
+   "symbol": "??_C@_0BK@CIDNPOGP@GetUserObjectInformationA?$AA@",
+   "candidates": [
+    "0x7B69A4"
+   ],
+   "chosen": "0x7B69A4",
+   "expected": "0x7B69A4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x6D",
+   "va": "0x77BCE7",
+   "type": 6,
+   "symbol": "?pfnGetUserObjectInformationA@?1??__crtMessageBoxA@@9@9",
+   "candidates": [
+    "0x81EB98"
+   ],
+   "chosen": "0x81EB98",
+   "expected": "0x81EB98",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x74",
+   "va": "0x77BCEE",
+   "type": 6,
+   "symbol": "??_C@_0BI@DFKBFLJE@GetProcessWindowStation?$AA@",
+   "candidates": [
+    "0x7B698C"
+   ],
+   "chosen": "0x7B698C",
+   "expected": "0x7B698C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x7C",
+   "va": "0x77BCF6",
+   "type": 6,
+   "symbol": "?pfnGetProcessWindowStation@?1??__crtMessageBoxA@@9@9",
+   "candidates": [
+    "0x81EB94"
+   ],
+   "chosen": "0x81EB94",
+   "expected": "0x81EB94",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x81",
+   "va": "0x77BCFB",
+   "type": 6,
+   "symbol": "?pfnGetProcessWindowStation@?1??__crtMessageBoxA@@9@9",
+   "candidates": [
+    "0x81EB94"
+   ],
+   "chosen": "0x81EB94",
+   "expected": "0x81EB94",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x9E",
+   "va": "0x77BD18",
+   "type": 6,
+   "symbol": "?pfnGetUserObjectInformationA@?1??__crtMessageBoxA@@9@9",
+   "candidates": [
+    "0x81EB98"
+   ],
+   "chosen": "0x81EB98",
+   "expected": "0x81EB98",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xAE",
+   "va": "0x77BD28",
+   "type": 6,
+   "symbol": "__winmajor",
+   "candidates": [
+    "0x81E6C4"
+   ],
+   "chosen": "0x81E6C4",
+   "expected": "0x81E6C4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xC6",
+   "va": "0x77BD40",
+   "type": 6,
+   "symbol": "?pfnGetActiveWindow@?1??__crtMessageBoxA@@9@9",
+   "candidates": [
+    "0x81EB8C"
+   ],
+   "chosen": "0x81EB8C",
+   "expected": "0x81EB8C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xD7",
+   "va": "0x77BD51",
+   "type": 6,
+   "symbol": "?pfnGetLastActivePopup@?1??__crtMessageBoxA@@9@9",
+   "candidates": [
+    "0x81EB90"
+   ],
+   "chosen": "0x81EB90",
+   "expected": "0x81EB90",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xF0",
+   "va": "0x77BD6A",
+   "type": 6,
+   "symbol": "?pfnMessageBoxA@?1??__crtMessageBoxA@@9@9",
+   "candidates": [
+    "0x81EB88"
+   ],
+   "chosen": "0x81EB88",
+   "expected": "0x81EB88",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

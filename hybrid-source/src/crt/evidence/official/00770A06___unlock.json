@@ -1,0 +1,54 @@
+{
+ "address": "0x770A06",
+ "symbol_requested": "__unlock",
+ "original": {
+  "size": 21,
+  "sha256": "0ff8739b6c7b6de95c3d0a8202c828be1078dcc8ca071669c7bb9e62087d8463",
+  "bytes": "558bec8b4508ff34c5007e8000ff1570a27a005dc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mlock.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mlock.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\mlock.obj"
+ },
+ "object_symbol": "__unlock",
+ "section": ".text",
+ "compiled": {
+  "size": 21,
+  "sha256": "54b819013e3dbb128b261b173f6930b111abaeafdcdcf83c81efc81c96092723",
+  "extent": 21,
+  "bytes": "558bec8b4508ff34c5007e8000ff1570a27a005dc3"
+ },
+ "relocated_sha256": "0ff8739b6c7b6de95c3d0a8202c828be1078dcc8ca071669c7bb9e62087d8463",
+ "relocations": [
+  {
+   "offset": "0x9",
+   "va": "0x770A0F",
+   "type": 6,
+   "symbol": "__locktable",
+   "candidates": [
+    "0x807E00"
+   ],
+   "chosen": "0x807E00",
+   "expected": "0x807E00",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xF",
+   "va": "0x770A15",
+   "type": 6,
+   "symbol": "__imp__LeaveCriticalSection@4",
+   "candidates": [
+    "0x7AA270"
+   ],
+   "chosen": "0x7AA270",
+   "expected": "0x7AA270",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

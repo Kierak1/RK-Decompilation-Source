@@ -1,0 +1,29 @@
+{
+ "address": "0x779380",
+ "symbol_requested": "__CIpow_pentium4",
+ "original": {
+  "size": 25,
+  "sha256": "e4a6378ddfeae050ac73aedab430795bad2103d132257fa2e3c6477c01f71a4d",
+  "bytes": "558bec83ec1083e4f0d9c9dd1c24dd5c2408e802000000c9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_pow_pentium4.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_pow_pentium4.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\pow_pentium4.obj"
+ },
+ "object_symbol": "__CIpow_pentium4",
+ "section": ".text",
+ "compiled": {
+  "size": 25,
+  "sha256": "e4a6378ddfeae050ac73aedab430795bad2103d132257fa2e3c6477c01f71a4d",
+  "extent": 25,
+  "bytes": "558bec83ec1083e4f0d9c9dd1c24dd5c2408e802000000c9c3"
+ },
+ "relocated_sha256": "e4a6378ddfeae050ac73aedab430795bad2103d132257fa2e3c6477c01f71a4d",
+ "relocations": [],
+ "match": true,
+ "first_diff_offset": null
+}

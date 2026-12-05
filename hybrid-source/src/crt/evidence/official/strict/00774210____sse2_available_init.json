@@ -1,0 +1,138 @@
+{
+ "address": "0x774210",
+ "symbol_requested": "___sse2_available_init",
+ "original": {
+  "size": 206,
+  "sha256": "dff398597e2343757892fbf4e7b4afa40f18dc462d0291605311c04c0cdbf9b5",
+  "bytes": "558bec83ec20a1c88180008945fc33c053568945e48945e88845ec539c588bc83500002000509d9c5a2bd1741f519d33c00fa28945e0895dec8955f0894df4b8010000000fa28955e48945e85b8325c452a700008325c052a70000f645e704745fe865ffffff85c074566a0c8d45ec33f650466870cc7d008935c452a700e8bd82ffff83c40c85c075308b4de88bc1c1f80883e00fc1f9148bd083ea0f81e1ff000000f7da1bd2f7d223d103d083ea0ff7da1bd2428955e075068935c052a7008b4dfc33c0e8410f00005e5bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_cpu_disp.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_cpu_disp.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\cpu_disp.obj"
+ },
+ "object_symbol": "___sse2_available_init",
+ "section": ".text",
+ "compiled": {
+  "size": 206,
+  "sha256": "3615fc8f10bb437f4e5874742814fcbec97b9745139bb369eed9cd7a576a86ca",
+  "extent": 206,
+  "bytes": "558bec83ec20a1c88180008945fc33c053568945e48945e88845ec539c588bc83500002000509d9c5a2bd1741f519d33c00fa28945e0895dec8955f0894df4b8010000000fa28955e48945e85b8325c452a700008325c052a70000f645e704745fe865ffffff85c074566a0c8d45ec33f650466870cc7d008935c452a700e8bd82ffff83c40c85c075308b4de88bc1c1f80883e00fc1f9148bd083ea0f81e1ff000000f7da1bd2f7d223d103d083ea0ff7da1bd2428955e075068935c052a7008b4dfc33c0e8410f00005e5bc9c3"
+ },
+ "relocated_sha256": "dff398597e2343757892fbf4e7b4afa40f18dc462d0291605311c04c0cdbf9b5",
+ "relocations": [
+  {
+   "offset": "0x7",
+   "va": "0x774217",
+   "type": 6,
+   "symbol": "___security_cookie",
+   "candidates": [
+    "0x8081C8"
+   ],
+   "chosen": "0x8081C8",
+   "expected": "0x8081C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x4F",
+   "va": "0x77425F",
+   "type": 6,
+   "symbol": "___sse2_available",
+   "candidates": [
+    "0xA752C4"
+   ],
+   "chosen": "0xA752C4",
+   "expected": "0xA752C4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x56",
+   "va": "0x774266",
+   "type": 6,
+   "symbol": "___use_sse2_mathfcns",
+   "candidates": [
+    "0xA752C0"
+   ],
+   "chosen": "0xA752C0",
+   "expected": "0xA752C0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x62",
+   "va": "0x774272",
+   "type": 20,
+   "symbol": "_has_osfxsr_set",
+   "candidates": [
+    "0x7741DB"
+   ],
+   "chosen": "0x7741DB",
+   "expected": "0xFFFFFF65",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x74",
+   "va": "0x774284",
+   "type": 6,
+   "symbol": "??_C@_0N@FFJGBINN@AuthenticAMD?$AA@",
+   "candidates": [
+    "0x7DCC70"
+   ],
+   "chosen": "0x7DCC70",
+   "expected": "0x7DCC70",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x7A",
+   "va": "0x77428A",
+   "type": 6,
+   "symbol": "___sse2_available",
+   "candidates": [
+    "0xA752C4"
+   ],
+   "chosen": "0xA752C4",
+   "expected": "0xA752C4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x7F",
+   "va": "0x77428F",
+   "type": 20,
+   "symbol": "_strncmp",
+   "candidates": [
+    "0x76C550"
+   ],
+   "chosen": "0x76C550",
+   "expected": "0xFFFF82BD",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xBC",
+   "va": "0x7742CC",
+   "type": 6,
+   "symbol": "___use_sse2_mathfcns",
+   "candidates": [
+    "0xA752C0"
+   ],
+   "chosen": "0xA752C0",
+   "expected": "0xA752C0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xC6",
+   "va": "0x7742D6",
+   "type": 20,
+   "symbol": "@__security_check_cookie@4",
+   "candidates": [
+    "0x77521B"
+   ],
+   "chosen": "0x77521B",
+   "expected": "0xF41",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

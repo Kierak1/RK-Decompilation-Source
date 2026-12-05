@@ -1,0 +1,27 @@
+{
+ "address": "0x76FACC",
+ "symbol_requested": "__setjmp3",
+ "original": {
+  "size": 123,
+  "sha256": "c24e8aaed4de58907df11c265260404d68e8b92e1a6373d11e2db8e73238e755",
+  "bytes": "8b542404892a895a04897a0889720c8962108b0424894214c7422030324356c742240000000064a10000000089421883f8ff7509c7421cffffffffeb3b8b4c24080bc9740a8b44240c8942244975088b400c89421ceb218b44241089421c49741756578d74241c8d7a2883f9067605b906000000f3a55f5e2bc0c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_setjmp3.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_setjmp3.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\setjmp3.obj"
+ },
+ "object_symbol": "__setjmp3",
+ "section": ".text",
+ "compiled": {
+  "size": 123,
+  "sha256": "c24e8aaed4de58907df11c265260404d68e8b92e1a6373d11e2db8e73238e755",
+  "extent": 123
+ },
+ "match": false,
+ "error": "unresolved symbol '__except_list' at section+0x28",
+ "first_diff_offset": null
+}

@@ -1,0 +1,27 @@
+{
+ "address": "0x76EDB4",
+ "symbol_requested": "_rewind",
+ "original": {
+  "size": 137,
+  "sha256": "b03260a380968341b7b0767ffd2a1251c61d0f07e48a03c0cee3c6915000eeed",
+  "bytes": "6a0c68d0197b00e84c1900008b75088975e48b7e1056e877e4ffff5933db895dfc56e8814f00005983660ccf83ffff74198bcfc1f9058bc783e01f8d04c08b0c8dc051a7008d0481eb05b8a08080008a480480e1fd8848048b460c84c0790683e0fc89460c535357e80f80000083c40c834dfcffe806000000e815190000c3ff75e4e85de4ffff59c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_rewind.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_rewind.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\rewind.obj"
+ },
+ "object_symbol": "_rewind",
+ "section": ".text",
+ "compiled": {
+  "size": 137,
+  "sha256": "8b7ad5cee55e91fc6267d8cca54ab08a01c0ea17631ccf0facd63ceca148d08c",
+  "extent": 137
+ },
+ "match": false,
+ "error": "unresolved symbol '___pioinfo' at section+0x41",
+ "first_diff_offset": null
+}

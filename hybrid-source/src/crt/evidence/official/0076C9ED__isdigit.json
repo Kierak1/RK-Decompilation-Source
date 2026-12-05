@@ -1,0 +1,27 @@
+{
+ "address": "0x76C9ED",
+ "symbol_requested": "_isdigit",
+ "original": {
+  "size": 58,
+  "sha256": "b0eb0c48192f908635f214002dff59758012afcd7f54c41893dc290e26734669",
+  "bytes": "e8f45900008b40643b059c7c80007405e811300000837828017e106a04ff74240850e8795c000083c40cc38b40488b4c24040fb6044883e004c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj__ctype.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj__ctype.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\_ctype.obj"
+ },
+ "object_symbol": "_isdigit",
+ "section": ".text",
+ "compiled": {
+  "size": 58,
+  "sha256": "db8a89d32ccb2cef49b0c75b808c11966d98ce94c610d6502a1bd7fda779ac2e",
+  "extent": 58
+ },
+ "match": false,
+ "error": "unresolved symbol '___ptlocinfo' at section+0xA",
+ "first_diff_offset": null
+}

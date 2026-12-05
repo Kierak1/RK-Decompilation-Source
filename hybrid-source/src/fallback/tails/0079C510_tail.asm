@@ -1,0 +1,30 @@
+; Raw MASM transcription for 0x79C510 (tail_79C510).
+.686
+.xmm
+.model flat, C
+option casemap:none
+assume fs:nothing
+assume gs:nothing
+
+EXTERN sub_76B9B9:PROC
+EXTERN sub_76F3F6:PROC
+
+.code
+
+PUBLIC fallback_79C510
+fallback_79C510 PROC
+mov eax, dword ptr [ebp+4h]
+push eax
+call sub_76B9B9
+pop ecx
+ret
+mov eax, dword ptr [ebp+4h]
+push eax
+call sub_76B9B9
+pop ecx
+ret
+mov eax, 7F2494h
+jmp sub_76F3F6
+fallback_79C510 ENDP
+
+END

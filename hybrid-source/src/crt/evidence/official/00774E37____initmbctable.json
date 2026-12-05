@@ -1,0 +1,27 @@
+{
+ "address": "0x774E37",
+ "symbol_requested": "___initmbctable",
+ "original": {
+  "size": 30,
+  "sha256": "9d1ec132773af446a9a0578b4e06398c9aafcaffeb2aac670bef89675c302893",
+  "bytes": "833d1063a7000075126afde8a0feffff59c7051063a7000100000033c0c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mbctype.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mbctype.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\mbctype.obj"
+ },
+ "object_symbol": "___initmbctable",
+ "section": ".text",
+ "compiled": {
+  "size": 30,
+  "sha256": "7469ccbdded5e7bfc475e7d6f2505e0119066f13d8121454eda38d17036f96fe",
+  "extent": 30
+ },
+ "match": false,
+ "error": "unresolved symbol '___mbctype_initialized' at section+0x2",
+ "first_diff_offset": null
+}

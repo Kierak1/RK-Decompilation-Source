@@ -1,0 +1,27 @@
+{
+ "address": "0x7781CC",
+ "symbol_requested": "__handle_qnan2",
+ "original": {
+  "size": 95,
+  "sha256": "70f864000945bb43f9d204fcee5a17180b09e7012e75c2581fc0bda40a82e78f",
+  "bytes": "558bec5151833d6087800000dd450cdc4514dd5df87529ff751cdd45f883ec18dd5c2410dd4514dd5c2408dd450cdd1c24ff75086a01e8d4feffff83c424c9c3e8a9b7ffff68ffff0000ff751cc70021000000e89f010000dd45f85959c9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_fpexcept.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_fpexcept.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\fpexcept.obj"
+ },
+ "object_symbol": "__handle_qnan2",
+ "section": ".text",
+ "compiled": {
+  "size": 95,
+  "sha256": "7669880a7b7479481aed09ac15aacf8ba2b3cb64de08c0e7ff70a99d1174c8dd",
+  "extent": 95
+ },
+ "match": false,
+ "error": "unresolved symbol '__matherr_flag' at section+0x7",
+ "first_diff_offset": null
+}

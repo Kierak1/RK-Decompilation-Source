@@ -1,0 +1,27 @@
+{
+ "address": "0x776633",
+ "symbol_requested": "__alloc_osfhnd",
+ "original": {
+  "size": 380,
+  "sha256": "a5edbc25e5afee8e12c5d02cc609a50ad634a7f57528df6f369782e5ab21d802",
+  "bytes": "6a146800247b00e8cda0ffff834de4ff6a0be8d1a3ffff5985c00f84810000006a0be861a4ffff5933ff897dfc897ddc83ff400f8d280100008b34bdc051a70085f60f84c20000008975e08b04bdc051a70005800400003bf00f839f000000f6460401756633db395e0875486a0ae815a4ffff59c745fc01000000395e08752c68a00f00008d460c50e8a53e0000595985c075156aff8d45f050e8b890ffff595983c8ffe9c4000000ff4608895dfce8250000008d5e0c53ff1564a27a00f6460401741e53ff1570a27a0083c624e975ffffff8b7ddc8b75e06a0ae8f3a2ffff59c3830eff8bc62b04bdc051a700996a2459f7f98bcfc1e10503c18945e4837de4ff755d47e923ffffffbe8004000056e8a671ffff598945e085c074448d0cbdc051a70089018305a051a700208b1103d63bc27317c64004008308ffc640050a8360080083c0248945e0ebe1c1e705897de457e8e6fdffff5985c07504834de4ff834dfcffe8090000008b45e4e8a29fffffc36a0be859a2ffff59c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_osfinfo.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_osfinfo.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\osfinfo.obj"
+ },
+ "object_symbol": "__alloc_osfhnd",
+ "section": ".text",
+ "compiled": {
+  "size": 380,
+  "sha256": "21129129cc2e5623fac44483b722c85b8abe5f268058edc4743a7fb23e3741eb",
+  "extent": 380
+ },
+ "match": false,
+ "error": "unresolved symbol '___pioinfo' at section+0x3C",
+ "first_diff_offset": null
+}

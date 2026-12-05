@@ -1,0 +1,27 @@
+{
+ "address": "0x7768BD",
+ "symbol_requested": "__read_lk",
+ "original": {
+  "size": 475,
+  "sha256": "d740c7f80ffc962f9b67f3a44786db87821f1bdce6b7ef977692dc7fb5754652",
+  "bytes": "558bec83ec0c8365f800837d1000538b5d0c56578bd30f84b80100008b45088bc883e01fc1f9058d34c08d3c8dc051a7008b07c1e60203c68a4804f6c1020f8590010000f6c14874228078050a741c8b078a443005ff4d1088038b078d5301c745f801000000c64430050a6a008d45f450ff75108b0752ff3430ff1518a17a0085c07539ff1568a27a006a055e3bc67514e867d0ffffc70009000000e865d0ffff8930eb1083f86d0f842601000050e85bd0ffff5983c8ffe9190100008b45f48b0f0145f8f6443104800f84ff00000085c07410803b0a750b8bc18d443004800804eb098b078d4430048020fb8b450c8b4df803c83bc1894510894df80f83c60000008b45108a003c1a0f84a90000003c0d740b880343ff4510e98c00000049394d1073148b45104080380a750683451002eb59894510eb6eff45106a008d45f4506a018d45ff508b07ff3430ff1518a17a0085c0750aff1568a27a0085c07546837df40074408b07f64430044874128a45ff3c0a7416c6030d8b0f88443105eb283b5d0c750b807dff0a7505c6030aeb186a016affff7508e86103000083c40c807dff0a7404c6030d438b4df8394d100f824cffffffeb108b07f64430044075078d743004800e022b5d0c895df88b45f8eb0233c05f5e5bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_read.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_read.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\read.obj"
+ },
+ "object_symbol": "__read_lk",
+ "section": ".text",
+ "compiled": {
+  "size": 475,
+  "sha256": "9bd980a7766f2be160ae0b3c0f44d32a76973a2da599774e2ff3d8187e594b7f",
+  "extent": 475
+ },
+ "match": false,
+ "error": "unresolved symbol '___pioinfo' at section+0x2D",
+ "first_diff_offset": null
+}

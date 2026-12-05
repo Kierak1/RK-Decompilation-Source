@@ -1,0 +1,27 @@
+{
+ "address": "0x791CDD",
+ "symbol_requested": "start",
+ "original": {
+  "size": 157,
+  "sha256": "b2a656d3bf62a507c4d15085d23b53dfdd563a244b45a1d25189c9103725104d",
+  "bytes": "529bd93c248b44240c745166813c247f027405e8105cfeffa900000080751fd9fa833d14e78100000f85835cfeffba050000008d0dc0908000e9805cfeffa90000f07f752ca9ffff0f007525837c240800751eebcce8e55bfeffeb22a9ffff0f0075f2837c24080075eb250000008074b0ddd8db2dd0838000b801000000833d14e78100000f85265cfeffba050000008d0dc0908000e82f5bfeff5ac3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_sqrt.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_sqrt.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\sqrt.obj"
+ },
+ "object_symbol": "start",
+ "section": ".text",
+ "compiled": {
+  "size": 157,
+  "sha256": "ac1636c1a033b0254c7bafaf02234182007f8b7c1eba69506583338f821fff21",
+  "extent": 157
+ },
+ "match": false,
+ "error": "unresolved symbol '___fastflag' at section+0x40",
+ "first_diff_offset": null
+}

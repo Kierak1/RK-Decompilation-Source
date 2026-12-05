@@ -1,0 +1,27 @@
+{
+ "address": "0x7746DF",
+ "symbol_requested": "___crtGetStringTypeW",
+ "original": {
+  "size": 549,
+  "sha256": "dd9da67b6bc53aa43545aba64e95c5e7565bb86b66662e05ad80427a4a805ebf",
+  "bytes": "6a2468101e7b00e821c0ffff33f633ff4739359ce8810075328d45e450576840167b0057ff1504a27a0085c07408893d9ce88100eb15ff1568a27a0083f878750ac7059ce8810002000000a19ce881003bc77517ff7514ff7510ff750cff7508ff1504a27a00e9b101000083f80274043bc675538975d08975d439751c7508a1ecea810089451c3975187508a1fcea8100894518ff751ce80a60000059394518740883f8ff740389451856565656ff7510ff750c56ff7518ff15e0a07a008bd8895dd83bde750733c0e94e0100008975fc8bc383c00383e0fce873abffff8965e88bc48945dc535650e84348000083c40c834dfcffeb1c33c040c38b65e8e88f1a00008365dc00834dfcff33ff478b5dd833f63975dc75135357e821b6ffff59598945dc3bc6749f897dd0565653ff75dcff7510ff750c56ff7518ff15e0a07a0085c00f84c2000000897dfc8d441b0283c00383e0fce8f6aaffff8965e88bc48945e0834dfcffeb1c33c040c38b65e8e81d1a00008365e000834dfcff33ff478b5dd833f63975e075158d441b0250e87b90ffff598945e03bc6746f897dd439751c7508a1ecea810089451c8b7d1003ff8b45e08d340766810effff66814efeffff5053ff75dcff7508ff751cff1500a27a008945cc66817efeffff741866813effff751157ff75e0ff7514e8f070ffff83c40ceb048365cc00837dd4007409ff75e0e87975ffff5933f63975d07409ff75dce86975ffff598b45cc8d65c0e844beffffc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_w_str.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_w_str.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\w_str.obj"
+ },
+ "object_symbol": "___crtGetStringTypeW",
+ "section": ".text",
+ "compiled": {
+  "size": 549,
+  "sha256": "412d883ac056e6a4370bead9a68db957ed3a26ddd88a33f798aa9406e9ae8d2e",
+  "extent": 549
+ },
+ "match": false,
+ "error": "unresolved symbol '?f_use@?1??__crtGetStringTypeW@@9@9' at section+0x13",
+ "first_diff_offset": null
+}

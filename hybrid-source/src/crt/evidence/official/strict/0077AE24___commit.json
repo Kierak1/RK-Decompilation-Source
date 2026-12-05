@@ -1,0 +1,186 @@
+{
+ "address": "0x77AE24",
+ "symbol_requested": "__commit",
+ "original": {
+  "size": 188,
+  "sha256": "f14620fe3fde240213056f5a1421a3343a49e933763836ce6e001d042519e973",
+  "bytes": "6a0c68b0677b00e8dc58ffff8b5d083b1da051a7000f838d0000008bc3c1f8058d3c85c051a7008bc383e01f8d34c0c1e6028b07f644300401746d53e80cb7ffff598365fc008b07f644300401743153e8b7b6ffff5950ff15b8a27a0085c0750bff1568a27a008945e4eb048365e400837de4007419e8248bffff8b4de48908e8118bffffc70009000000834de4ff834dfcffe8080000008b45e4eb198b5d0853e847b7ffff59c3e8e98affffc7000900000083c8ffe86858ffffc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_commit.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_commit.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\commit.obj"
+ },
+ "object_symbol": "__commit",
+ "section": ".text",
+ "compiled": {
+  "size": 188,
+  "sha256": "cd1ba7c6037e48cdbed25e0549c68ceac037d7b7d66936f150da9298212e46e2",
+  "extent": 188,
+  "bytes": "6a0c68b0677b00e8dc58ffff8b5d083b1da051a7000f838d0000008bc3c1f8058d3c85c051a7008bc383e01f8d34c0c1e6028b07f644300401746d53e80cb7ffff598365fc008b07f644300401743153e8b7b6ffff5950ff15b8a27a0085c0750bff1568a27a008945e4eb048365e400837de4007419e8248bffff8b4de48908e8118bffffc70009000000834de4ff834dfcffe8080000008b45e4eb198b5d0853e847b7ffff59c3e8e98affffc7000900000083c8ffe86858ffffc3"
+ },
+ "relocated_sha256": "f14620fe3fde240213056f5a1421a3343a49e933763836ce6e001d042519e973",
+ "relocations": [
+  {
+   "offset": "0x3",
+   "va": "0x77AE27",
+   "type": 6,
+   "symbol": "$T20291",
+   "candidates": [
+    "0x7B67B0"
+   ],
+   "chosen": "0x7B67B0",
+   "expected": "0x7B67B0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8",
+   "va": "0x77AE2C",
+   "type": 20,
+   "symbol": "__SEH_prolog",
+   "candidates": [
+    "0x77070C"
+   ],
+   "chosen": "0x77070C",
+   "expected": "0xFFFF58DC",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x11",
+   "va": "0x77AE35",
+   "type": 6,
+   "symbol": "__nhandle",
+   "candidates": [
+    "0xA751A0"
+   ],
+   "chosen": "0xA751A0",
+   "expected": "0xA751A0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x23",
+   "va": "0x77AE47",
+   "type": 6,
+   "symbol": "___pioinfo",
+   "candidates": [
+    "0xA751C0"
+   ],
+   "chosen": "0xA751C0",
+   "expected": "0xA751C0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x3D",
+   "va": "0x77AE61",
+   "type": 20,
+   "symbol": "__lock_fhandle",
+   "candidates": [
+    "0x776571"
+   ],
+   "chosen": "0x776571",
+   "expected": "0xFFFFB70C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x51",
+   "va": "0x77AE75",
+   "type": 20,
+   "symbol": "__get_osfhandle",
+   "candidates": [
+    "0x776530"
+   ],
+   "chosen": "0x776530",
+   "expected": "0xFFFFB6B7",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x59",
+   "va": "0x77AE7D",
+   "type": 6,
+   "symbol": "__imp__FlushFileBuffers@4",
+   "candidates": [
+    "0x7AA2B8"
+   ],
+   "chosen": "0x7AA2B8",
+   "expected": "0x7AA2B8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x63",
+   "va": "0x77AE87",
+   "type": 6,
+   "symbol": "__imp__GetLastError@0",
+   "candidates": [
+    "0x7AA268"
+   ],
+   "chosen": "0x7AA268",
+   "expected": "0x7AA268",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x77",
+   "va": "0x77AE9B",
+   "type": 20,
+   "symbol": "___doserrno",
+   "candidates": [
+    "0x7739C3"
+   ],
+   "chosen": "0x7739C3",
+   "expected": "0xFFFF8B24",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x81",
+   "va": "0x77AEA5",
+   "type": 20,
+   "symbol": "__errno",
+   "candidates": [
+    "0x7739BA"
+   ],
+   "chosen": "0x7739BA",
+   "expected": "0xFFFF8B11",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xA2",
+   "va": "0x77AEC6",
+   "type": 20,
+   "symbol": "__unlock_fhandle",
+   "candidates": [
+    "0x776611"
+   ],
+   "chosen": "0x776611",
+   "expected": "0xFFFFB747",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xA9",
+   "va": "0x77AECD",
+   "type": 20,
+   "symbol": "__errno",
+   "candidates": [
+    "0x7739BA"
+   ],
+   "chosen": "0x7739BA",
+   "expected": "0xFFFF8AE9",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xB7",
+   "va": "0x77AEDB",
+   "type": 20,
+   "symbol": "__SEH_epilog",
+   "candidates": [
+    "0x770747"
+   ],
+   "chosen": "0x770747",
+   "expected": "0xFFFF5868",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

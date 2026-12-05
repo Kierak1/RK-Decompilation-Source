@@ -1,0 +1,78 @@
+{
+ "address": "0x7751EA",
+ "symbol_requested": "_report_failure",
+ "original": {
+  "size": 48,
+  "sha256": "2696954c1257e026c5bf67d0da7bef7f487c899bca00d0ebce03f335b4916db0",
+  "bytes": "6a086868237b00e816b5ffff8365fc006a006a01e8266500005959eb0733c040c38b65e8834dfcff6a03ff1534a27a00",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_secchk.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_secchk.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\secchk.obj"
+ },
+ "object_symbol": "_report_failure",
+ "section": ".text",
+ "compiled": {
+  "size": 48,
+  "sha256": "cf143ee48369e6302181b16092f652a49e85e50fc4ffd0778d8639d73f1f732b",
+  "extent": 48,
+  "bytes": "6a086868237b00e816b5ffff8365fc006a006a01e8266500005959eb0733c040c38b65e8834dfcff6a03ff1534a27a00"
+ },
+ "relocated_sha256": "2696954c1257e026c5bf67d0da7bef7f487c899bca00d0ebce03f335b4916db0",
+ "relocations": [
+  {
+   "offset": "0x3",
+   "va": "0x7751ED",
+   "type": 6,
+   "symbol": "$T19882",
+   "candidates": [
+    "0x7B2368"
+   ],
+   "chosen": "0x7B2368",
+   "expected": "0x7B2368",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8",
+   "va": "0x7751F2",
+   "type": 20,
+   "symbol": "__SEH_prolog",
+   "candidates": [
+    "0x77070C"
+   ],
+   "chosen": "0x77070C",
+   "expected": "0xFFFFB516",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x15",
+   "va": "0x7751FF",
+   "type": 20,
+   "symbol": "___security_error_handler",
+   "candidates": [
+    "0x77B729"
+   ],
+   "chosen": "0x77B729",
+   "expected": "0x6526",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2C",
+   "va": "0x775216",
+   "type": 6,
+   "symbol": "__imp__ExitProcess@4",
+   "candidates": [
+    "0x7AA234"
+   ],
+   "chosen": "0x7AA234",
+   "expected": "0x7AA234",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

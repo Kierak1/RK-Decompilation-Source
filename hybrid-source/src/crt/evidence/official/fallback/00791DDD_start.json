@@ -1,0 +1,174 @@
+{
+ "address": "0x791DDD",
+ "symbol_requested": "start",
+ "original": {
+  "size": 174,
+  "sha256": "39fd3d62f1b72a08d712477ee6e22a3eed7ea0c7a829489c79d285722ba73b80",
+  "bytes": "529bd93c24746d66813c247f027405e8145bfeff3d0000f03f732bd9e8d8c1d9e8d8e2dec9d9fad9f3833d14e78100000f857b5bfeffba0e0000008d0d20da8100e9785bfeff773a8b44240c8bc825ffff0f000b442408752981e100000080ddd8db2dda83800074c0d9e0ebbce8cd5afeffeb1ba9ffff0f0075f2837c24080075ebddd8db2dd0838000b801000000833d14e78100000f85155bfeffba0e0000008d0d20da8100e81e5afeff5ac3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_asin.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_asin.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\asin.obj"
+ },
+ "object_symbol": "start",
+ "section": ".text",
+ "compiled": {
+  "size": 174,
+  "sha256": "dbc0f79c203d011a9ced564494400ea2861477cb5f1f75a4d2f859d0e748e1fb",
+  "extent": 174,
+  "bytes": "529bd93c24746d66813c247f027405e8145bfeff3d0000f03f732bd9e8d8c1d9e8d8e2dec9d9fad9f3833d14e78100000f857b5bfeffba0e0000008d0d20da8100e9785bfeff773a8b44240c8bc825ffff0f000b442408752981e100000080ddd8db2dda83800074c0d9e0ebbce8cd5afeffeb1ba9ffff0f0075f2837c24080075ebddd8db2dd0838000b801000000833d14e78100000f85155bfeffba0e0000008d0d20da8100e81e5afeff5ac3"
+ },
+ "relocated_sha256": "39fd3d62f1b72a08d712477ee6e22a3eed7ea0c7a829489c79d285722ba73b80",
+ "relocations": [
+  {
+   "offset": "0x10",
+   "va": "0x791DED",
+   "type": 20,
+   "symbol": "__load_CW",
+   "candidates": [
+    "0x777905"
+   ],
+   "chosen": "0x777905",
+   "expected": "0xFFFE5B14",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2B",
+   "va": "0x791E08",
+   "type": 6,
+   "symbol": "___fastflag",
+   "candidates": [
+    "0x81E714"
+   ],
+   "chosen": "0x81E714",
+   "expected": "0x81E714",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x32",
+   "va": "0x791E0F",
+   "type": 20,
+   "symbol": "__fast_exit",
+   "candidates": [
+    "0x77798E"
+   ],
+   "chosen": "0x77798E",
+   "expected": "0xFFFE5B7B",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x3D",
+   "va": "0x791E1A",
+   "type": 6,
+   "symbol": "_NAME_",
+   "candidates": [
+    "0x81DA20"
+   ],
+   "chosen": "0x81DA20",
+   "expected": "0x81DA20",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x42",
+   "va": "0x791E1F",
+   "type": 20,
+   "symbol": "__math_exit",
+   "candidates": [
+    "0x77799B"
+   ],
+   "chosen": "0x77799B",
+   "expected": "0xFFFE5B78",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x63",
+   "va": "0x791E40",
+   "type": 6,
+   "symbol": "__piby2",
+   "candidates": [
+    "0x8083DA"
+   ],
+   "chosen": "0x8083DA",
+   "expected": "0x8083DA",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x6E",
+   "va": "0x791E4B",
+   "type": 20,
+   "symbol": "__convertTOStoQNaN",
+   "candidates": [
+    "0x77791C"
+   ],
+   "chosen": "0x77791C",
+   "expected": "0xFFFE5ACD",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x86",
+   "va": "0x791E63",
+   "type": 6,
+   "symbol": "__indefinite",
+   "candidates": [
+    "0x8083D0"
+   ],
+   "chosen": "0x8083D0",
+   "expected": "0x8083D0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x91",
+   "va": "0x791E6E",
+   "type": 6,
+   "symbol": "___fastflag",
+   "candidates": [
+    "0x81E714"
+   ],
+   "chosen": "0x81E714",
+   "expected": "0x81E714",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x98",
+   "va": "0x791E75",
+   "type": 20,
+   "symbol": "__fast_exit",
+   "candidates": [
+    "0x77798E"
+   ],
+   "chosen": "0x77798E",
+   "expected": "0xFFFE5B15",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xA3",
+   "va": "0x791E80",
+   "type": 6,
+   "symbol": "_NAME_",
+   "candidates": [
+    "0x81DA20"
+   ],
+   "chosen": "0x81DA20",
+   "expected": "0x81DA20",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xA8",
+   "va": "0x791E85",
+   "type": 20,
+   "symbol": "__startOneArgErrorHandling",
+   "candidates": [
+    "0x7778A7"
+   ],
+   "chosen": "0x7778A7",
+   "expected": "0xFFFE5A1E",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

@@ -1,0 +1,42 @@
+{
+ "address": "0x76EB22",
+ "symbol_requested": "_strtoul",
+ "original": {
+  "size": 23,
+  "sha256": "4370b86f0d3752eed4771512487427744967a6ed61d5c6fdffa5cdd222f7788a",
+  "bytes": "6a01ff742410ff742410ff742410e82efeffff83c410c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_strtol.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_strtol.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\strtol.obj"
+ },
+ "object_symbol": "_strtoul",
+ "section": ".text",
+ "compiled": {
+  "size": 23,
+  "sha256": "bd7ff4ac36c685f4fdc739a8f7c9a1ae655997b07360cce2169a29136d5dc6c3",
+  "extent": 23,
+  "bytes": "6a01ff742410ff742410ff742410e82efeffff83c410c3"
+ },
+ "relocated_sha256": "4370b86f0d3752eed4771512487427744967a6ed61d5c6fdffa5cdd222f7788a",
+ "relocations": [
+  {
+   "offset": "0xF",
+   "va": "0x76EB31",
+   "type": 20,
+   "symbol": "_strtoxl",
+   "candidates": [
+    "0x76E963"
+   ],
+   "chosen": "0x76E963",
+   "expected": "0xFFFFFE2E",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

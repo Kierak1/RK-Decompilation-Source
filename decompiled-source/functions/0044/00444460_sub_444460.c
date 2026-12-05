@@ -1,0 +1,41 @@
+int __usercall sub_444460@<eax>(int a1@<edi>)
+{
+  sub_61BB80(a1: sub_616100, a2: "=", a3: 0, a4: 2);
+  sub_61BB80(a1: sub_444110, a2: "==", a3: 7, a4: 2);
+  sub_61BB80(a1: sub_444180, a2: "!=", a3: 7, a4: 2);
+  sub_61C030(a1, a2: 1);
+  sub_61C030(a1, a2: 2);
+  sub_61C030(a1, a2: 3);
+  sub_61BB80(a1: sub_4418A0, a2: "GetGaika", a3: 49, a4: 1);
+  sub_61BB80(a1: sub_441920, a2: "GetGaika", a3: 49, a4: 1);
+  sub_61BB80(a1: sub_441B10, a2: "GetGaika", a3: 49, a4: 3);
+  sub_61BB80(a1: sub_441C60, a2: "GetEnemyGaika", a3: 49, a4: 3);
+  sub_61BB80(a1: sub_441A80, a2: "GetGaikaCount", a3: 1, a4: 2);
+  sub_61BB80(a1: sub_441BD0, a2: "GetEnemyGaikaCount", a3: 1, a4: 2);
+  sub_61BB80(a1: sub_444370, a2: "Gaika::type", a3: 1, a4: 1);
+  sub_61BB80(a1: sub_444410, a2: "Gaika::center", a3: 6, a4: 1);
+  sub_61BB80(a1: sub_4443B0, a2: "Gaika::neighbours", a3: 1, a4: 1);
+  sub_61BB80(a1: sub_441990, a2: "Gaika::GetNeighbour", a3: 49, a4: 2);
+  sub_61BB80(a1: sub_441A30, a2: "Gaika::GetCentralObj", a3: 20, a4: 1);
+  sub_61BB80(a1: sub_587370, a2: "Gaika::IsValid", a3: 7, a4: 1);
+  sub_61BB80(a1: sub_441D20, a2: "Gaika::GetUnits", a3: 23, a4: 2);
+  sub_61BB80(a1: sub_441ED0, a2: "Gaika::GetEnemyUnits", a3: 23, a4: 2);
+  sub_61BB80(a1: sub_442120, a2: "Gaika::GetFriendlyUnits", a3: 23, a4: 2);
+  sub_61BB80(a1: sub_4423A0, a2: "Gaika::GetBuildings", a3: 23, a4: 2);
+  sub_61BB80(a1: sub_442550, a2: "Gaika::GetEnemyBuildings", a3: 23, a4: 2);
+  sub_61BB80(a1: sub_442790, a2: "Gaika::GetFriendlyBuildings", a3: 23, a4: 2);
+  sub_61BB80(a1: sub_4429C0, a2: "Gaika::GetTowers", a3: 23, a4: 2);
+  sub_61BB80(a1: sub_442B70, a2: "Gaika::GetEnemyTowers", a3: 23, a4: 2);
+  sub_61BB80(a1: sub_442D90, a2: "Gaika::GetFriendlyTowers", a3: 23, a4: 2);
+  sub_61BB80(a1: sub_4441F0, a2: "Gaika::SetAttackTarget", a3: 0, a4: 3);
+  sub_61BB80(a1: sub_4430A0, a2: "Gaika::GetNearTargetGaikas", a3: 49, a4: 8);
+  sub_61BB80(a1: sub_443710, a2: "GetAttackTargetGaikas", a3: 49, a4: 8);
+  sub_61BB80(a1: sub_443CA0, a2: "GetNearAllyGaikas", a3: 49, a4: 2);
+  sub_61BB80(a1: sub_443EA0, a2: "Gaika::GetNearEnemiesValue", a3: 1, a4: 3);
+  sub_61BB80(a1: sub_444060, a2: "Gaika::GetNearEnemiesCount", a3: 1, a4: 4);
+  sub_61BB80(a1: sub_443AB0, a2: "Gaika::GetNearGoldDeposit", a3: 49, a4: 2);
+  sub_61BB80(a1: sub_6160B0, a2: "invalid_gaika", a3: 49, a4: 0);
+  sub_61BB80(a1: sub_4442D0, a2: "Building::AISetHighPriority", a3: 0, a4: 3);
+  sub_61BB80(a1: sub_444230, a2: "Building::AISetDonotAttack", a3: 0, a4: 3);
+  return 0;
+}

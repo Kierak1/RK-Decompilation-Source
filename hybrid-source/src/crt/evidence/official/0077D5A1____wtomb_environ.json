@@ -1,0 +1,27 @@
+{
+ "address": "0x77D5A1",
+ "symbol_requested": "___wtomb_environ",
+ "original": {
+  "size": 144,
+  "sha256": "197ca3f438002423c3d4bdb32880e0b97985030b5fa4dffdbbb1cd727225e9a4",
+  "bytes": "558bec5151535633f6578b3de0e681008975fc8b073bc674628b1de0a07a00565656566aff505656ffd33bc68945f8745a50e81603ffff3bc6598945fc744c5656ff75f8506affff375656ffd385c074318d45fc5650e8ef04000085c059597d113975fc740cff75fce851e8feff598975fc83c7048b073bc675a433c05f5e5bc9c3ff75fce835e8feff5983c8ffebed",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_wtombenv.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_wtombenv.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\wtombenv.obj"
+ },
+ "object_symbol": "___wtomb_environ",
+ "section": ".text",
+ "compiled": {
+  "size": 144,
+  "sha256": "7b788ee33c2ef4ac1e1ce4aed77faf1f0fddbd180eedad2a28e54eaa9c524cdf",
+  "extent": 144
+ },
+ "match": false,
+ "error": "unresolved symbol '__wenviron' at section+0xC",
+ "first_diff_offset": null
+}

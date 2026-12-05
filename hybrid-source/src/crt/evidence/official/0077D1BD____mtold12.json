@@ -1,0 +1,27 @@
+{
+ "address": "0x77D1BD",
+ "symbol_requested": "___mtold12",
+ "original": {
+  "size": 222,
+  "sha256": "48b53150d37b5b6eaa38dbefba989de05638d8e61de62d0a1860c157f73b5cb2",
+  "bytes": "558bec83ec14a1c8818000538b5d1033d28945fc8b450c3bc25657c745ec4e4000008913895304895308764f8945108bf38d7df0a5a553a5e868ffffff53e862ffffff8d45f05053e8fafeffff53e852ffffff8b45080fbe008365f4008365f8008945f08d45f05053e8d9feffff83c41cff4508ff4d1075b633d2395308752f8b7b088b4b048145ecf0ff00008bc1c1e8108bf88b038bf0c1ee10c1e1100bf1c1e0103bfa897304890374d7897b08be00800000eb0e53e8e9feffff8145ecffff00005985730874ed668b45ec8b4dfc5f5e6689430a5be8827fffffc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_mantold.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_mantold.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\mantold.obj"
+ },
+ "object_symbol": "___mtold12",
+ "section": ".text",
+ "compiled": {
+  "size": 222,
+  "sha256": "b2f1942def59ce2bd95dc2b5b710900945ee5957e275d52a2a5fefb0d3dcc395",
+  "extent": 222
+ },
+ "match": false,
+ "error": "unresolved symbol '___security_cookie' at section+0x7",
+ "first_diff_offset": null
+}

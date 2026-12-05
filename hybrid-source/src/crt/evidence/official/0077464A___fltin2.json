@@ -1,0 +1,27 @@
+{
+ "address": "0x77464A",
+ "symbol_requested": "__fltin2",
+ "original": {
+  "size": 149,
+  "sha256": "9b8048588e9f062dae72600147cf190c19e1cdab8c913bdbd7a5a20201baa838",
+  "bytes": "558bec83ec1ca1c881800053565733f656565656ff750c8945fc8d45e4508d45f05033ffe81c6c00008bd883c41cf6c304740dbf000200008975e88975eceb2e8d45e8508d45f050e8526b0000f6c3025959750583f8017505bf80000000f6c301750583f802750681cf000100008b45088b4de42b4d0c89388948048b4de88948108b4dec5f8948148b4dfc5e5be83e0b0000c9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_cfin.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_cfin.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\cfin.obj"
+ },
+ "object_symbol": "__fltin2",
+ "section": ".text",
+ "compiled": {
+  "size": 149,
+  "sha256": "13b5ff73b59622d9076978e6517f561826d44e13986c669ff52d119775a2f2c5",
+  "extent": 149
+ },
+ "match": false,
+ "error": "unresolved symbol '___security_cookie' at section+0x7",
+ "first_diff_offset": null
+}

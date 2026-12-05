@@ -1,0 +1,27 @@
+{
+ "address": "0x76F467",
+ "symbol_requested": "?_CallSETranslator@@YAHPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAX2PBU_s_FuncInfo@@H1@Z",
+ "original": {
+  "size": 199,
+  "sha256": "c57a3ac059c613f43c70bebd3db32d956d343d670f157686836d417f889a01b2",
+  "bytes": "558bec83ec3453817d08230100007512b802f576008b4d0c890133c040e9a20000008365d800c745dc2ef57600a1c88180008945e08b45188945e48b450c8945e88b451c8945ec8b45208945f08365f4008365f8008365fc008965f4896df864a1000000008945d88d45d864a300000000c745cc010000008b45088945d08b45108945d48d45d0508b4508ff30e8ed2e0000ff507459598365cc00837dfc007417648b1d000000008b038b5dd8890364891d00000000eb098b45d864a3000000008b45cc5bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_trnsctrl.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_trnsctrl.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\trnsctrl.obj"
+ },
+ "object_symbol": "?_CallSETranslator@@YAHPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAX2PBU_s_FuncInfo@@H1@Z",
+ "section": ".text",
+ "compiled": {
+  "size": 199,
+  "sha256": "ec5d65a33a96e47b9960e047f5db3a22951afaba9462553ec41562dec92fc478",
+  "extent": 199
+ },
+ "match": false,
+ "error": "unresolved symbol '___security_cookie' at section+0x2E",
+ "first_diff_offset": null
+}

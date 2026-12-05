@@ -1,0 +1,27 @@
+{
+ "address": "0x77575C",
+ "symbol_requested": "__cftof",
+ "original": {
+  "size": 98,
+  "sha256": "de2754fef89c586ce412d0fcaccdbf9d7c0927bcda7f9ce8afad85405dcd39bc",
+  "bytes": "558bec83ec2ca1c88180008945fc568d45e4508d45d4508b4508ff7004ff30e8e30100008b75108d45d4508b45d803c65033c0837dd42d0f94c003450c50e8d26000006a0056ff750c8d45d4e813ffffff8b4dfc8b450c83c4285ee85ffaffffc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_cvt.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_cvt.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\cvt.obj"
+ },
+ "object_symbol": "__cftof",
+ "section": ".text",
+ "compiled": {
+  "size": 98,
+  "sha256": "aa73007922f706c94661b2c520f47496e43af7a01828c05cc8bd5f7618d94c0f",
+  "extent": 98
+ },
+ "match": false,
+ "error": "unresolved symbol '___security_cookie' at section+0x7",
+ "first_diff_offset": null
+}

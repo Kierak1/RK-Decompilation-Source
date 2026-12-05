@@ -1,0 +1,42 @@
+{
+ "address": "0x77A556",
+ "symbol_requested": "___crtInitCritSecNoSpinCount@8",
+ "original": {
+  "size": 16,
+  "sha256": "1e3810298fba7d7c656c3067e585485dad66a77ace381533bd1306c4f3076df2",
+  "bytes": "ff742404ff1578a27a0033c040c20800",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_initcrit.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_initcrit.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\initcrit.obj"
+ },
+ "object_symbol": "___crtInitCritSecNoSpinCount@8",
+ "section": ".text",
+ "compiled": {
+  "size": 16,
+  "sha256": "4f68b459a0bf6dc302cc4e384955857fb03c9f95aaf2975d96804d9a4f1869dd",
+  "extent": 16,
+  "bytes": "ff742404ff1578a27a0033c040c20800"
+ },
+ "relocated_sha256": "1e3810298fba7d7c656c3067e585485dad66a77ace381533bd1306c4f3076df2",
+ "relocations": [
+  {
+   "offset": "0x6",
+   "va": "0x77A55C",
+   "type": 6,
+   "symbol": "__imp__InitializeCriticalSection@4",
+   "candidates": [
+    "0x7AA278"
+   ],
+   "chosen": "0x7AA278",
+   "expected": "0x7AA278",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

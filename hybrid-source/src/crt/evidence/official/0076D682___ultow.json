@@ -1,0 +1,27 @@
+{
+ "address": "0x76D682",
+ "symbol_requested": "__ultow",
+ "original": {
+  "size": 59,
+  "sha256": "237a733da4087f492e42637e08d403907b8f0864b0b04079a3b67ce35092c201",
+  "bytes": "558bec83ec2ca1c8818000ff75108945fc8d45d450ff7508e8317b00006a288d45d450ff750ce86f0100008b4dfc8b450c83c418e8607b0000c9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_xtow.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_xtow.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\xtow.obj"
+ },
+ "object_symbol": "__ultow",
+ "section": ".text",
+ "compiled": {
+  "size": 59,
+  "sha256": "405c722709d4b426c8ce2a7b93b9bb717fc499f2fc3e4f5d33361785ef3b3b2a",
+  "extent": 59
+ },
+ "match": false,
+ "error": "unresolved symbol '___security_cookie' at section+0x7",
+ "first_diff_offset": null
+}

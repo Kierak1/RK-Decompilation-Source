@@ -1,0 +1,42 @@
+{
+ "address": "0x77BDB7",
+ "symbol_requested": "__fptrap",
+ "original": {
+  "size": 7,
+  "sha256": "f990b06f3dbafad6acb6e5b17eba49636734d96e4a7ca4899a550840fcd9a1de",
+  "bytes": "6a02e85731ffff",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crt0fp.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crt0fp.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\crt0fp.obj"
+ },
+ "object_symbol": "__fptrap",
+ "section": ".text",
+ "compiled": {
+  "size": 7,
+  "sha256": "412ebc23077353be886c9470f8540b2f24900cdd8b7932b3eb5f4851a0140f7d",
+  "extent": 7,
+  "bytes": "6a02e85731ffff"
+ },
+ "relocated_sha256": "f990b06f3dbafad6acb6e5b17eba49636734d96e4a7ca4899a550840fcd9a1de",
+ "relocations": [
+  {
+   "offset": "0x3",
+   "va": "0x77BDBA",
+   "type": 20,
+   "symbol": "__amsg_exit",
+   "candidates": [
+    "0x76EF15"
+   ],
+   "chosen": "0x76EF15",
+   "expected": "0xFFFF3157",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

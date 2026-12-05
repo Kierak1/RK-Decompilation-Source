@@ -1,0 +1,1581 @@
+{
+ "text_size": 3837816,
+ "matched_bytes": 619,
+ "coverage_pct": 0.016129,
+ "functions_discovered": 334,
+ "functions_verified": 75,
+ "functions_failed": 3,
+ "verified": [
+  {
+   "address": "0x401000",
+   "symbol": "?init@Canary401000@@QAEXXZ",
+   "size": 7,
+   "source": "src\\canary\\sub_401000.cpp",
+   "sha256": "d94e8a7b89ebdd92715729eb65b11a2a673369714bb0b35f2e373496f9cae7e6"
+  },
+  {
+   "address": "0x4018E0",
+   "symbol": "?release@Canary4018E0@@QAEXXZ",
+   "size": 38,
+   "source": "src\\canary\\sub_4018E0.cpp",
+   "sha256": "c0da08c8d777b4f5ffa0771d3e1830cef1661c4a30f08668782453801eee1735"
+  },
+  {
+   "address": "0x402210",
+   "symbol": "?init@Canary402210@@QAEXXZ",
+   "size": 7,
+   "source": "src\\canary\\sub_402210.cpp",
+   "sha256": "2d02d95d0781f2225c870c2cdc986bdf2e995521b11b67d4a296125475a15110"
+  },
+  {
+   "address": "0x402460",
+   "symbol": "?init@Canary402460@@QAEXXZ",
+   "size": 8,
+   "source": "src\\canary\\sub_402460.cpp",
+   "sha256": "0cfee13f9fe3febb57289e079c7df45591a7a02ab0839d223c655fddc01803a4"
+  },
+  {
+   "address": "0x4029A0",
+   "symbol": "_sub_4029A0",
+   "size": 5,
+   "source": "src\\canary\\sub_4029A0.cpp",
+   "sha256": "245ed68b359447138d9eb1a6edd4757260e1cb15c7832ce143b8dad7a10b27ee"
+  },
+  {
+   "address": "0x40ADD0",
+   "symbol": "_sub_40ADD0@4",
+   "size": 5,
+   "source": "src\\canary\\sub_40ADD0.cpp",
+   "sha256": "21dfbb4f0ba8bb9148bfe1b1684c87a6c0f6ad938c6d76c21f1ec6247720707d"
+  },
+  {
+   "address": "0x6E5210",
+   "symbol": "_sub_6E5210",
+   "size": 6,
+   "source": "src\\canary\\sub_6E5210.cpp",
+   "sha256": "7d9476518fd30f18bbbf93f55b4bb614318d8d71705b65ca32feb71948dbe751"
+  },
+  {
+   "address": "0x6AE5D0",
+   "symbol": "?SetSeed@CRandom@@QAEXH@Z",
+   "size": 10,
+   "source": "src\\ui_net\\leaf\\CRandom_SetSeed.cpp",
+   "sha256": "01caaa228fe4f4c7fe4269994a79702b290762107c5e6b67c17e8d8525fc7585"
+  },
+  {
+   "address": "0x6AF5C0",
+   "symbol": "_nullsub_10@28",
+   "size": 3,
+   "source": "src\\ui_net\\leaf\\nullsub_10.cpp",
+   "sha256": "b6fc3a9ea0896e5943662c03c0846f778e629404ddd60b3a1fd544e439b4c626"
+  },
+  {
+   "address": "0x6D0F10",
+   "symbol": "_nullsub_11@8",
+   "size": 3,
+   "source": "src\\ui_net\\leaf\\nullsub_11.cpp",
+   "sha256": "1d10894625976bca9d8906f3ecf1e766b94e9219ec3bf1c30e02feea5e18e45a"
+  },
+  {
+   "address": "0x6E06F0",
+   "symbol": "_nullsub_12@16",
+   "size": 3,
+   "source": "src\\ui_net\\leaf\\nullsub_12.cpp",
+   "sha256": "3ad36c6eeda528589a7a06f48684d3318576059d93d51f445ab60d280620edc7"
+  },
+  {
+   "address": "0x7351A4",
+   "symbol": "_nullsub_13@12",
+   "size": 3,
+   "source": "src\\ui_net\\leaf\\nullsub_13.cpp",
+   "sha256": "dbd1a662565b07272069f88faadf4327acaf51b7d14f236c84c0a9679d07cef3"
+  },
+  {
+   "address": "0x6F0068",
+   "symbol": "_nullsub_4",
+   "size": 1,
+   "source": "src\\ui_net\\leaf\\nullsub_4.cpp",
+   "sha256": "ae3f4619b0413d70d3004b9131c3752153074e45725be13b9a148978895e359e"
+  },
+  {
+   "address": "0x6ACB00",
+   "symbol": "_nullsub_7@24",
+   "size": 3,
+   "source": "src\\ui_net\\leaf\\nullsub_7.cpp",
+   "sha256": "b5dd4b847a3a12ae2a47c84da9c67f38af8f9dc65851c43265c69b327a498e8e"
+  },
+  {
+   "address": "0x6ACB10",
+   "symbol": "_nullsub_8@36",
+   "size": 3,
+   "source": "src\\ui_net\\leaf\\nullsub_8.cpp",
+   "sha256": "6e7527d9297cf8c91e9c3b9e4ebf554fd8bc3d44d5f6ac4e603e8765ea5c7f86"
+  },
+  {
+   "address": "0x6ACB20",
+   "symbol": "_nullsub_9@40",
+   "size": 3,
+   "source": "src\\ui_net\\leaf\\nullsub_9.cpp",
+   "sha256": "fb5f107a89470fb0e8cb5b1144114f314ad8f562ad7a6ee2e7be1b7b705b949f"
+  },
+  {
+   "address": "0x64D2F0",
+   "symbol": "?set@UIBase_sub_64D2F0@@QAEXH@Z",
+   "size": 10,
+   "source": "src\\ui_net\\leaf\\sub_64D2F0.cpp",
+   "sha256": "71e84d206ede3231ed05351e653b91a766bd2b37335d2ebefe17dbb989f817bd"
+  },
+  {
+   "address": "0x69BED0",
+   "symbol": "_sub_69BED0@32",
+   "size": 5,
+   "source": "src\\ui_net\\leaf\\sub_69BED0.cpp",
+   "sha256": "04b40d79e03ee00e351eed659ba892a69dba8f05140545945d88cef3037e1834"
+  },
+  {
+   "address": "0x69C550",
+   "symbol": "?get18@UIBase_69C550@@QAEHXZ",
+   "size": 4,
+   "source": "src\\ui_net\\leaf\\sub_69C550.cpp",
+   "sha256": "38058506e8e859d5be73a33baa621352c08ea01f2224ee170173253757193941"
+  },
+  {
+   "address": "0x69C560",
+   "symbol": "?get@UIBase_sub_69C560@@QAEHXZ",
+   "size": 4,
+   "source": "src\\ui_net\\leaf\\sub_69C560.cpp",
+   "sha256": "0b78473b3a56c63ff2a64431fb600078066cbe407d3dee7ea8fd7575bd7f82d5"
+  },
+  {
+   "address": "0x69E290",
+   "symbol": "?get@UIBase_sub_69E290@@QAEHXZ",
+   "size": 4,
+   "source": "src\\ui_net\\leaf\\sub_69E290.cpp",
+   "sha256": "916ae10aa3fd76a4d5b25b2fb66e9df0fd04957c7ab10930268d1ed7808be689"
+  },
+  {
+   "address": "0x69E2A0",
+   "symbol": "?get@UIBase_sub_69E2A0@@QAEHXZ",
+   "size": 4,
+   "source": "src\\ui_net\\leaf\\sub_69E2A0.cpp",
+   "sha256": "2e339cdc5de837ec151dbde90057caeabba18ac3ea32e7c2cffc8f95df41a6ff"
+  },
+  {
+   "address": "0x69E2B0",
+   "symbol": "?get@UIBase_sub_69E2B0@@QAEHXZ",
+   "size": 4,
+   "source": "src\\ui_net\\leaf\\sub_69E2B0.cpp",
+   "sha256": "74032ad0e931f3c4730df99da43479f9f5315cc898c7c8614278631cb2c16a62"
+  },
+  {
+   "address": "0x69F0B0",
+   "symbol": "?get@UIBase_sub_69F0B0@@QAEHXZ",
+   "size": 4,
+   "source": "src\\ui_net\\leaf\\sub_69F0B0.cpp",
+   "sha256": "f9ab56c764100f6de974a6afa5ca5ea00146ab6bd602328393ec5e4228c34b90"
+  },
+  {
+   "address": "0x69FE90",
+   "symbol": "?get@UIBase_sub_69FE90@@QAEHXZ",
+   "size": 7,
+   "source": "src\\ui_net\\leaf\\sub_69FE90.cpp",
+   "sha256": "5f7d93e52e5b76ca85d9027e7012f5df6d5d74ba89e91e01f09dfb1cda6ddf7d"
+  },
+  {
+   "address": "0x6A00D0",
+   "symbol": "?get@UIBase_sub_6A00D0@@QAEHXZ",
+   "size": 7,
+   "source": "src\\ui_net\\leaf\\sub_6A00D0.cpp",
+   "sha256": "58a1e58aba73812c58e6900f402cbbb56413e699389dc5eca1a6c6fb9980e82a"
+  },
+  {
+   "address": "0x6A4A50",
+   "symbol": "_sub_6A4A50@8",
+   "size": 8,
+   "source": "src\\ui_net\\leaf\\sub_6A4A50.cpp",
+   "sha256": "429b5c9dd633b635c1066bf24bab93cd25610876e070805b15e54b1b50c07047"
+  },
+  {
+   "address": "0x6A4A60",
+   "symbol": "_sub_6A4A60@4",
+   "size": 8,
+   "source": "src\\ui_net\\leaf\\sub_6A4A60.cpp",
+   "sha256": "a8954431e00695f639135330e8fe31bef8f9517486fb5c1cb0ef856a9c895169"
+  },
+  {
+   "address": "0x6A4A70",
+   "symbol": "_sub_6A4A70@24",
+   "size": 8,
+   "source": "src\\ui_net\\leaf\\sub_6A4A70.cpp",
+   "sha256": "d30864a075a3f18d0ca5c6ecddb48c4e0986d609f5d6e8d1b9b419e6e8714fb1"
+  },
+  {
+   "address": "0x6A4A90",
+   "symbol": "_sub_6A4A90@16",
+   "size": 8,
+   "source": "src\\ui_net\\leaf\\sub_6A4A90.cpp",
+   "sha256": "2a505db377fd29bdac3da84a52dcb0bb71b8d54447146ef1a6d5fb2ca9adf068"
+  },
+  {
+   "address": "0x6A4AA0",
+   "symbol": "_sub_6A4AA0@12",
+   "size": 8,
+   "source": "src\\ui_net\\leaf\\sub_6A4AA0.cpp",
+   "sha256": "6465b8fb9629f632a4cd9b92c62b8bc258168476cf61bee002216cde94e71e3f"
+  },
+  {
+   "address": "0x6A74E0",
+   "symbol": "_sub_6A74E0@12",
+   "size": 5,
+   "source": "src\\ui_net\\leaf\\sub_6A74E0.cpp",
+   "sha256": "531db4852a682340f10d91199822e1a1aed030bae016ff1e2c9f32d13b9cc9a1"
+  },
+  {
+   "address": "0x6A9BB0",
+   "symbol": "?get@UIBase_sub_6A9BB0@@QAEFXZ",
+   "size": 5,
+   "source": "src\\ui_net\\leaf\\sub_6A9BB0.cpp",
+   "sha256": "3ba8ac8c6eee0abc3364d2545fc21de08d3f99c0c85c138be6bdb2a55c3e02f9"
+  },
+  {
+   "address": "0x6AAB70",
+   "symbol": "?set@UIBase_sub_6AAB70@@QAEXH@Z",
+   "size": 10,
+   "source": "src\\ui_net\\leaf\\sub_6AAB70.cpp",
+   "sha256": "089afa5f16a4be21c4c7333f37ece4c7999e330e1cbb877e54bdc416a9896ba9"
+  },
+  {
+   "address": "0x6AC880",
+   "symbol": "?get@UIBase_sub_6AC880@@QAEHXZ",
+   "size": 4,
+   "source": "src\\ui_net\\leaf\\sub_6AC880.cpp",
+   "sha256": "07ad3a50b1c271e07fb57fb47d2f0e77f3342d41bfa410990cb1320a45035fb2"
+  },
+  {
+   "address": "0x6AC890",
+   "symbol": "?get@UIBase_sub_6AC890@@QAEFXZ",
+   "size": 5,
+   "source": "src\\ui_net\\leaf\\sub_6AC890.cpp",
+   "sha256": "55360b3d3a4936221c11eaeead6f8debcec396e42c1b8afa741355d2880aa60b"
+  },
+  {
+   "address": "0x6AC8F0",
+   "symbol": "?get@UIBase_sub_6AC8F0@@QAEHXZ",
+   "size": 4,
+   "source": "src\\ui_net\\leaf\\sub_6AC8F0.cpp",
+   "sha256": "01d3abacb68aac3537badfe563d0e21d0244fb61db1d805bcef8f455407fad96"
+  },
+  {
+   "address": "0x6AC900",
+   "symbol": "?get@UIBase_sub_6AC900@@QAEFXZ",
+   "size": 5,
+   "source": "src\\ui_net\\leaf\\sub_6AC900.cpp",
+   "sha256": "f5aa34369dca4a91ed01bf2d02224644dbc79b56fb0f573f09cc220f80847d6d"
+  },
+  {
+   "address": "0x6AF5D0",
+   "symbol": "_sub_6AF5D0@0",
+   "size": 4,
+   "source": "src\\ui_net\\leaf\\sub_6AF5D0.cpp",
+   "sha256": "118c2367b429ee76a04a2c19e8adb9b2c5d802807c065ce7007289534210d2bb"
+  },
+  {
+   "address": "0x6B2880",
+   "symbol": "?get@UIBase_sub_6B2880@@QAEHXZ",
+   "size": 4,
+   "source": "src\\ui_net\\leaf\\sub_6B2880.cpp",
+   "sha256": "68b70ba1e6ad2356c69cac8e846649e599945994fa7690a0bf4af28fa25c24a5"
+  },
+  {
+   "address": "0x6B4190",
+   "symbol": "_sub_6B4190@16",
+   "size": 5,
+   "source": "src\\ui_net\\leaf\\sub_6B4190.cpp",
+   "sha256": "743e1bd88d09aaee11fa6bad94803b7e31241e4196b32ff1abc9aba5bdd924c5"
+  },
+  {
+   "address": "0x6B5040",
+   "symbol": "_sub_6B5040@4",
+   "size": 7,
+   "source": "src\\ui_net\\leaf\\sub_6B5040.cpp",
+   "sha256": "b3691bef5c4a1c9dbae25e37dc10d6a275438baf4351260630eb84e03afa23b4"
+  },
+  {
+   "address": "0x6B7E00",
+   "symbol": "?get@UIBase_sub_6B7E00@@QAEHXZ",
+   "size": 4,
+   "source": "src\\ui_net\\leaf\\sub_6B7E00.cpp",
+   "sha256": "4d8bbabf4078fb522f1b7e5fa9e993af5e9c941d53117c673ecfde3a5feca5c7"
+  },
+  {
+   "address": "0x6BEBE0",
+   "symbol": "?SetMode@COSWindow_6BEBE0@@QAEHHH@Z",
+   "size": 23,
+   "source": "src\\ui_net\\leaf\\sub_6BEBE0.cpp",
+   "sha256": "af3cd321a8d836e1aae8df899d16156282dde58ed958dd19add6d18d1d89364c"
+  },
+  {
+   "address": "0x6BEC00",
+   "symbol": "?SetMode@COSWindow_6BEC00@@QAEHHH@Z",
+   "size": 23,
+   "source": "src\\ui_net\\leaf\\sub_6BEC00.cpp",
+   "sha256": "99725103d48f0be3777f82d8ece071f9fde0520d42946d4816485437af249607"
+  },
+  {
+   "address": "0x6BF2E0",
+   "symbol": "?set@UIBase_sub_6BF2E0@@QAEXG@Z",
+   "size": 12,
+   "source": "src\\ui_net\\leaf\\sub_6BF2E0.cpp",
+   "sha256": "c12080cd8aa6325441ef5c8b659b05a4f2f3a81d8e62f23560ce211437393d45"
+  },
+  {
+   "address": "0x6BF330",
+   "symbol": "?CopyFrom@UIBase_sub_6BF330@@QAEXPBH@Z",
+   "size": 12,
+   "source": "src\\ui_net\\leaf\\sub_6BF330.cpp",
+   "sha256": "fd29467a48315cf56c369b25cf0f834979f21ca6f632202f7b4b0d631616d750"
+  },
+  {
+   "address": "0x6BF340",
+   "symbol": "?CopyFrom@UIBase_sub_6BF340@@QAEXPBX@Z",
+   "size": 22,
+   "source": "src\\ui_net\\leaf\\sub_6BF340.cpp",
+   "sha256": "49e209b6e558fc1f416b1bc8c80f4d93d17b35135ff28696e5efc389a8de1a98"
+  },
+  {
+   "address": "0x6BFA80",
+   "symbol": "?set@UIBase_sub_6BFA80@@QAEHH@Z",
+   "size": 12,
+   "source": "src\\ui_net\\leaf\\sub_6BFA80.cpp",
+   "sha256": "2dc5daceef4b9a31bf9c3bee00e57c96a4c5981a190d842acd07a17ac6488689"
+  },
+  {
+   "address": "0x6BFCE0",
+   "symbol": "_sub_6BFCE0@4",
+   "size": 5,
+   "source": "src\\ui_net\\leaf\\sub_6BFCE0.cpp",
+   "sha256": "5fed5afb29946811bf02359627a94bc01d08d31b779528feaadde3866af9c855"
+  },
+  {
+   "address": "0x6BFCF0",
+   "symbol": "_sub_6BFCF0@4",
+   "size": 5,
+   "source": "src\\ui_net\\leaf\\sub_6BFCF0.cpp",
+   "sha256": "cc0e3cb106eb0fdec984d44a563d98c3da80700bbb8d2be4e66ebd54a9919626"
+  },
+  {
+   "address": "0x6BFD00",
+   "symbol": "_sub_6BFD00@16",
+   "size": 5,
+   "source": "src\\ui_net\\leaf\\sub_6BFD00.cpp",
+   "sha256": "6497f6ef3c5212d03a0d37de5a4cff8b12711fe6dc5d836fb5deb981a9f5b2d9"
+  },
+  {
+   "address": "0x6C0140",
+   "symbol": "?SubFrom@UIBase_sub_6C0140@@QAEXPAG@Z",
+   "size": 22,
+   "source": "src\\ui_net\\leaf\\sub_6C0140.cpp",
+   "sha256": "079cf3eeb4ea679ea3b395928e4fd713b0d30b5c67de1fd00b3289d365a7f925"
+  },
+  {
+   "address": "0x6C0160",
+   "symbol": "?AddTo@UIBase_sub_6C0160@@QAEXPAG@Z",
+   "size": 22,
+   "source": "src\\ui_net\\leaf\\sub_6C0160.cpp",
+   "sha256": "39b95c98a515db2a00483a81deca7d20a7118d48f3946909fb53c9a643b700a2"
+  },
+  {
+   "address": "0x6C0180",
+   "symbol": "_sub_6C0180@8",
+   "size": 5,
+   "source": "src\\ui_net\\leaf\\sub_6C0180.cpp",
+   "sha256": "3df6af1ec778d46a61b8d7160523ba89fe1af814222acb1175be5a7b1748e06b"
+  },
+  {
+   "address": "0x6C2DD0",
+   "symbol": "?get@UIBase_sub_6C2DD0@@QAEHH@Z",
+   "size": 6,
+   "source": "src\\ui_net\\leaf\\sub_6C2DD0.cpp",
+   "sha256": "096f34406b4d833b8dc5dad57af3789c98900679437f5cd202ccbdccde383e2d"
+  },
+  {
+   "address": "0x6C40F0",
+   "symbol": "?get@UIBase_sub_6C40F0@@QAEHXZ",
+   "size": 4,
+   "source": "src\\ui_net\\leaf\\sub_6C40F0.cpp",
+   "sha256": "1a293db1c37aca6b2bac74db71ba984dcb4c91aae1d31deb62e41557b557ccc9"
+  },
+  {
+   "address": "0x6C4100",
+   "symbol": "?Reset@UIBase_sub_6C4100@@QAEHXZ",
+   "size": 21,
+   "source": "src\\ui_net\\leaf\\sub_6C4100.cpp",
+   "sha256": "ffcda6d2a57f37e2965311e0f81c62f5fc35a027e608ffa0552cb5e4c62b58fc"
+  },
+  {
+   "address": "0x6C54E0",
+   "symbol": "?Set@UIBase_sub_6C54E0@@QAEXH@Z",
+   "size": 14,
+   "source": "src\\ui_net\\leaf\\sub_6C54E0.cpp",
+   "sha256": "f81b094ae453d6c172f59844ebbf6bc6eb995f71bad77508aac61fe4d9a819a1"
+  },
+  {
+   "address": "0x6CC2D0",
+   "symbol": "?Query@GT2Session_6CC2D0@@QAEHXZ",
+   "size": 23,
+   "source": "src\\ui_net\\leaf\\sub_6CC2D0.cpp",
+   "sha256": "2725af8c4260b6af1760e16cad40421a41650d06711cc9c4eaabe761e3690a6c"
+  },
+  {
+   "address": "0x6CC2F0",
+   "symbol": "_sub_6CC2F0@4",
+   "size": 15,
+   "source": "src\\ui_net\\leaf\\sub_6CC2F0.cpp",
+   "sha256": "2bf03b16587a149f2b5b0071781539d3ab48bb22bcb67a3c9bb707e4b9ee7023"
+  },
+  {
+   "address": "0x6CDA10",
+   "symbol": "?Get@UIBase_sub_6CDA10@@QAEHPBD@Z",
+   "size": 13,
+   "source": "src\\ui_net\\leaf\\sub_6CDA10.cpp",
+   "sha256": "05b8c4443b059e2ca6f6d8383d75cc00675521b8546414a219bee91a47203d09"
+  },
+  {
+   "address": "0x6CDD90",
+   "symbol": "?Get@UIBase_sub_6CDD90@@QAEHPBD@Z",
+   "size": 13,
+   "source": "src\\ui_net\\leaf\\sub_6CDD90.cpp",
+   "sha256": "a91995b097e51e054864f3e5de0665c3e7c70e6719358c0aae9bd3cebad88931"
+  },
+  {
+   "address": "0x6D05A0",
+   "symbol": "?get@UIBase_sub_6D05A0@@QAEHH@Z",
+   "size": 6,
+   "source": "src\\ui_net\\leaf\\sub_6D05A0.cpp",
+   "sha256": "e6c263fdf98c0c0f5ac4d61fa2962034059993104d5963da152e76437728bf04"
+  },
+  {
+   "address": "0x6D0E90",
+   "symbol": "_sub_6D0E90@8",
+   "size": 6,
+   "source": "src\\ui_net\\leaf\\sub_6D0E90.cpp",
+   "sha256": "f0d994779fd80a5f7b93900d3fd895c8f58f622faa06107f7500f1da92444bef"
+  },
+  {
+   "address": "0x6D2780",
+   "symbol": "?Is@UIBase_sub_6D2780@@QAE_NH@Z",
+   "size": 19,
+   "source": "src\\ui_net\\leaf\\sub_6D2780.cpp",
+   "sha256": "f92bb3046f0c873a8087dd91f58d45d64ad933e11156fcd01161e020283ad4ec"
+  },
+  {
+   "address": "0x6E0700",
+   "symbol": "_sub_6E0700@4",
+   "size": 6,
+   "source": "src\\ui_net\\leaf\\sub_6E0700.cpp",
+   "sha256": "6a74fcba2823af7d97eda50cd0ad8b9c33c1961e260727c6c0a3c0f97ae27ed4"
+  },
+  {
+   "address": "0x6E4D50",
+   "symbol": "?get@UIBase_sub_6E4D50@@QAEHXZ",
+   "size": 4,
+   "source": "src\\ui_net\\leaf\\sub_6E4D50.cpp",
+   "sha256": "e27121b8816e0aef2ed29676899d26e79f66af7e5ee5aed902be7208122bb635"
+  },
+  {
+   "address": "0x6E76C0",
+   "symbol": "?get@UIBase_sub_6E76C0@@QAEHXZ",
+   "size": 4,
+   "source": "src\\ui_net\\leaf\\sub_6E76C0.cpp",
+   "sha256": "6adcb7ca87b78d8ea2260c2586dbba1ec45af1f7781b84427c334943708e2b7f"
+  },
+  {
+   "address": "0x6EF6E0",
+   "symbol": "?get@UIBase_sub_6EF6E0@@QAEDXZ",
+   "size": 7,
+   "source": "src\\ui_net\\leaf\\sub_6EF6E0.cpp",
+   "sha256": "f9ed00c3c6889bf86d08a782b45b0bccf284fbc8d59c88fe72247010418704f9"
+  },
+  {
+   "address": "0x6EF700",
+   "symbol": "?get@UIBase_sub_6EF700@@QAEDXZ",
+   "size": 7,
+   "source": "src\\ui_net\\leaf\\sub_6EF700.cpp",
+   "sha256": "9b43a143151f0c0a9b084e236bbd63893ba6a34d5576047ee4756c072a9d56c4"
+  },
+  {
+   "address": "0x6F2710",
+   "symbol": "?reset@UIBase_sub_6F2710@@QAEXXZ",
+   "size": 11,
+   "source": "src\\ui_net\\leaf\\sub_6F2710.cpp",
+   "sha256": "fa2d8442280a98a1fe1b4cdbe7ce318587eae79bf61cd78183b956f351a229cc"
+  },
+  {
+   "address": "0x72FBA3",
+   "symbol": "_sub_72FBA3",
+   "size": 1,
+   "source": "src\\ui_net\\leaf\\sub_72FBA3.cpp",
+   "sha256": "ae3f4619b0413d70d3004b9131c3752153074e45725be13b9a148978895e359e"
+  },
+  {
+   "address": "0x74DFE3",
+   "symbol": "_sub_74DFE3",
+   "size": 5,
+   "source": "src\\ui_net\\leaf\\sub_74DFE3.cpp",
+   "sha256": "4ff0ad8d4237bea4f5c26fb637e6d0ce45eb12afba29cd0d28f48a2a147aae34"
+  },
+  {
+   "address": "0x74DFFC",
+   "symbol": "_sub_74DFFC",
+   "size": 3,
+   "source": "src\\ui_net\\leaf\\sub_74DFFC.cpp",
+   "sha256": "4bc724f3b1d0caf4fe369c18cba3102e6c4ea057f63fe1587e3973134a7f755e"
+  }
+ ],
+ "failed": [
+  {
+   "address": "0x6BF2F0",
+   "source": "src\\ui_net\\wip\\sub_6BF2F0.cpp",
+   "error": "size mismatch: compiled 24, original 20",
+   "first_diff_offset": 20
+  },
+  {
+   "address": "0x6CC0A0",
+   "source": "src\\ui_net\\wip\\sub_6CC0A0.cpp",
+   "error": null,
+   "first_diff_offset": 1
+  },
+  {
+   "address": "0x6CC2B0",
+   "source": "src\\ui_net\\wip\\sub_6CC2B0.cpp",
+   "error": "size mismatch: compiled 26, original 24",
+   "first_diff_offset": 24
+  }
+ ],
+ "skipped": [
+  {
+   "source": "src\\bulk\\const\\__RTC_NumErrors.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\const\\__RTC_NumErrors_0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\const\\__RTC_NumErrors_3.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\const\\__RTC_NumErrors_4.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\const\\sub_48BB30.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\const\\sub_4A8860.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\const\\sub_4E9A70.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\const\\sub_4E9A90.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\const\\sub_511A30.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\const\\sub_517570.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\const\\sub_5477F0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\const\\sub_74DFFC.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\const\\sub_761B10.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\const\\sub_768590.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\const\\sub_7829F0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\CRandom_GetSeed.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_40C220.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_47E060.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_4E9AA0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_4E9AB0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_605F40.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6066C0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_69C550.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_69C560.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_69E290.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_69E2A0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_69E2B0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_69F0B0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_69FE90.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6A00D0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6AC880.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6AC8F0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6B07B0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6B07C0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6B2880.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6B7E00.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6C40F0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6E4D50.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6E76C0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6EA1D0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6EA1E0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6EA1F0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6EA200.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6EA210.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\getter\\sub_6EF6D0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\__WSAFDIsSet.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\accept.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\Direct3DCreate8.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\getsockopt.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\GetTickCount.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\htonl.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\ImmGetCompositionStringA.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\ImmGetCompositionStringW.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\ImmGetContext.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\ImmGetConversionStatus.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\ImmGetProperty.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\ImmNotifyIME.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\ImmReleaseContext.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\ImmSetCompositionWindow.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\inet_addr.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\inet_ntoa.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\recv.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\select.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\send.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\shutdown.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\iat\\socket.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\identity\\sub_44D080.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\identity\\sub_72DDB4.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72A793.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72AA05.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72AA18.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72AAA2.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72AAB9.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72B017.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72B260.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72B523.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72B9E6.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72BBB5.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72BCCA.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72C221.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72C30D.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72C3C3.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72C47D.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72C501.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72C5C6.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72C808.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ptrjmp\\sub_72C8BF.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ret\\_expbigret.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ret\\_isintTOSret.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ret\\chsifnegret.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ret\\nullsub_1.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ret\\nullsub_14.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ret\\nullsub_2.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ret\\nullsub_3.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ret\\nullsub_4.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ret\\retnull_1.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\ret\\zerotoxdone.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\retn\\nullsub_10.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\retn\\nullsub_11.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\retn\\nullsub_12.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\retn\\nullsub_13.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\retn\\nullsub_5.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\retn\\nullsub_6.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\retn\\nullsub_7.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\retn\\nullsub_8.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\retn\\nullsub_9.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\j___stricmp.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\j___wtol.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\j__atol.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\j__free.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\j_CVXCmdDefault_Serialize.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\j_j__free.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_4029A0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_402A50.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_40A8F0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_40ADD0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_4129C0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_4129F0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_429860.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_436320.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_44CAA0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_44E560.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_44E750.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_463DD0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_47E3C0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_486660.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_4A16E0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_4A18B0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_4A1C20.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_4AC400.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_4F6750.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_5036B0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_50E7C0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_5185B0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_518A00.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_52C640.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_52C670.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_539AD0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_53A7A0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_53A7D0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_550190.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_5525F0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_552620.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_562160.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_562920.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_5633E0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_5781C0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_5A1970.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_5A89B0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_5CBC60.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_5DD260.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_5EB000.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_5ECC20.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_5F1120.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_5FB000.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_5FD850.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_610640.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_629110.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_634990.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_636EC0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_636ED0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_648F70.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_64DDC0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_65AEE0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_65D5D0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_6708D0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_6C71E0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_6CBBD0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_6E85C0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_6EBEF0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_723CA0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_734A19.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_734E31.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_739B74.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_739BAD.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_73A3A7.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_73AE21.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_73F05D.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\bulk\\tail\\sub_749012.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_402930.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4029B0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_402A60.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_405A30.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_408900.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_40AD70.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_40C1D0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_40C210.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_40C220.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4129D0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_41BCB0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_424040.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_425FC0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_436330.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_43CAF0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_44BE90.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_44BEA0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_44BEB0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_44BEC0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_44BED0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_44BEE0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_44BFB0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_44C070.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_44D080.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_44D3F0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_458A50.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_45F070.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_469E80.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4704B0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_47E060.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_48BB30.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_492050.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4A1590.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4A16F0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4A1790.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4A1C30.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4A1D00.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4A8860.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4A97E0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4CA960.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4CEE10.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4D0790.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4E9A70.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4E9A80.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4E9A90.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4E9AA0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4E9AB0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4EEAD0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\engine\\functions\\sub_4FD9A0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\504EE0_sub_504EE0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\504F70_sub_504F70.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\508270_sub_508270.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\5088D0_CVXGame_IsPaused.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\511A30_sub_511A30.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\513CC0_sub_513CC0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\517570_sub_517570.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\52C630_sub_52C630.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\541CC0_sub_541CC0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\5477F0_sub_5477F0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\553150_sub_553150.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\5531D0_sub_5531D0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\57F7D0_sub_57F7D0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\583D30_sub_583D30.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\5C47E0_sub_5C47E0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\5C80B0_sub_5C80B0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\5C80C0_sub_5C80C0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\5C80D0_sub_5C80D0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\5C8110_sub_5C8110.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\5C8120_sub_5C8120.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\5CBCF0_sub_5CBCF0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\5FA6E0_sub_5FA6E0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\601960_CRandom_GetSeed.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\604AD0_sub_604AD0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\605F40_sub_605F40.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\6066C0_sub_6066C0.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\60A220_sub_60A220.cpp",
+   "reason": "no verify marker or address filename"
+  },
+  {
+   "source": "src\\game\\functions\\622C70_sub_622C70.cpp",
+   "reason": "no verify marker or address filename"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "address": "0x775EEE",
+ "symbol_requested": "__isindst_lk",
+ "original": {
+  "size": 391,
+  "sha256": "3b5064c8eb8235968deeca5ff4e7f241b49f78c794f3eb97afeee4841158a9dd",
+  "bytes": "5633f63935e4818000750433c05ec35533ed578b7b14453b3d78828000750c3b3d848280000f84ec000000393574e981000f84b400000066393560e981000fb7056ee981000fb70d68e98100500fb7056ce98100500fb7056ae981005075150fb70564e9810056500fb70566e98100505755eb0c0fb70566e9810050565657560fb70562e9810055e8bbfdffff0fb7051ae981000fb70d14e9810083c4246639350ce98100500fb70518e98100500fb70516e981005075250fb70510e9810056500fb70512e981005057550fb7050ee9810056e870fdffff83c424eb3a0fb70512e981005056565756ebe05656565656555755556a02596a0458e849fdffff56565656566a055755566a02596a0a58e834fdffff83c4488b157c828000a1888280003bd08b4b1c7d1a3bca7c123bc87f0e3bca7e1e3bc87d1a8bc55f5d5ec333c0ebf83bc87cf23bca7fee3bc87e043bca7cec8b43086bc03c0343046bc03c030369c0e80300003bca750f33c93b05808280000f9dc18bc1ebc133c93b058c8280000f9cc1ebef",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tzset.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tzset.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\tzset.obj"
+ },
+ "object_symbol": "__isindst_lk",
+ "section": ".text",
+ "compiled": {
+  "size": 391,
+  "sha256": "ae492f3f99c110c3737f341c1094afd4be724c0fbea1ec65fe9de81baac636ec",
+  "extent": 391
+ },
+ "match": false,
+ "error": "unresolved symbol '_tzapiused' at section+0x2D",
+ "first_diff_offset": null
+}

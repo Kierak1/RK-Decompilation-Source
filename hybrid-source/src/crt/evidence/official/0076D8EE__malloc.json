@@ -1,0 +1,27 @@
+{
+ "address": "0x76D8EE",
+ "symbol_requested": "_malloc",
+ "original": {
+  "size": 18,
+  "sha256": "5c1c69d75183263b7127a8cef897db7e365b168324ef4e2998ef89ba2c5370b3",
+  "bytes": "ff35a8e88100ff742408e8c5ffffff5959c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_malloc.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_malloc.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\malloc.obj"
+ },
+ "object_symbol": "_malloc",
+ "section": ".text",
+ "compiled": {
+  "size": 18,
+  "sha256": "7f388340df849960003a441cc927c3ded189f49d9ea02af2e49fdd7ade73df0a",
+  "extent": 18
+ },
+ "match": false,
+ "error": "unresolved symbol '__newmode' at section+0x2",
+ "first_diff_offset": null
+}

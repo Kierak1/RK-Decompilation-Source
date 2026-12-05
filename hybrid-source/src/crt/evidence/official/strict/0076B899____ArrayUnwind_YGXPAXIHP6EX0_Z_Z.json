@@ -1,0 +1,78 @@
+{
+ "address": "0x76B899",
+ "symbol_requested": "?__ArrayUnwind@@YGXPAXIHP6EX0@Z@Z",
+ "original": {
+  "size": 94,
+  "sha256": "14a49faf1bb6a717eaf875db46f71bd6420507fd5e93d413ab107477c47deebc",
+  "bytes": "6a1468d0177b00e8674e00008365fc00ff4d10780e8b4d082b4d0c894d08ff5514ebed834dfcffe8824e0000c210008b45ec8945e48b45e48b008945e08b45e0813863736de07410c745dc000000008b45dcc38b65e8ebcbe8b14d0000cc",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_ehvecdtr.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_ehvecdtr.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\ehvecdtr.obj"
+ },
+ "object_symbol": "?__ArrayUnwind@@YGXPAXIHP6EX0@Z@Z",
+ "section": ".text",
+ "compiled": {
+  "size": 94,
+  "sha256": "717f7df0391150dc5c2e12a0c212a988b33e8d34502b03f05725c04cf868321a",
+  "extent": 94,
+  "bytes": "6a1468d0177b00e8674e00008365fc00ff4d10780e8b4d082b4d0c894d08ff5514ebed834dfcffe8824e0000c210008b45ec8945e48b45e48b008945e08b45e0813863736de07410c745dc000000008b45dcc38b65e8ebcbe8b14d0000cc"
+ },
+ "relocated_sha256": "14a49faf1bb6a717eaf875db46f71bd6420507fd5e93d413ab107477c47deebc",
+ "relocations": [
+  {
+   "offset": "0x3",
+   "va": "0x76B89C",
+   "type": 6,
+   "symbol": "$T18578",
+   "candidates": [
+    "0x7B17D0"
+   ],
+   "chosen": "0x7B17D0",
+   "expected": "0x7B17D0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8",
+   "va": "0x76B8A1",
+   "type": 20,
+   "symbol": "__SEH_prolog",
+   "candidates": [
+    "0x77070C"
+   ],
+   "chosen": "0x77070C",
+   "expected": "0x4E67",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x28",
+   "va": "0x76B8C1",
+   "type": 20,
+   "symbol": "__SEH_epilog",
+   "candidates": [
+    "0x770747"
+   ],
+   "chosen": "0x770747",
+   "expected": "0x4E82",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x59",
+   "va": "0x76B8F2",
+   "type": 20,
+   "symbol": "?terminate@@YAXXZ",
+   "candidates": [
+    "0x7706A7"
+   ],
+   "chosen": "0x7706A7",
+   "expected": "0x4DB1",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

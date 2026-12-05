@@ -1,0 +1,138 @@
+{
+ "address": "0x771723",
+ "symbol_requested": "___sbh_alloc_block",
+ "original": {
+  "size": 764,
+  "sha256": "16a5b00a45a6d9584adf63195f7883558467488104a423d4fdc80f500cd54566",
+  "bytes": "558bec83ec148b4d08a1cc52a7008b15d052a70083c11783e1f053894df0c1f904568d0480574983f9208d3c82897dfc7d0b83ceffd3ee834df8ffeb0d83c1e083c8ff33f6d3e88945f8a1d852a7008bd88975f43bdfeb148b4b048b3b234df823fe0bcf750b83c3143b5dfc895d0872e73b5dfc75248bdaeb118b4b048b3b234df823fe0bcf750a83c3143bd8895d0872e83bd80f8494000000891dd852a7008b43108b1083faff8955fc74148b8c90c40000008b7c9044234df823fe0bcf75368b90c40000002355f88365fc008d48448b312375f40bd68b75f475178b91840000002355f8ff45fc83c1048b3923fe0bd774e98b55fc8bca69c9040200008d8c0144010000894df48b4c904433ff23ce756d8b8c90c4000000234df86a205feb5e837b0800750b83c314895d083b5dfc72ef3b5dfc75268bdaeb09837b0800750a83c3143bd8895d0872f03bd8750ee8f6f6ffff8bd885db895d08741853e89ef7ffff598b4b1089018b43108338ff0f8524ffffff33c0e97a010000d1e14785c97df98b4df48b54f9048b0a2b4df08bf1c1fe044e83fe3f894df87e036a3f5e3bf70f84010100008b4a043b4a08755c83ff20bb000000807d268bcfd3eb8b4dfc8d7c3804f7d3895dec235c8844895c8844fe0f75338b4dec8b5d08210beb2c8d4fe0d3eb8b4dfc8d8c88c40000008d7c3804f7d32119fe0f895dec750b8b5d088b4dec214b04eb038b5d08837df8008b4a088b7a048979048b4a048b7a088979080f848d0000008b4df48d0cf18b7904894a08897a048951048b4a048951088b4a043b4a08755e8a4c0604884d0bfec183fe20884c06047d23807d0b00750bbf000000808bced3ef093b8bcebf00000080d3ef8b4dfc097c8844eb29807d0b00750d8d4ee0bf00000080d3ef097b048b4dfc8dbc88c40000008d4ee0be00000080d3ee09378b4df885c9740b890a894c11fceb038b4df88b75f003d18d4e01890a894c32fc8b75f48b0e85c98d7901893e751a3b1dc852a70075128b4dfc3b0de052a70075078325c852a700008b4dfc89088d42045f5e5bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sbheap.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sbheap.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\sbheap.obj"
+ },
+ "object_symbol": "___sbh_alloc_block",
+ "section": ".text",
+ "compiled": {
+  "size": 764,
+  "sha256": "c64a14a669d68fdc39d40ec7b51689b6cefc3b3fed088af952f18298f1d5dba8",
+  "extent": 764,
+  "bytes": "558bec83ec148b4d08a1cc52a7008b15d052a70083c11783e1f053894df0c1f904568d0480574983f9208d3c82897dfc7d0b83ceffd3ee834df8ffeb0d83c1e083c8ff33f6d3e88945f8a1d852a7008bd88975f43bdfeb148b4b048b3b234df823fe0bcf750b83c3143b5dfc895d0872e73b5dfc75248bdaeb118b4b048b3b234df823fe0bcf750a83c3143bd8895d0872e83bd80f8494000000891dd852a7008b43108b1083faff8955fc74148b8c90c40000008b7c9044234df823fe0bcf75368b90c40000002355f88365fc008d48448b312375f40bd68b75f475178b91840000002355f8ff45fc83c1048b3923fe0bd774e98b55fc8bca69c9040200008d8c0144010000894df48b4c904433ff23ce756d8b8c90c4000000234df86a205feb5e837b0800750b83c314895d083b5dfc72ef3b5dfc75268bdaeb09837b0800750a83c3143bd8895d0872f03bd8750ee8f6f6ffff8bd885db895d08741853e89ef7ffff598b4b1089018b43108338ff0f8524ffffff33c0e97a010000d1e14785c97df98b4df48b54f9048b0a2b4df08bf1c1fe044e83fe3f894df87e036a3f5e3bf70f84010100008b4a043b4a08755c83ff20bb000000807d268bcfd3eb8b4dfc8d7c3804f7d3895dec235c8844895c8844fe0f75338b4dec8b5d08210beb2c8d4fe0d3eb8b4dfc8d8c88c40000008d7c3804f7d32119fe0f895dec750b8b5d088b4dec214b04eb038b5d08837df8008b4a088b7a048979048b4a048b7a088979080f848d0000008b4df48d0cf18b7904894a08897a048951048b4a048951088b4a043b4a08755e8a4c0604884d0bfec183fe20884c06047d23807d0b00750bbf000000808bced3ef093b8bcebf00000080d3ef8b4dfc097c8844eb29807d0b00750d8d4ee0bf00000080d3ef097b048b4dfc8dbc88c40000008d4ee0be00000080d3ee09378b4df885c9740b890a894c11fceb038b4df88b75f003d18d4e01890a894c32fc8b75f48b0e85c98d7901893e751a3b1dc852a70075128b4dfc3b0de052a70075078325c852a700008b4dfc89088d42045f5e5bc9c3"
+ },
+ "relocated_sha256": "16a5b00a45a6d9584adf63195f7883558467488104a423d4fdc80f500cd54566",
+ "relocations": [
+  {
+   "offset": "0xA",
+   "va": "0x77172D",
+   "type": 6,
+   "symbol": "___sbh_cntHeaderList",
+   "candidates": [
+    "0xA752CC"
+   ],
+   "chosen": "0xA752CC",
+   "expected": "0xA752CC",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x10",
+   "va": "0x771733",
+   "type": 6,
+   "symbol": "___sbh_pHeaderList",
+   "candidates": [
+    "0xA752D0"
+   ],
+   "chosen": "0xA752D0",
+   "expected": "0xA752D0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x4B",
+   "va": "0x77176E",
+   "type": 6,
+   "symbol": "___sbh_pHeaderScan",
+   "candidates": [
+    "0xA752D8"
+   ],
+   "chosen": "0xA752D8",
+   "expected": "0xA752D8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x9C",
+   "va": "0x7717BF",
+   "type": 6,
+   "symbol": "___sbh_pHeaderScan",
+   "candidates": [
+    "0xA752D8"
+   ],
+   "chosen": "0xA752D8",
+   "expected": "0xA752D8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x151",
+   "va": "0x771874",
+   "type": 20,
+   "symbol": "___sbh_alloc_new_region",
+   "candidates": [
+    "0x770F6E"
+   ],
+   "chosen": "0x770F6E",
+   "expected": "0xFFFFF6F6",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x160",
+   "va": "0x771883",
+   "type": 20,
+   "symbol": "___sbh_alloc_new_group",
+   "candidates": [
+    "0x771025"
+   ],
+   "chosen": "0x771025",
+   "expected": "0xFFFFF79E",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2D7",
+   "va": "0x7719FA",
+   "type": 6,
+   "symbol": "___sbh_pHeaderDefer",
+   "candidates": [
+    "0xA752C8"
+   ],
+   "chosen": "0xA752C8",
+   "expected": "0xA752C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2E2",
+   "va": "0x771A05",
+   "type": 6,
+   "symbol": "___sbh_indGroupDefer",
+   "candidates": [
+    "0xA752E0"
+   ],
+   "chosen": "0xA752E0",
+   "expected": "0xA752E0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2EA",
+   "va": "0x771A0D",
+   "type": 6,
+   "symbol": "___sbh_pHeaderDefer",
+   "candidates": [
+    "0xA752C8"
+   ],
+   "chosen": "0xA752C8",
+   "expected": "0xA752C8",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

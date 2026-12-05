@@ -1,0 +1,78 @@
+{
+ "address": "0x77464A",
+ "symbol_requested": "__fltin2",
+ "original": {
+  "size": 149,
+  "sha256": "9b8048588e9f062dae72600147cf190c19e1cdab8c913bdbd7a5a20201baa838",
+  "bytes": "558bec83ec1ca1c881800053565733f656565656ff750c8945fc8d45e4508d45f05033ffe81c6c00008bd883c41cf6c304740dbf000200008975e88975eceb2e8d45e8508d45f050e8526b0000f6c3025959750583f8017505bf80000000f6c301750583f802750681cf000100008b45088b4de42b4d0c89388948048b4de88948108b4dec5f8948148b4dfc5e5be83e0b0000c9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_cfin.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_cfin.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\cfin.obj"
+ },
+ "object_symbol": "__fltin2",
+ "section": ".text",
+ "compiled": {
+  "size": 149,
+  "sha256": "13b5ff73b59622d9076978e6517f561826d44e13986c669ff52d119775a2f2c5",
+  "extent": 149,
+  "bytes": "558bec83ec1ca1c881800053565733f656565656ff750c8945fc8d45e4508d45f05033ffe81c6c00008bd883c41cf6c304740dbf000200008975e88975eceb2e8d45e8508d45f050e8526b0000f6c3025959750583f8017505bf80000000f6c301750583f802750681cf000100008b45088b4de42b4d0c89388948048b4de88948108b4dec5f8948148b4dfc5e5be83e0b0000c9c3"
+ },
+ "relocated_sha256": "9b8048588e9f062dae72600147cf190c19e1cdab8c913bdbd7a5a20201baa838",
+ "relocations": [
+  {
+   "offset": "0x7",
+   "va": "0x774651",
+   "type": 6,
+   "symbol": "___security_cookie",
+   "candidates": [
+    "0x8081C8"
+   ],
+   "chosen": "0x8081C8",
+   "expected": "0x8081C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x25",
+   "va": "0x77466F",
+   "type": 20,
+   "symbol": "___strgtold12",
+   "candidates": [
+    "0x77B28F"
+   ],
+   "chosen": "0x77B28F",
+   "expected": "0x6C1C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x49",
+   "va": "0x774693",
+   "type": 20,
+   "symbol": "__ld12tod",
+   "candidates": [
+    "0x77B1E9"
+   ],
+   "chosen": "0x77B1E9",
+   "expected": "0x6B52",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8F",
+   "va": "0x7746D9",
+   "type": 20,
+   "symbol": "@__security_check_cookie@4",
+   "candidates": [
+    "0x77521B"
+   ],
+   "chosen": "0x77521B",
+   "expected": "0xB3E",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

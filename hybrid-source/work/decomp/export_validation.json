@@ -1,0 +1,147 @@
+{
+ "exe_sha256": "c6176fd251b6bec63101c3d7856835d35f0ee6fe01b8ba28087a9eac84ebe41f",
+ "sha_matches_readme": true,
+ "records": 13479,
+ "unique_eas": 13479,
+ "duplicates": 0,
+ "bytes_bad": 0,
+ "bytes_bad_first": [],
+ "missing_files": 0,
+ "missing_files_first": [],
+ "live_functions": 13479,
+ "frozen_functions": 13192,
+ "live_additions": 288,
+ "live_list": "work/decomp/live_list.current.jsonl",
+ "missing_vs_func_names": 1,
+ "missing_vs_func_names_eas": [
+  "0x6e776f"
+ ],
+ "stale_extra_records": 0,
+ "stale_extra_eas": [],
+ "name_mismatches": 0,
+ "name_mismatch_first": [],
+ "decompiled": 13479,
+ "decomp_failed": 0,
+ "text_va": 4198400,
+ "text_vsize": 3837816,
+ "text_covered": 3658868,
+ "coverage": 0.9533724389079622,
+ "tails": 1840,
+ "tail_bytes": 85193,
+ "tail_bytes_newly_covered": 85193,
+ "gap_count": 13342,
+ "gap_bytes": 178948,
+ "gap_bytes_by_kind": {
+  "unclaimed": 47702,
+  "int3_padding": 96269,
+  "referenced_data": 33050,
+  "nop_padding": 1927
+ },
+ "largest_gaps": [
+  {
+   "start": 7172375,
+   "end": 7176240,
+   "size": 3865,
+   "kind": "unclaimed",
+   "refs": 0
+  },
+  {
+   "start": 8028480,
+   "end": 8032032,
+   "size": 3552,
+   "kind": "unclaimed",
+   "refs": 0
+  },
+  {
+   "start": 6042767,
+   "end": 6044688,
+   "size": 1921,
+   "kind": "unclaimed",
+   "refs": 0
+  },
+  {
+   "start": 7707098,
+   "end": 7708832,
+   "size": 1734,
+   "kind": "referenced_data",
+   "refs": 19
+  },
+  {
+   "start": 4673094,
+   "end": 4674368,
+   "size": 1274,
+   "kind": "unclaimed",
+   "refs": 0
+  },
+  {
+   "start": 7901162,
+   "end": 7902224,
+   "size": 1062,
+   "kind": "referenced_data",
+   "refs": 37
+  },
+  {
+   "start": 7919674,
+   "end": 7920736,
+   "size": 1062,
+   "kind": "referenced_data",
+   "refs": 37
+  },
+  {
+   "start": 8033050,
+   "end": 8033840,
+   "size": 790,
+   "kind": "unclaimed",
+   "refs": 0
+  },
+  {
+   "start": 7238567,
+   "end": 7239328,
+   "size": 761,
+   "kind": "referenced_data",
+   "refs": 10
+  },
+  {
+   "start": 7657513,
+   "end": 7658272,
+   "size": 759,
+   "kind": "unclaimed",
+   "refs": 0
+  },
+  {
+   "start": 6616741,
+   "end": 6617488,
+   "size": 747,
+   "kind": "unclaimed",
+   "refs": 0
+  },
+  {
+   "start": 7658782,
+   "end": 7659480,
+   "size": 698,
+   "kind": "unclaimed",
+   "refs": 0
+  },
+  {
+   "start": 7907567,
+   "end": 7908224,
+   "size": 657,
+   "kind": "referenced_data",
+   "refs": 4
+  },
+  {
+   "start": 7926080,
+   "end": 7926736,
+   "size": 656,
+   "kind": "referenced_data",
+   "refs": 4
+  },
+  {
+   "start": 8034829,
+   "end": 8035472,
+   "size": 643,
+   "kind": "unclaimed",
+   "refs": 0
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "address": "0x776354",
+ "symbol_requested": "__filbuf",
+ "original": {
+  "size": 225,
+  "sha256": "17bf2944cde95b11edd6da3bf1f92149d82f49625ac6de90f8eadc254545fbdb",
+  "bytes": "568b7424088b460ca8830f84cc000000a8400f85c4000000a802740b83c82089460ce9b500000083c80166a90c0189460c750956e86442000059eb058b46088906ff7618ff7608ff7610e8f506000083c40c85c0894604747283f8ff746d8b560cf6c282753a8b4e1083f9ff5774178bf9c1ff058b3cbdc051a70083e11f8d0cc98d3c8feb05bfa08080008a4f0480e18280f9825f750981ca0020000089560c817e180002000075148b4e0cf6c108740cf6c5047507c74618001000008b0e488946040fb60141890e5ec3f7d81bc083e01083c01009460c8366040083c8ff5ec3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj__filbuf.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj__filbuf.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\_filbuf.obj"
+ },
+ "object_symbol": "__filbuf",
+ "section": ".text",
+ "compiled": {
+  "size": 225,
+  "sha256": "7791ce9589c3b3c821c73ced2b15e70622865706619d130e66b34ade077f3a34",
+  "extent": 225
+ },
+ "match": false,
+ "error": "unresolved symbol '___pioinfo' at section+0x77",
+ "first_diff_offset": null
+}

@@ -1,0 +1,67 @@
+// Fallback naked assembly for 0x006EE280 (sub_6EE280).
+#include <eh.h>
+
+extern "C" int SEH_793715;
+extern "C" void sub_401FC0();
+extern "C" void sub_402140();
+
+extern "C" __declspec(naked) void sub_6EE280()
+{
+    __asm
+    {
+        push ebp
+        mov ebp, esp
+        push 0FFFFFFFFh
+        push offset SEH_793715
+        mov eax, dword ptr fs:[0]
+        push eax
+        mov dword ptr fs:[0], esp
+        sub esp, 8
+        push ebx
+        push esi
+        mov esi, dword ptr [ebp+8h]
+        push edi
+        mov dword ptr [ebp-10h], esp
+        mov ebx, ecx
+        mov edi, edx
+        mov dword ptr [ebp-14h], esi
+        mov dword ptr [ebp-4h], 0
+        L6EE2B2:
+        test edi, edi
+        jbe L6EE2F8
+        test esi, esi
+        mov byte ptr [ebp-4h], 1
+        jz L6EE2C4
+        push esi
+        call sub_402140
+        L6EE2C4:
+        dec edi
+        add esi, 12Ch
+        mov byte ptr [ebp-4h], 0
+        mov dword ptr [ebp+8h], esi
+        jmp L6EE2B2
+        mov esi, dword ptr [ebp-14h]
+        mov edi, dword ptr [ebp+8h]
+        cmp esi, edi
+        jz L6EE2EF
+        mov edi, edi
+        L6EE2E0:
+        call sub_401FC0
+        add esi, 12Ch
+        cmp esi, edi
+        jnz L6EE2E0
+        L6EE2EF:
+        push 0
+        push 0
+        call _CxxThrowException
+        L6EE2F8:
+        mov ecx, dword ptr [ebp-0Ch]
+        pop edi
+        pop esi
+        mov dword ptr fs:[0], ecx
+        pop ebx
+        mov esp, ebp
+        pop ebp
+        ret
+    }
+}

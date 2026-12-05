@@ -1,0 +1,49 @@
+0077BE52|xor     eax, eax
+0077BE54|test    bl, 10h
+0077BE57|jz      short loc_77BE5A
+0077BE59|inc     eax
+0077BE5A|test    bl, 8
+0077BE5D|jz      short loc_77BE62
+0077BE5F|or      eax, 4
+0077BE62|test    bl, 4
+0077BE65|jz      short loc_77BE6A
+0077BE67|or      eax, 8
+0077BE6A|test    bl, 2
+0077BE6D|jz      short loc_77BE72
+0077BE6F|or      eax, 10h
+0077BE72|test    bl, 1
+0077BE75|jz      short loc_77BE7A
+0077BE77|or      eax, 20h
+0077BE7A|test    ebx, 80000h
+0077BE80|jz      short loc_77BE85
+0077BE82|or      eax, 2
+0077BE85|mov     ecx, ebx
+0077BE87|mov     edx, 300h
+0077BE8C|and     ecx, edx
+0077BE8E|push    esi
+0077BE8F|mov     esi, 200h
+0077BE94|jz      short loc_77BEB9
+0077BE96|cmp     ecx, 100h
+0077BE9C|jz      short loc_77BEB4
+0077BE9E|cmp     ecx, esi
+0077BEA0|jz      short loc_77BEAD
+0077BEA2|cmp     ecx, edx
+0077BEA4|jnz     short loc_77BEB9
+0077BEA6|or      eax, 0C00h
+0077BEAB|jmp     short loc_77BEB9
+0077BEAD|or      eax, 800h
+0077BEB2|jmp     short loc_77BEB9
+0077BEB4|or      eax, 400h
+0077BEB9|mov     ecx, ebx
+0077BEBB|and     ecx, 30000h
+0077BEC1|jz      short loc_77BECF
+0077BEC3|cmp     ecx, 10000h
+0077BEC9|jnz     short loc_77BED1
+0077BECB|or      eax, esi
+0077BECD|jmp     short loc_77BED1
+0077BECF|or      eax, edx
+0077BED1|test    ebx, 40000h
+0077BED7|pop     esi
+0077BED8|jz      short locret_77BEDF
+0077BEDA|or      eax, 1000h
+0077BEDF|retn

@@ -1,0 +1,27 @@
+{
+ "address": "0x771A1F",
+ "symbol_requested": "__flsbuf",
+ "original": {
+  "size": 281,
+  "sha256": "7fb7b1d48bf2a025d063570862569a7c177a87848347843b69eafbd3ff06ad80",
+  "bytes": "558bec53568b750c8b460ca8828b5e100f84f6000000a8400f85ee000000a801741783660400a8100f84de0000008b4e0883e0fe890e89460c8b460c8366040083650c0083e0ef83c80266a90c0189460c752281fea0798000740881fec0798000750b53e8ad8b000085c059750756e85e8b00005966f7460c08015774648b46088b3e8d4801890e8b4e182bf84985ff894e047e0d575053e85552000089450ceb3383fbff74198bcbc1f9058b0c8dc051a7008bc383e01f8d04c08d0481eb05b8a0808000f6400420740d6a026a0053e83c53000083c40c8b46088a4d088808eb1433ff47578d45085053e80252000083c40c89450c397d0c5f7406834e0c20eb108b450825ff000000eb0983c82089460c83c8ff5e5b5dc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj__flsbuf.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj__flsbuf.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\_flsbuf.obj"
+ },
+ "object_symbol": "__flsbuf",
+ "section": ".text",
+ "compiled": {
+  "size": 281,
+  "sha256": "67854ecb495e1422dcfb79e5f15a8298034d1736a4550ece236b53dd9f7dab5a",
+  "extent": 281
+ },
+ "match": false,
+ "error": "unresolved symbol '__iob' at section+0x55",
+ "first_diff_offset": null
+}

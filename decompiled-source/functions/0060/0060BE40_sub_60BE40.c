@@ -1,0 +1,25 @@
+int __cdecl sub_60BE40(int a1, int a2)
+{
+  int v2; // ecx
+  int v3; // esi
+  int v4; // edi
+  int result; // eax
+  _DWORD v6[5]; // [esp+0h] [ebp-20h] BYREF
+  int v7; // [esp+1Ch] [ebp-4h]
+
+  v3 = a1;
+  v6[4] = v6;
+  v4 = v2;
+  v6[3] = a1;
+  v7 = 0;
+  while ( v4 != 0 )
+  {
+    LOBYTE(v7) = 1;
+    if ( v3 != 0 )
+      result = sub_5F9A30(a1: v3, a2);
+    --v4;
+    v3 += 12;
+    LOBYTE(v7) = 0;
+  }
+  return result;
+}

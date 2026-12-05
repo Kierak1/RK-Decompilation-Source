@@ -1,0 +1,78 @@
+{
+ "address": "0x77DA3D",
+ "symbol_requested": "_findenv",
+ "original": {
+  "size": 77,
+  "sha256": "97d2e4d689a34ebe12f8376847093a6187a3651e6b7946d7d0b8a8938c97ad39",
+  "bytes": "568b35d8e68100eb225750ff742410e802fbffff83c40c85c0750d8b068a04073c3d741c84c0741883c6048b0685c075d88bc62b05d8e681005ec1f802f7d8c38bc62b05d8e681005ec1f802c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_setenv.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_setenv.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\setenv.obj"
+ },
+ "object_symbol": "_findenv",
+ "section": ".text",
+ "compiled": {
+  "size": 77,
+  "sha256": "9fd26d6a63d200618155556560184161ec53903598aedf23bf1e5ba4274e9090",
+  "extent": 77,
+  "bytes": "568b35d8e68100eb225750ff742410e802fbffff83c40c85c0750d8b068a04073c3d741c84c0741883c6048b0685c075d88bc62b05d8e681005ec1f802f7d8c38bc62b05d8e681005ec1f802c3"
+ },
+ "relocated_sha256": "97d2e4d689a34ebe12f8376847093a6187a3651e6b7946d7d0b8a8938c97ad39",
+ "relocations": [
+  {
+   "offset": "0x3",
+   "va": "0x77DA40",
+   "type": 6,
+   "symbol": "__environ",
+   "candidates": [
+    "0x81E6D8"
+   ],
+   "chosen": "0x81E6D8",
+   "expected": "0x81E6D8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x10",
+   "va": "0x77DA4D",
+   "type": 20,
+   "symbol": "__mbsnbicoll",
+   "candidates": [
+    "0x77D553"
+   ],
+   "chosen": "0x77D553",
+   "expected": "0xFFFFFB02",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x35",
+   "va": "0x77DA72",
+   "type": 6,
+   "symbol": "__environ",
+   "candidates": [
+    "0x81E6D8"
+   ],
+   "chosen": "0x81E6D8",
+   "expected": "0x81E6D8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x44",
+   "va": "0x77DA81",
+   "type": 6,
+   "symbol": "__environ",
+   "candidates": [
+    "0x81E6D8"
+   ],
+   "chosen": "0x81E6D8",
+   "expected": "0x81E6D8",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

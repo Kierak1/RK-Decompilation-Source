@@ -1,0 +1,29 @@
+{
+ "address": "0x779FB7",
+ "symbol_requested": "zerotoxdone",
+ "original": {
+  "size": 1,
+  "sha256": "ae3f4619b0413d70d3004b9131c3752153074e45725be13b9a148978895e359e",
+  "bytes": "c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_87tran.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_87tran.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\87tran.obj"
+ },
+ "object_symbol": "zerotoxdone",
+ "section": ".text",
+ "compiled": {
+  "size": 1,
+  "sha256": "ae3f4619b0413d70d3004b9131c3752153074e45725be13b9a148978895e359e",
+  "extent": 1,
+  "bytes": "c3"
+ },
+ "relocated_sha256": "ae3f4619b0413d70d3004b9131c3752153074e45725be13b9a148978895e359e",
+ "relocations": [],
+ "match": true,
+ "first_diff_offset": null
+}

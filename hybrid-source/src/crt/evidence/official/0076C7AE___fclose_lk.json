@@ -1,0 +1,79 @@
+{
+ "address": "0x76C7AE",
+ "symbol_requested": "__fclose_lk",
+ "original": {
+  "size": 76,
+  "sha256": "9f0b4cd12b78ec3d46d5a13a24baf6ce4e5a220559c0d32ed259ad324378f789",
+  "bytes": "568b7424085783cffff6460c83743456e899750000568bf8e866750000ff7610e8c374000083c40c85c07d0583cfffeb128b461c85c0740b50e874f6ffff83661c005983660c008bc75f5ec3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_fclose.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_fclose.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\fclose.obj"
+ },
+ "object_symbol": "__fclose_lk",
+ "section": ".text",
+ "compiled": {
+  "size": 76,
+  "sha256": "07a60c5f250659d98511b32d3cf72ca251720400c083cab7044aba8066ffbb6d",
+  "extent": 76,
+  "bytes": "568b7424085783cffff6460c83743456e899750000568bf8e866750000ff7610e8c374000083c40c85c07d0583cfffeb128b461c85c0740b50e874f6ffff83661c005983660c008bc75f5ec3"
+ },
+ "relocated_sha256": "9f0b4cd12b78ec3d46d5a13a24baf6ce4e5a220559c0d32ed259ad324378f789",
+ "relocations": [
+  {
+   "offset": "0x11",
+   "va": "0x76C7BF",
+   "type": 20,
+   "symbol": "__flush",
+   "candidates": [
+    "0x773D5C"
+   ],
+   "chosen": "0x773D5C",
+   "expected": "0x7599",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x19",
+   "va": "0x76C7C7",
+   "type": 20,
+   "symbol": "__freebuf",
+   "candidates": [
+    "0x773D31"
+   ],
+   "chosen": "0x773D31",
+   "expected": "0x7566",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x21",
+   "va": "0x76C7CF",
+   "type": 20,
+   "symbol": "__close",
+   "candidates": [
+    "0x773C96"
+   ],
+   "chosen": "0x773C96",
+   "expected": "0x74C3",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x3A",
+   "va": "0x76C7E8",
+   "type": 20,
+   "symbol": "_free",
+   "candidates": [
+    "0x76B9B9",
+    "0x76BE60"
+   ],
+   "chosen": "0x76BE60",
+   "expected": "0xFFFFF674",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

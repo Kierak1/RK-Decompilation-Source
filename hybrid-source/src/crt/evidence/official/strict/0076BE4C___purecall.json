@@ -1,0 +1,54 @@
+{
+ "address": "0x76BE4C",
+ "symbol_requested": "__purecall",
+ "original": {
+  "size": 20,
+  "sha256": "5b02aafc8588cdb00f91f00d4c304dbae8be0ccb831b71c4021dcb5263b104f2",
+  "bytes": "a1b0e6810085c07402ffd06a19e8b730000059c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_purevirt.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_purevirt.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\purevirt.obj"
+ },
+ "object_symbol": "__purecall",
+ "section": ".text",
+ "compiled": {
+  "size": 20,
+  "sha256": "cb4bd745ea3d5ac4400456220fd8e95ca621f45766ee85cc1d88d0cc3fc649ce",
+  "extent": 20,
+  "bytes": "a1b0e6810085c07402ffd06a19e8b730000059c3"
+ },
+ "relocated_sha256": "5b02aafc8588cdb00f91f00d4c304dbae8be0ccb831b71c4021dcb5263b104f2",
+ "relocations": [
+  {
+   "offset": "0x1",
+   "va": "0x76BE4D",
+   "type": 6,
+   "symbol": "___pPurecall",
+   "candidates": [
+    "0x81E6B0"
+   ],
+   "chosen": "0x81E6B0",
+   "expected": "0x81E6B0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xE",
+   "va": "0x76BE5A",
+   "type": 20,
+   "symbol": "__amsg_exit",
+   "candidates": [
+    "0x76EF15"
+   ],
+   "chosen": "0x76EF15",
+   "expected": "0x30B7",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

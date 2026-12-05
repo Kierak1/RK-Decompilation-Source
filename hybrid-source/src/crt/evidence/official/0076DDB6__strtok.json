@@ -1,0 +1,27 @@
+{
+ "address": "0x76DDB6",
+ "symbol_requested": "_strtok",
+ "original": {
+  "size": 181,
+  "sha256": "37b494e963d19f1a8cbc7e1eeaffa27ffea9a831c25b6af6b95df7953b303023",
+  "bytes": "558bec83ec28a1c881800053568b750c578945fce8174600006a08598945d833c08d7ddc6a07f3ab5f8a160fb6ca8bc123cfb301d2e3c1e8038d4405dc08184684d275e58b550885d2750d8b45d88b5018eb0584c0741a428a020fb6f033db8bce23cf43d3e3c1ee038a4c35dc84d975e28bdaeb180fb63233c08bce23cf40d3e0c1ee038a4c35dc84c1750842803a0075e3eb04c60200428b45d88b4dfc8950188bc32bc2f7d85f1bc023c35e5be8b2730000c9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_strtok.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_strtok.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\strtok.obj"
+ },
+ "object_symbol": "_strtok",
+ "section": ".text",
+ "compiled": {
+  "size": 181,
+  "sha256": "e4d3796cfec5a04f02cf2f9aa34a95077a9689e602bac5b4ae184a7ff27ca122",
+  "extent": 181
+ },
+ "match": false,
+ "error": "unresolved symbol '___security_cookie' at section+0x7",
+ "first_diff_offset": null
+}

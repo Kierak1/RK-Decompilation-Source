@@ -1,0 +1,27 @@
+{
+ "address": "0x778ECC",
+ "symbol_requested": "___free_lconv_num",
+ "original": {
+  "size": 95,
+  "sha256": "b1c441b6b901d614bcefbb51d66dd4252d3431b354d8e9f925494cc1d905ff7c",
+  "bytes": "568b74240885f674548b068b0d248680003b01740f3b05f4858000740750e8712fffff598b46048b0d248680003b4104740f3b05f8858000740750e8542fffff598b7608a1248680003b7008740f3b35fc858000740756e8382fffff595ec3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_initnum.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_initnum.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\initnum.obj"
+ },
+ "object_symbol": "___free_lconv_num",
+ "section": ".text",
+ "compiled": {
+  "size": 95,
+  "sha256": "f948358cfd0c15f14c2bf0b698fef91926987073652680441f06dac924f1bc19",
+  "extent": 95
+ },
+ "match": false,
+ "error": "unresolved symbol '___lconv' at section+0xD",
+ "first_diff_offset": null
+}

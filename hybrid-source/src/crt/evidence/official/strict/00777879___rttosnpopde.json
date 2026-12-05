@@ -1,0 +1,29 @@
+{
+ "address": "0x777879",
+ "symbol_requested": "__rttosnpopde",
+ "original": {
+  "size": 10,
+  "sha256": "5e6c0bbee374e84591c7ac00124634bce7d4a1b49c97186ac0bb8b4bdbfeba15",
+  "bytes": "c68570ffffff010ac9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_87disp.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_87disp.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\87disp.obj"
+ },
+ "object_symbol": "__rttosnpopde",
+ "section": ".text",
+ "compiled": {
+  "size": 10,
+  "sha256": "5e6c0bbee374e84591c7ac00124634bce7d4a1b49c97186ac0bb8b4bdbfeba15",
+  "extent": 10,
+  "bytes": "c68570ffffff010ac9c3"
+ },
+ "relocated_sha256": "5e6c0bbee374e84591c7ac00124634bce7d4a1b49c97186ac0bb8b4bdbfeba15",
+ "relocations": [],
+ "match": true,
+ "first_diff_offset": null
+}

@@ -1,0 +1,21 @@
+0051BF80|xor     ecx, ecx
+0051BF82|mov     [eax+14h], ecx
+0051BF85|mov     edx, 0Fh
+0051BF8A|mov     [eax+18h], edx
+0051BF8D|mov     [eax+4], cl
+0051BF90|mov     [eax+34h], edx
+0051BF93|mov     [eax+30h], ecx
+0051BF96|mov     [eax+20h], cl
+0051BF99|mov     [eax+50h], edx
+0051BF9C|mov     [eax+4Ch], ecx
+0051BF9F|mov     [eax+3Ch], cl
+0051BFA2|mov     [eax+6Ch], edx
+0051BFA5|mov     [eax+68h], ecx
+0051BFA8|mov     [eax+58h], cl
+0051BFAB|mov     [eax+88h], edx
+0051BFB1|mov     [eax+84h], ecx
+0051BFB7|mov     [eax+74h], cl
+0051BFBA|mov     [eax+0A4h], edx
+0051BFC0|mov     [eax+0A0h], ecx
+0051BFC6|mov     [eax+90h], cl
+0051BFCC|retn

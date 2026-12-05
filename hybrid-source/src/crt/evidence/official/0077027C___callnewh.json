@@ -1,0 +1,27 @@
+{
+ "address": "0x77027C",
+ "symbol_requested": "__callnewh",
+ "original": {
+  "size": 27,
+  "sha256": "a40599e3718d789bbc704f1c4acd7b4d9b17a745e872b2b895301c5c3f7ecfd3",
+  "bytes": "a128e7810085c0740fff742404ffd085c059740433c040c333c0c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_handler.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_handler.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\handler.obj"
+ },
+ "object_symbol": "__callnewh",
+ "section": ".text",
+ "compiled": {
+  "size": 27,
+  "sha256": "27149b6cf20a5ba1c8cf7723061c1780ae4f9a6484dc284f7799740a6ab10e80",
+  "extent": 27
+ },
+ "match": false,
+ "error": "unresolved symbol '?_pnhHeap@@3P6AHI@ZA' at section+0x1",
+ "first_diff_offset": null
+}

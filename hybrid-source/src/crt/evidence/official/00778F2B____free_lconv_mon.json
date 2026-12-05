@@ -1,0 +1,27 @@
+{
+ "address": "0x778F2B",
+ "symbol_requested": "___free_lconv_mon",
+ "original": {
+  "size": 217,
+  "sha256": "49c7247ced47d8e521723003b5b7953e913178b77f5cd17a73400f1478f590e4",
+  "bytes": "568b74240885f60f84ca0000008b460c8b0d248680003b410c740f3b0500868000740750e80c2fffff598b46108b0d248680003b4110740f3b0504868000740750e8ef2effff598b46148b0d248680003b4114740f3b0508868000740750e8d22effff598b46188b0d248680003b4118740f3b050c868000740750e8b52effff598b461c8b0d248680003b411c740f3b0510868000740750e8982effff598b46208b0d248680003b4120740f3b0514868000740750e87b2effff598b7624a1248680003b7024740f3b3518868000740756e85f2effff595ec3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_initmon.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_initmon.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\initmon.obj"
+ },
+ "object_symbol": "___free_lconv_mon",
+ "section": ".text",
+ "compiled": {
+  "size": 217,
+  "sha256": "ff13bd5d0458daf4cb34793876c4be5272cf449a8ed72e442044f9ff12e5d418",
+  "extent": 217
+ },
+ "match": false,
+ "error": "unresolved symbol '___lconv' at section+0x12",
+ "first_diff_offset": null
+}

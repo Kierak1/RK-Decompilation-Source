@@ -1,0 +1,126 @@
+{
+ "address": "0x76B774",
+ "symbol_requested": "?_Xran@_String_base@std@@QBEXXZ",
+ "original": {
+  "size": 64,
+  "sha256": "40b2afa80c0fc28301e098e867943f9f2fba5e31751e4152158c35b131dd3522",
+  "bytes": "b85b247900e8ba40000083ec44688c177b008d4dd8e86266c9ff8365fc008d45d8508d4db0e8e25ec9ff68ac4c7e008d45b050c745b084177b00e8ba4e0000cc",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcpmt.lib_build_intel_mt_obj_string.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcpmt.lib_build_intel_mt_obj_string.obj",
+  "library": "libcpmt.lib",
+  "member": "build\\intel\\mt_obj\\string.obj"
+ },
+ "object_symbol": "?_Xran@_String_base@std@@QBEXXZ",
+ "section": ".text",
+ "compiled": {
+  "size": 64,
+  "sha256": "69816891d2230c11fac14b5615e16a5cc38cbdad85f42da831f1515ad4452cdf",
+  "extent": 64,
+  "bytes": "b85b247900e8ba40000083ec44688c177b008d4dd8e86266c9ff8365fc008d45d8508d4db0e8e25ec9ff68ac4c7e008d45b050c745b084177b00e8ba4e0000cc"
+ },
+ "relocated_sha256": "40b2afa80c0fc28301e098e867943f9f2fba5e31751e4152158c35b131dd3522",
+ "relocations": [
+  {
+   "offset": "0x1",
+   "va": "0x76B775",
+   "type": 6,
+   "symbol": "__ehhandler$?_Xran@_String_base@std@@QBEXXZ",
+   "candidates": [
+    "0x79245B"
+   ],
+   "chosen": "0x79245B",
+   "expected": "0x79245B",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x6",
+   "va": "0x76B77A",
+   "type": 20,
+   "symbol": "__EH_prolog",
+   "candidates": [
+    "0x76F838"
+   ],
+   "chosen": "0x76F838",
+   "expected": "0x40BA",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xE",
+   "va": "0x76B782",
+   "type": 6,
+   "symbol": "??_C@_0BI@CFPLBAOH@invalid?5string?5position?$AA@",
+   "candidates": [
+    "0x7B178C"
+   ],
+   "chosen": "0x7B178C",
+   "expected": "0x7B178C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x16",
+   "va": "0x76B78A",
+   "type": 20,
+   "symbol": "??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QAE@PBD@Z",
+   "candidates": [
+    "0x401DF0"
+   ],
+   "chosen": "0x401DF0",
+   "expected": "0xFFC96662",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x26",
+   "va": "0x76B79A",
+   "type": 20,
+   "symbol": "??0logic_error@std@@QAE@ABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@1@@Z",
+   "candidates": [
+    "0x401680"
+   ],
+   "chosen": "0x401680",
+   "expected": "0xFFC95EE2",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2B",
+   "va": "0x76B79F",
+   "type": 6,
+   "symbol": "__TI3?AVout_of_range@std@@",
+   "candidates": [
+    "0x7E4CAC"
+   ],
+   "chosen": "0x7E4CAC",
+   "expected": "0x7E4CAC",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x36",
+   "va": "0x76B7AA",
+   "type": 6,
+   "symbol": "??_7out_of_range@std@@6B@",
+   "candidates": [
+    "0x7B1784"
+   ],
+   "chosen": "0x7B1784",
+   "expected": "0x7B1784",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x3B",
+   "va": "0x76B7AF",
+   "type": 20,
+   "symbol": "__CxxThrowException@8",
+   "candidates": [
+    "0x77066D"
+   ],
+   "chosen": "0x77066D",
+   "expected": "0x4EBA",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

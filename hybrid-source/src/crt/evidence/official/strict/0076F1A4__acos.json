@@ -1,0 +1,42 @@
+{
+ "address": "0x76F1A4",
+ "symbol_requested": "_acos",
+ "original": {
+  "size": 9,
+  "sha256": "9bafa8ddfe2a8dfe0013c53da7f66dc3c02f869f5daaaa454a8617e799a77d96",
+  "bytes": "8d542404e888870000",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_acos.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_acos.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\acos.obj"
+ },
+ "object_symbol": "_acos",
+ "section": ".text",
+ "compiled": {
+  "size": 9,
+  "sha256": "a27b5e8562d59f4ca65c682917712a8017909ef91183fca89ca3b5e7b69e936a",
+  "extent": 9,
+  "bytes": "8d542404e888870000"
+ },
+ "relocated_sha256": "9bafa8ddfe2a8dfe0013c53da7f66dc3c02f869f5daaaa454a8617e799a77d96",
+ "relocations": [
+  {
+   "offset": "0x5",
+   "va": "0x76F1A9",
+   "type": 20,
+   "symbol": "__fload_withFB",
+   "candidates": [
+    "0x777935"
+   ],
+   "chosen": "0x777935",
+   "expected": "0x8788",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

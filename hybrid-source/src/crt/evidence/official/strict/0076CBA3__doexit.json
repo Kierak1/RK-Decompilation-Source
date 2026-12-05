@@ -1,0 +1,27 @@
+{
+ "address": "0x76CBA3",
+ "symbol_requested": "_doexit",
+ "original": {
+  "size": 195,
+  "sha256": "14e72d9f3a76fcbfffcf267ad1f577e275dfcc2bed7c437f311748e1babd899f",
+  "bytes": "6a086898187b00e85d3b00006a08e8053f00005933ff897dfc33f6463935f8e681007510ff7508ff1594a27a0050ff15eca17a008935f4e681008a4510a2f0e68100397d0c7537393d0c63a700741fa10863a70083e804a30863a7003b050c63a700720a8b003bc774e5ffd0ebe16838128000b830128000e801ffffff596844128000b83c128000e8f1feffff59834dfcffe818000000397d1075218935f8e68100ff7508e892feffff33ff33f646397d1074086a08e8a83d000059c3e8e23a0000c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crt0dat.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crt0dat.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\crt0dat.obj"
+ },
+ "object_symbol": "_doexit",
+ "section": ".text",
+ "compiled": {
+  "size": 195,
+  "sha256": "f9c3982f9b920755ee7ca6edffb3e9310182a4c3a8e12d7b02f85f30f939e545",
+  "extent": 195
+ },
+ "match": false,
+ "error": "unresolved symbol '__exitflag' at section+0x3E",
+ "first_diff_offset": null
+}

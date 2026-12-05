@@ -1,0 +1,126 @@
+{
+ "address": "0x77BB76",
+ "symbol_requested": "_getenv",
+ "original": {
+  "size": 129,
+  "sha256": "2d326ceeb188de19bacf1aabe4173598cde37107351c82f99ed400543e8beb87",
+  "bytes": "833d0463a70000568b35d8e68100750433c05ec385f65357751b3935e0e681007451e8041a000085c075488b35d8e6810085f6743e8b5c241085db743653e8e746ffff598bf8eb2550e8dc46ffff3bc75976178b06803c383d750f575350e87a19000083c40c85c0740f83c6048b0685c075d533c05f5b5ec38b068d443801ebf4",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libc.lib_build_intel_st_obj_getenv.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libc.lib_build_intel_st_obj_getenv.obj",
+  "library": "libc.lib",
+  "member": "build\\intel\\st_obj\\getenv.obj"
+ },
+ "object_symbol": "_getenv",
+ "section": ".text",
+ "compiled": {
+  "size": 129,
+  "sha256": "c635dcc75af50720d84c8771f4dae66113f4b708e343ae2793e2ce5131431525",
+  "extent": 129,
+  "bytes": "833d0463a70000568b35d8e68100750433c05ec385f65357751b3935e0e681007451e8041a000085c075488b35d8e6810085f6743e8b5c241085db743653e8e746ffff598bf8eb2550e8dc46ffff3bc75976178b06803c383d750f575350e87a19000083c40c85c0740f83c6048b0685c075d533c05f5b5ec38b068d443801ebf4"
+ },
+ "relocated_sha256": "2d326ceeb188de19bacf1aabe4173598cde37107351c82f99ed400543e8beb87",
+ "relocations": [
+  {
+   "offset": "0x2",
+   "va": "0x77BB78",
+   "type": 6,
+   "symbol": "___env_initialized",
+   "candidates": [
+    "0xA76304"
+   ],
+   "chosen": "0xA76304",
+   "expected": "0xA76304",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xA",
+   "va": "0x77BB80",
+   "type": 6,
+   "symbol": "__environ",
+   "candidates": [
+    "0x81E6D8"
+   ],
+   "chosen": "0x81E6D8",
+   "expected": "0x81E6D8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1C",
+   "va": "0x77BB92",
+   "type": 6,
+   "symbol": "__wenviron",
+   "candidates": [
+    "0x81E6E0"
+   ],
+   "chosen": "0x81E6E0",
+   "expected": "0x81E6E0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x23",
+   "va": "0x77BB99",
+   "type": 20,
+   "symbol": "___wtomb_environ",
+   "candidates": [
+    "0x77D5A1"
+   ],
+   "chosen": "0x77D5A1",
+   "expected": "0x1A04",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2D",
+   "va": "0x77BBA3",
+   "type": 6,
+   "symbol": "__environ",
+   "candidates": [
+    "0x81E6D8"
+   ],
+   "chosen": "0x81E6D8",
+   "expected": "0x81E6D8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x3F",
+   "va": "0x77BBB5",
+   "type": 20,
+   "symbol": "_strlen",
+   "candidates": [
+    "0x7702A0"
+   ],
+   "chosen": "0x7702A0",
+   "expected": "0xFFFF46E7",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x4A",
+   "va": "0x77BBC0",
+   "type": 20,
+   "symbol": "_strlen",
+   "candidates": [
+    "0x7702A0"
+   ],
+   "chosen": "0x7702A0",
+   "expected": "0xFFFF46DC",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x5F",
+   "va": "0x77BBD5",
+   "type": 20,
+   "symbol": "__mbsnbicoll",
+   "candidates": [
+    "0x77D553"
+   ],
+   "chosen": "0x77D553",
+   "expected": "0x197A",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

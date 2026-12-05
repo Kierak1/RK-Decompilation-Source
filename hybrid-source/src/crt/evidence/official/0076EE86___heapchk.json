@@ -1,0 +1,27 @@
+{
+ "address": "0x76EE86",
+ "symbol_requested": "__heapchk",
+ "original": {
+  "size": 143,
+  "sha256": "424aa98a0d0dd09ae9d6abd654541d63dacdffae63d12fe800d3c305d38786a5",
+  "bytes": "6a0c68e0197b00e87a180000c745e4feffffff833de852a7000375256a04e8121c0000598365fc00e85725000085c07d07c745e4fcffffff834dfcffe8350000006a006a00ff35e452a700ff152ca17a0085c07531ff1568a27a006a785e3bc6751de8d64a00008930e8c64a0000c70028000000eb106a04e8031b000059c3c745e4fcffffff8b45e4e833180000c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_heapchk.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_heapchk.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\heapchk.obj"
+ },
+ "object_symbol": "__heapchk",
+ "section": ".text",
+ "compiled": {
+  "size": 143,
+  "sha256": "2f9ee886bf2681be7466049d10967802cd44adad2026e512fa1b6b8fe0333423",
+  "extent": 143
+ },
+ "match": false,
+ "error": "unresolved symbol '___active_heap' at section+0x15",
+ "first_diff_offset": null
+}

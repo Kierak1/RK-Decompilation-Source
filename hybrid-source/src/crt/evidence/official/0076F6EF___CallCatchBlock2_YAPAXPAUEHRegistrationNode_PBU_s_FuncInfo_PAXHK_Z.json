@@ -1,0 +1,27 @@
+{
+ "address": "0x76F6EF",
+ "symbol_requested": "?_CallCatchBlock2@@YAPAXPAUEHRegistrationNode@@PBU_s_FuncInfo@@PAXHK@Z",
+ "original": {
+  "size": 89,
+  "sha256": "7d2c51500a15196c6c15597219e2e9c5047a4b1fa4eab35658ae5cdf7920da38",
+  "bytes": "558bec83ec18a1c88180008365e8008b4d088945f08b450c8945f48b451440c745ec2cf47600894df88945fc64a1000000008945e88d45e864a300000000ff751851ff7510e8b79500008bc88b45e864a3000000008bc1c9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_trnsctrl.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_trnsctrl.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\trnsctrl.obj"
+ },
+ "object_symbol": "?_CallCatchBlock2@@YAPAXPAUEHRegistrationNode@@PBU_s_FuncInfo@@PAXHK@Z",
+ "section": ".text",
+ "compiled": {
+  "size": 89,
+  "sha256": "8b730c2ffb90de0c6c70174b0e37d191f51c30dd0260193b2cee053e8bce87da",
+  "extent": 89
+ },
+ "match": false,
+ "error": "unresolved symbol '___security_cookie' at section+0x7",
+ "first_diff_offset": null
+}

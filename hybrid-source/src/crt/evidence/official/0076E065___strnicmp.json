@@ -1,0 +1,27 @@
+{
+ "address": "0x76E065",
+ "symbol_requested": "__strnicmp",
+ "original": {
+  "size": 127,
+  "sha256": "c66aba570dc6a841f4b9b87ec0e66cfb49f44fc48642aafafdecf2299d903629",
+  "bytes": "558bec5153e8774300008b58643b1d9c7c80007407e8941900008bd8837d10007458837b14007513ff7510ff750cff7508e87581000083c40ceb41568b7508578b7d0c0fb6065053e8d7e4ffff8945fc0fb607505346e8c9e4ffff83c41047ff4d108bc8740b837dfc007405394dfc74d28b45fc5f2bc15eeb0233c05bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_strnicmp.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_strnicmp.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\strnicmp.obj"
+ },
+ "object_symbol": "__strnicmp",
+ "section": ".text",
+ "compiled": {
+  "size": 127,
+  "sha256": "0b46e25c0a6ca9cdd34e603a33ffeece2a0e2fe62a4d0d541c8c5d23b702e274",
+  "extent": 127
+ },
+ "match": false,
+ "error": "unresolved symbol '___ptlocinfo' at section+0xF",
+ "first_diff_offset": null
+}

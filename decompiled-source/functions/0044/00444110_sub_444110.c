@@ -1,0 +1,27 @@
+int __cdecl sub_444110(_DWORD *a1)
+{
+  _DWORD *v1; // eax
+  int v2; // edx
+  int v3; // edi
+  _DWORD *v4; // eax
+  int v5; // edx
+  bool v6; // dl
+
+  v1 = (_DWORD *)(*a1 - 8);
+  *a1 = v1;
+  v2 = *(&dword_895128 + (unsigned __int16)*v1);
+  if ( v2 != 0 )
+    v3 = v2 + v1[1];
+  else
+    v3 = 0;
+  v4 = v1 - 2;
+  *a1 = v4;
+  v5 = *(&dword_895128 + (unsigned __int16)*v4);
+  if ( v5 != 0 )
+    v6 = v3 == v4[1] + v5;
+  else
+    v6 = v3 == 0;
+  *(_BYTE *)v4 = v6;
+  ++*a1;
+  return 0;
+}

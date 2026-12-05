@@ -1,0 +1,29 @@
+{
+ "address": "0x77D0E3",
+ "symbol_requested": "___addl",
+ "original": {
+  "size": 33,
+  "sha256": "9ad9cc8df8ebf35ebbe943dd8b812d655be7135aaacd923b81222838fc1c2ee2",
+  "bytes": "8b542404568b74240c8d0c3233c03bca72043bce730333c0408b542410890a5ec3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_mantold.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_mantold.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\mantold.obj"
+ },
+ "object_symbol": "___addl",
+ "section": ".text",
+ "compiled": {
+  "size": 33,
+  "sha256": "9ad9cc8df8ebf35ebbe943dd8b812d655be7135aaacd923b81222838fc1c2ee2",
+  "extent": 33,
+  "bytes": "8b542404568b74240c8d0c3233c03bca72043bce730333c0408b542410890a5ec3"
+ },
+ "relocated_sha256": "9ad9cc8df8ebf35ebbe943dd8b812d655be7135aaacd923b81222838fc1c2ee2",
+ "relocations": [],
+ "match": true,
+ "first_diff_offset": null
+}

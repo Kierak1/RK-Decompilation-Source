@@ -1,0 +1,59 @@
+{
+ "address": "0x77791C",
+ "symbol_requested": "__convertTOStoQNaN",
+ "original": {
+  "size": 25,
+  "sha256": "983954626e7e4981046dd12986e57824539971b0e871c0cce7de993a6e8e0de0",
+  "bytes": "a9000008007406b807000000c3dc0580287b00b801000000c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_common.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_common.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\common.obj"
+ },
+ "object_symbol": "__convertTOStoQNaN",
+ "section": ".text",
+ "compiled": {
+  "size": 25,
+  "sha256": "584c1765a9c12d4f84f136e055afb002802857a899619a463e5d7b6f9299f29b",
+  "extent": 25,
+  "bytes": "a9000008007406b807000000c3dc0580287b00b801000000c3"
+ },
+ "relocated_sha256": "983954626e7e4981046dd12986e57824539971b0e871c0cce7de993a6e8e0de0",
+ "relocations": [
+  {
+   "offset": "0xF",
+   "va": "0x77792B",
+   "type": 6,
+   "symbol": "One",
+   "candidates": [
+    "0x7AD9A8",
+    "0x7AD9C8",
+    "0x7B1680",
+    "0x7B18B0",
+    "0x7B18B8",
+    "0x7B2880",
+    "0x7B2AF0",
+    "0x7B3710",
+    "0x7B3B10",
+    "0x7B5B70",
+    "0x7B6390",
+    "0x7B6398",
+    "0x8083E4",
+    "0x808844",
+    "0xA78510",
+    "0xA78518",
+    "0xA788E0",
+    "0xA788E8"
+   ],
+   "chosen": "0x7B2880",
+   "expected": "0x7B2880",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

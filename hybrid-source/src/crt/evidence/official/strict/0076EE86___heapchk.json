@@ -1,0 +1,174 @@
+{
+ "address": "0x76EE86",
+ "symbol_requested": "__heapchk",
+ "original": {
+  "size": 143,
+  "sha256": "424aa98a0d0dd09ae9d6abd654541d63dacdffae63d12fe800d3c305d38786a5",
+  "bytes": "6a0c68e0197b00e87a180000c745e4feffffff833de852a7000375256a04e8121c0000598365fc00e85725000085c07d07c745e4fcffffff834dfcffe8350000006a006a00ff35e452a700ff152ca17a0085c07531ff1568a27a006a785e3bc6751de8d64a00008930e8c64a0000c70028000000eb106a04e8031b000059c3c745e4fcffffff8b45e4e833180000c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_heapchk.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_heapchk.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\heapchk.obj"
+ },
+ "object_symbol": "__heapchk",
+ "section": ".text",
+ "compiled": {
+  "size": 143,
+  "sha256": "2f9ee886bf2681be7466049d10967802cd44adad2026e512fa1b6b8fe0333423",
+  "extent": 143,
+  "bytes": "6a0c68e0197b00e87a180000c745e4feffffff833de852a7000375256a04e8121c0000598365fc00e85725000085c07d07c745e4fcffffff834dfcffe8350000006a006a00ff35e452a700ff152ca17a0085c07531ff1568a27a006a785e3bc6751de8d64a00008930e8c64a0000c70028000000eb106a04e8031b000059c3c745e4fcffffff8b45e4e833180000c3"
+ },
+ "relocated_sha256": "424aa98a0d0dd09ae9d6abd654541d63dacdffae63d12fe800d3c305d38786a5",
+ "relocations": [
+  {
+   "offset": "0x3",
+   "va": "0x76EE89",
+   "type": 6,
+   "symbol": "$T19916",
+   "candidates": [
+    "0x7B19E0"
+   ],
+   "chosen": "0x7B19E0",
+   "expected": "0x7B19E0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8",
+   "va": "0x76EE8E",
+   "type": 20,
+   "symbol": "__SEH_prolog",
+   "candidates": [
+    "0x77070C"
+   ],
+   "chosen": "0x77070C",
+   "expected": "0x187A",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x15",
+   "va": "0x76EE9B",
+   "type": 6,
+   "symbol": "___active_heap",
+   "candidates": [
+    "0xA752E8"
+   ],
+   "chosen": "0xA752E8",
+   "expected": "0xA752E8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1F",
+   "va": "0x76EEA5",
+   "type": 20,
+   "symbol": "__lock",
+   "candidates": [
+    "0x770ABB"
+   ],
+   "chosen": "0x770ABB",
+   "expected": "0x1C12",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x29",
+   "va": "0x76EEAF",
+   "type": 20,
+   "symbol": "___sbh_heap_check",
+   "candidates": [
+    "0x77140A"
+   ],
+   "chosen": "0x77140A",
+   "expected": "0x2557",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x47",
+   "va": "0x76EECD",
+   "type": 6,
+   "symbol": "__crtheap",
+   "candidates": [
+    "0xA752E4"
+   ],
+   "chosen": "0xA752E4",
+   "expected": "0xA752E4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x4D",
+   "va": "0x76EED3",
+   "type": 6,
+   "symbol": "__imp__HeapValidate@12",
+   "candidates": [
+    "0x7AA12C"
+   ],
+   "chosen": "0x7AA12C",
+   "expected": "0x7AA12C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x57",
+   "va": "0x76EEDD",
+   "type": 6,
+   "symbol": "__imp__GetLastError@0",
+   "candidates": [
+    "0x7AA268"
+   ],
+   "chosen": "0x7AA268",
+   "expected": "0x7AA268",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x63",
+   "va": "0x76EEE9",
+   "type": 20,
+   "symbol": "___doserrno",
+   "candidates": [
+    "0x7739C3"
+   ],
+   "chosen": "0x7739C3",
+   "expected": "0x4AD6",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x6A",
+   "va": "0x76EEF0",
+   "type": 20,
+   "symbol": "__errno",
+   "candidates": [
+    "0x7739BA"
+   ],
+   "chosen": "0x7739BA",
+   "expected": "0x4AC6",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x79",
+   "va": "0x76EEFF",
+   "type": 20,
+   "symbol": "__unlock",
+   "candidates": [
+    "0x770A06"
+   ],
+   "chosen": "0x770A06",
+   "expected": "0x1B03",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8A",
+   "va": "0x76EF10",
+   "type": 20,
+   "symbol": "__SEH_epilog",
+   "candidates": [
+    "0x770747"
+   ],
+   "chosen": "0x770747",
+   "expected": "0x1833",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

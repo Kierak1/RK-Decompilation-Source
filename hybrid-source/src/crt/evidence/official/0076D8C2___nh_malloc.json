@@ -1,0 +1,54 @@
+{
+ "address": "0x76D8C2",
+ "symbol_requested": "__nh_malloc",
+ "original": {
+  "size": 44,
+  "sha256": "33289aceb49a57514f20bef69813a90204275416a9648b94ea3bdda261af583c",
+  "bytes": "837c2404e07722ff742404e875ffffff85c0597516394424087410ff742404e89629000085c05975de33c0c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_malloc.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_malloc.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\malloc.obj"
+ },
+ "object_symbol": "__nh_malloc",
+ "section": ".text",
+ "compiled": {
+  "size": 44,
+  "sha256": "dbb3e472b55752a4522ce5ad849d314a7da2b8c9f63a5cacc72522d5c98b0d0e",
+  "extent": 44,
+  "bytes": "837c2404e07722ff742404e875ffffff85c0597516394424087410ff742404e89629000085c05975de33c0c3"
+ },
+ "relocated_sha256": "33289aceb49a57514f20bef69813a90204275416a9648b94ea3bdda261af583c",
+ "relocations": [
+  {
+   "offset": "0xC",
+   "va": "0x76D8CE",
+   "type": 20,
+   "symbol": "__heap_alloc",
+   "candidates": [
+    "0x76D847"
+   ],
+   "chosen": "0x76D847",
+   "expected": "0xFFFFFF75",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x20",
+   "va": "0x76D8E2",
+   "type": 20,
+   "symbol": "__callnewh",
+   "candidates": [
+    "0x77027C"
+   ],
+   "chosen": "0x77027C",
+   "expected": "0x2996",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

@@ -1,0 +1,27 @@
+{
+ "address": "0x76E136",
+ "symbol_requested": "__strlwr",
+ "original": {
+  "size": 276,
+  "sha256": "e6818b3806d949083c11c23965c2b6126dd9ea59a18c6227aaf5ac0fb212013d",
+  "bytes": "6a186850197b00e8ca25000033db895ddce89a4200008b70648975e43b359c7c8000740ae8b41800008bf08975e48b46143bc375288b45088bd038180f84c90000008a0a80f9417c0a80f95a7f0580c120880a42381a75eae9ae0000006a01ff760453536affff7508680001000050e85a45000083c4208945e03bc30f8486000000895dfc83c00383e0fce86a1100008965e88bfc897dd8834dfcffeb1733c040c38b65e8e89180000033db33ff834dfcff8b75e43bfb7516ff75e0e8f7f6ffff598bf8c745dc010000003bfb742d6a01ff7604ff75e0576affff75086800010000ff7614e8e444000083c42085c0740b57ff7508e8402600005959395ddc740757e823dcffff598b45088d65cce8fe240000c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_strlwr.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_strlwr.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\strlwr.obj"
+ },
+ "object_symbol": "__strlwr",
+ "section": ".text",
+ "compiled": {
+  "size": 276,
+  "sha256": "dadd5f7d27caeaab1759ea617ccd6687a8d183eafa0103df41335c35c235e26b",
+  "extent": 276
+ },
+ "match": false,
+ "error": "unresolved symbol '___ptlocinfo' at section+0x1E",
+ "first_diff_offset": null
+}

@@ -1,0 +1,42 @@
+{
+ "address": "0x7739BA",
+ "symbol_requested": "__errno",
+ "original": {
+  "size": 9,
+  "sha256": "c9cbefdd745a41e18211c8909146bbccced7ddca0a881b56387ccaaa9884817c",
+  "bytes": "e827eaffff83c008c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_dosmap.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_dosmap.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\dosmap.obj"
+ },
+ "object_symbol": "__errno",
+ "section": ".text",
+ "compiled": {
+  "size": 9,
+  "sha256": "6226b875dee6bb94294f3b1fe32bf09b8aaa4a6d0671775b484d1d50ba6138ca",
+  "extent": 9,
+  "bytes": "e827eaffff83c008c3"
+ },
+ "relocated_sha256": "c9cbefdd745a41e18211c8909146bbccced7ddca0a881b56387ccaaa9884817c",
+ "relocations": [
+  {
+   "offset": "0x1",
+   "va": "0x7739BB",
+   "type": 20,
+   "symbol": "__getptd",
+   "candidates": [
+    "0x7723E6"
+   ],
+   "chosen": "0x7723E6",
+   "expected": "0xFFFFEA27",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

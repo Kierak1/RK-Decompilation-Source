@@ -1,0 +1,79 @@
+{
+ "address": "0x76E810",
+ "symbol_requested": "__fwrite_lk",
+ "original": {
+  "size": 263,
+  "sha256": "90aec41e11cf8479b19518673a08216085b7e86d38836b9885bd15a3dd2f30bb",
+  "bytes": "558bec51518b450853578b7d0c0faf7d1085ff894508897df88bdf750733c0e9cb000000568b751466f7460c0c0174088b46188945fceb07c745fc001000008b4e0c81e10801000074298b460485c074223bd88bfb72028bf857ff7508ff36e8bc1a0000297e04013e83c40c2bdf017d08eb423b5dfc724285c9740b56e8ca54000085c059756c837dfc008bfb740933d28bc3f775fc2bfa57ff7508ff7610e85d84000083c40c83f8ff74520145082bd83bc772498b7df8eb298b45080fbe005650e84831000083f8ff59597425ff45088b46184b85c08945fc7f07c745fc0100000085db0f8554ffffff8b45105e5f5bc9c38bc72bc333d2f7750cebf0834e0c208b45f8ebee",
+  "size_source": "override"
+ },
+ "object": "src\\crt\\evidence\\obj\\__fwrite_lk.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "src\\crt\\evidence\\obj\\__fwrite_lk.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\fwrite.obj"
+ },
+ "object_symbol": "__fwrite_lk",
+ "section": ".text",
+ "compiled": {
+  "size": 263,
+  "sha256": "b766dafd6a3f0aa1fb210b4fba7a44d9c31ae4a219be360a5e20bfdfd6c7162f",
+  "extent": 263,
+  "bytes": "558bec51518b450853578b7d0c0faf7d1085ff894508897df88bdf750733c0e9cb000000568b751466f7460c0c0174088b46188945fceb07c745fc001000008b4e0c81e10801000074298b460485c074223bd88bfb72028bf857ff7508ff36e8bc1a0000297e04013e83c40c2bdf017d08eb423b5dfc724285c9740b56e8ca54000085c059756c837dfc008bfb740933d28bc3f775fc2bfa57ff7508ff7610e85d84000083c40c83f8ff74520145082bd83bc772498b7df8eb298b45080fbe005650e84831000083f8ff59597425ff45088b46184b85c08945fc7f07c745fc0100000085db0f8554ffffff8b45105e5f5bc9c38bc72bc333d2f7750cebf0834e0c208b45f8ebee"
+ },
+ "relocated_sha256": "90aec41e11cf8479b19518673a08216085b7e86d38836b9885bd15a3dd2f30bb",
+ "relocations": [
+  {
+   "offset": "0x60",
+   "va": "0x76E870",
+   "type": 20,
+   "symbol": "_memcpy",
+   "candidates": [
+    "0x76B9C0",
+    "0x770330"
+   ],
+   "chosen": "0x770330",
+   "expected": "0x1ABC",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x7E",
+   "va": "0x76E88E",
+   "type": 20,
+   "symbol": "__flush",
+   "candidates": [
+    "0x773D5C"
+   ],
+   "chosen": "0x773D5C",
+   "expected": "0x54CA",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xA0",
+   "va": "0x76E8B0",
+   "type": 20,
+   "symbol": "__write",
+   "candidates": [
+    "0x776D11"
+   ],
+   "chosen": "0x776D11",
+   "expected": "0x845D",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xC3",
+   "va": "0x76E8D3",
+   "type": 20,
+   "symbol": "__flsbuf",
+   "candidates": [
+    "0x771A1F"
+   ],
+   "chosen": "0x771A1F",
+   "expected": "0x3148",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

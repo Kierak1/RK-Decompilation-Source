@@ -1,0 +1,27 @@
+{
+ "address": "0x77A566",
+ "symbol_requested": "___crtInitCritSecAndSpinCount",
+ "original": {
+  "size": 139,
+  "sha256": "479ec5bb8c936c3c28602cf576dc413b9513f649f80cec0c14737eb9441e0cc9",
+  "bytes": "6a106880677b00e89a61ffffa17ceb810085c07537833db8e68100017424682c057e00ff15b0a17a0085c074156858677b0050ff1530a17a00a37ceb810085c0750ab856a57700a37ceb81008365fc00ff750cff7508ffd08945e0eb248b45ec8b008b008945e433c040c38b65e8817de4170000c075086a08ff158ca17a0033c0834dfcffe85761ffffc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_initcrit.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_initcrit.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\initcrit.obj"
+ },
+ "object_symbol": "___crtInitCritSecAndSpinCount",
+ "section": ".text",
+ "compiled": {
+  "size": 139,
+  "sha256": "2730ad81688f8e789833dd7d2a8048bfd9e4e26f51a09d0d2161ff3b4123cc43",
+  "extent": 139
+ },
+ "match": false,
+ "error": "unresolved symbol '?__crtInitCritSecAndSpinCount@?1??0@@9@9' at section+0xD",
+ "first_diff_offset": null
+}

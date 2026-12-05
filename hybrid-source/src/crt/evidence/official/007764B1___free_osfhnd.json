@@ -1,0 +1,27 @@
+{
+ "address": "0x7764B1",
+ "symbol_requested": "__free_osfhnd",
+ "original": {
+  "size": 127,
+  "sha256": "0f5e6dda5d123187fabcb004044862314533d7c566d5762cdf124744d73e1950",
+  "bytes": "8b4c24043b0da051a700565773588bc1c1f8058d3c85c051a7008bc183e01f8d34c08b07c1e60203c6f640040174378338ff7432833d047c800001751f33c02bc87410497408497513506af4eb08506af5eb03506af6ff151ca27a008b07830c06ff33c0eb16e89ed4ffffc70009000000e89cd4ffff83200083c8ff5f5ec3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_osfinfo.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_osfinfo.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\osfinfo.obj"
+ },
+ "object_symbol": "__free_osfhnd",
+ "section": ".text",
+ "compiled": {
+  "size": 127,
+  "sha256": "b6c7ff64a5313e7c0da2f0019a76de74019c00718522f9a50e130371d9815b78",
+  "extent": 127
+ },
+ "match": false,
+ "error": "unresolved symbol '__nhandle' at section+0x6",
+ "first_diff_offset": null
+}

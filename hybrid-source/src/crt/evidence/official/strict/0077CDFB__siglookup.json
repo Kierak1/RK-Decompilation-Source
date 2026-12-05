@@ -1,0 +1,42 @@
+{
+ "address": "0x77CDFB",
+ "symbol_requested": "_siglookup",
+ "original": {
+  "size": 46,
+  "sha256": "f9e8f0e0b04cd5976094680929902f5918b8d683865f409b6d3e8ea32aac6bee",
+  "bytes": "8b0dac8380008bc257397004740d8d3c4983c00c8d3cba3bc772ee8d0c498d0c8a3bc15f7305397004740233c0c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_winsig.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_winsig.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\winsig.obj"
+ },
+ "object_symbol": "_siglookup",
+ "section": ".text",
+ "compiled": {
+  "size": 46,
+  "sha256": "4160bfb93625938f8e5080070557bdfbac4afc5b155b394de5ade839a82f9ac9",
+  "extent": 46,
+  "bytes": "8b0dac8380008bc257397004740d8d3c4983c00c8d3cba3bc772ee8d0c498d0c8a3bc15f7305397004740233c0c3"
+ },
+ "relocated_sha256": "f9e8f0e0b04cd5976094680929902f5918b8d683865f409b6d3e8ea32aac6bee",
+ "relocations": [
+  {
+   "offset": "0x2",
+   "va": "0x77CDFD",
+   "type": 6,
+   "symbol": "__XcptActTabCount",
+   "candidates": [
+    "0x8083AC"
+   ],
+   "chosen": "0x8083AC",
+   "expected": "0x8083AC",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

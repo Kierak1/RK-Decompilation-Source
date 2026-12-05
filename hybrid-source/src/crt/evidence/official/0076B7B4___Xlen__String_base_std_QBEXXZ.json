@@ -1,0 +1,27 @@
+{
+ "address": "0x76B7B4",
+ "symbol_requested": "?_Xlen@_String_base@std@@QBEXXZ",
+ "original": {
+  "size": 64,
+  "sha256": "dab1589e6f95c60366b35193919964af4704ebeb638a51525128dbeb6c049144",
+  "bytes": "b85b247900e87a40000083ec4468a4177b008d4dd8e82266c9ff8365fc008d45d8508d4db0e8a25ec9ff68384c7e008d45b050c745b078177b00e87a4e0000cc",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcpmt.lib_build_intel_mt_obj_string.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcpmt.lib_build_intel_mt_obj_string.obj",
+  "library": "libcpmt.lib",
+  "member": "build\\intel\\mt_obj\\string.obj"
+ },
+ "object_symbol": "?_Xlen@_String_base@std@@QBEXXZ",
+ "section": ".text",
+ "compiled": {
+  "size": 64,
+  "sha256": "69816891d2230c11fac14b5615e16a5cc38cbdad85f42da831f1515ad4452cdf",
+  "extent": 64
+ },
+ "match": false,
+ "error": "unresolved symbol '__ehhandler$?_Xlen@_String_base@std@@QBEXXZ' at section+0x1",
+ "first_diff_offset": null
+}

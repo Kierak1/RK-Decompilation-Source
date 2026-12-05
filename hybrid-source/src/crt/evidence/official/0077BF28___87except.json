@@ -1,0 +1,27 @@
+{
+ "address": "0x77BF28",
+ "symbol_requested": "__87except",
+ "original": {
+  "size": 248,
+  "sha256": "7503a9e57bbb682b6b42b8fc8d335119d7f61a9bc77f4d50089508e051a66c9e",
+  "bytes": "558bec83e4f081ec84000000a1c8818000898424800000008b45100fb70853568b750c8b064857894c240c742b48742448741d48741648741f484874074875746a10eb16c70601000000eb686a12eb0a6a11eb066a04eb026a085b518d7e185753e8d4beffff83c40c85c075478b450883f810741183f816740c83f81d740783642450feeb158b4c2450dd461083e1e3dd5c244083c903894c2450578d4e085150538d44241c508d44242450e8e4bbffff83c41868ffff0000ff742410e8d9c3ffff833e0859597414833d6087800000750b56e8fc1ffdff85c0597508ff36e87ac0ffff598b8c248c000000e80292ffff5f5e5b8be55dc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_87except.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_87except.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\87except.obj"
+ },
+ "object_symbol": "__87except",
+ "section": ".text",
+ "compiled": {
+  "size": 248,
+  "sha256": "1ceed1f09d2d47463f8ee553cf967cf626d8e805fb8d4730e189cfb0d753a9a2",
+  "extent": 248
+ },
+ "match": false,
+ "error": "unresolved symbol '___security_cookie' at section+0xD",
+ "first_diff_offset": null
+}

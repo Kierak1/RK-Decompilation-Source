@@ -1,0 +1,51 @@
+[
+ {
+  "start": 4641794,
+  "end": 4641828,
+  "size": 34,
+  "kind": "jump_table_data",
+  "owner": null
+ },
+ {
+  "start": 4764382,
+  "end": 4764412,
+  "size": 30,
+  "kind": "jump_table_data",
+  "owner": null
+ },
+ {
+  "start": 4811698,
+  "end": 4811876,
+  "size": 178,
+  "kind": "jump_table_data",
+  "owner": null
+ },
+ {
+  "start": 6126074,
+  "end": 6126104,
+  "size": 30,
+  "kind": "jump_table_data",
+  "owner": null
+ },
+ {
+  "start": 6937128,
+  "end": 6937152,
+  "size": 24,
+  "kind": "jump_table",
+  "owner": null
+ },
+ {
+  "start": 6937152,
+  "end": 6937314,
+  "size": 162,
+  "kind": "data",
+  "owner": null
+ },
+ {
+  "start": 7055124,
+  "end": 7055296,
+  "size": 172,
+  "kind": "jump_table",
+  "owner": 7054432
+ }
+]

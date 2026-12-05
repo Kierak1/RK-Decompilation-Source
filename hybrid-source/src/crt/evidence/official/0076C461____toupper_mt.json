@@ -1,0 +1,54 @@
+{
+ "address": "0x76C461",
+ "symbol_requested": "___toupper_mt",
+ "original": {
+  "size": 201,
+  "sha256": "108839ad4beddbca4a1e2578cabda72642c4cbb8c992b3c933478e1f0b3dbad6",
+  "bytes": "558bec51538b5d0c568b7508837e14000f84a0000000837e2400740983fb7f0f869100000081fb000100007322837e28017e0e6a025356e8f061000083c40ceb0a8b46480fb6045883e00285c074748b56488bc3c1f8080fb6c8f6444a0180740f6a02884508885d09c6450a0058eb0a33c0885d08c6450900406a01ff76048d4dfc6a0351508d4508506800020000ff7614e80c62000083c42085c0742583f80175060fb645fceb1c0fb64dfd33c08a65fc0bc1eb0f83fb617c0883fb7a8d43e07e028bc35e5bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_toupper.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_toupper.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\toupper.obj"
+ },
+ "object_symbol": "___toupper_mt",
+ "section": ".text",
+ "compiled": {
+  "size": 201,
+  "sha256": "1c82ceb3259be8722a4bdb890d72e71063761c1b938d2dcf491c0a7ddeecbd43",
+  "extent": 201,
+  "bytes": "558bec51538b5d0c568b7508837e14000f84a0000000837e2400740983fb7f0f869100000081fb000100007322837e28017e0e6a025356e8f061000083c40ceb0a8b46480fb6045883e00285c074748b56488bc3c1f8080fb6c8f6444a0180740f6a02884508885d09c6450a0058eb0a33c0885d08c6450900406a01ff76048d4dfc6a0351508d4508506800020000ff7614e80c62000083c42085c0742583f80175060fb645fceb1c0fb64dfd33c08a65fc0bc1eb0f83fb617c0883fb7a8d43e07e028bc35e5bc9c3"
+ },
+ "relocated_sha256": "108839ad4beddbca4a1e2578cabda72642c4cbb8c992b3c933478e1f0b3dbad6",
+ "relocations": [
+  {
+   "offset": "0x38",
+   "va": "0x76C499",
+   "type": 20,
+   "symbol": "___isctype_mt",
+   "candidates": [
+    "0x77268D"
+   ],
+   "chosen": "0x77268D",
+   "expected": "0x61F0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x93",
+   "va": "0x76C4F4",
+   "type": 20,
+   "symbol": "___crtLCMapStringA",
+   "candidates": [
+    "0x772704"
+   ],
+   "chosen": "0x772704",
+   "expected": "0x620C",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

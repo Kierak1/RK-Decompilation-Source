@@ -1,0 +1,13 @@
+{
+ "address": "0x777889",
+ "match": false,
+ "error": "symbol 'chsifnegret' not found uniquely in object (code symbols: __trandisp1, __trandisp2, _$$$00003)",
+ "first_diff_offset": null,
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_87disp.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_87disp.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\87disp.obj"
+ }
+}

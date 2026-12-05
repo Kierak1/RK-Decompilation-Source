@@ -1,0 +1,27 @@
+{
+ "address": "0x76D604",
+ "symbol_requested": "_towupper",
+ "original": {
+  "size": 67,
+  "sha256": "9f4c04bcf7e9ce083961dd6a051b4d10093806df9bac58fee0bab753a302ed61",
+  "bytes": "e8dd4d00008b40643b059c7c80007405e8fa23000083781400751b8b442404663d6100720d663d7a0077070fb7c083e820c30fb7c0c3ff74240450e85fffffff5959c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_towupper.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_towupper.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\towupper.obj"
+ },
+ "object_symbol": "_towupper",
+ "section": ".text",
+ "compiled": {
+  "size": 67,
+  "sha256": "da4c0956f1f48e6d47bda92afbafa1b7606742e1a5aa5ae9e589ee4fb5944591",
+  "extent": 67
+ },
+ "match": false,
+ "error": "unresolved symbol '___ptlocinfo' at section+0xA",
+ "first_diff_offset": null
+}

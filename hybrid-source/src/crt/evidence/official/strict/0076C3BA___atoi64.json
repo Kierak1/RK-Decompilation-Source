@@ -1,0 +1,90 @@
+{
+ "address": "0x76C3BA",
+ "symbol_requested": "__atoi64",
+ "original": {
+  "size": 167,
+  "sha256": "ecce17127b969832748acafd5b2e23a32c97c3b235c148c64b174a8bf14b5c27",
+  "bytes": "53555657e8236000008b78643b3d9c7c80007407e8403600008bf88b742414837f28010fb6067e0e6a085057e8a262000083c40ceb0a8b4f480fb6044183e00885c0740346ebd80fb63e4683ff2d8bdf740583ff2b75040fb63e4633c033d283ff307c0a83ff397f0583ef30eb0383cfff83ffff74206a006a0a5250e8d53b00008bc88bea8bc70fb63e9903c813ea8bc18bd546ebc95f5e5d83fb2d5b7507f7d883d200f7dac3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_atox.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_atox.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\atox.obj"
+ },
+ "object_symbol": "__atoi64",
+ "section": ".text",
+ "compiled": {
+  "size": 167,
+  "sha256": "419b88f5abc90dedb1b84e9627eaa0c331bb64557bfa025dee8e32125763d407",
+  "extent": 167,
+  "bytes": "53555657e8236000008b78643b3d9c7c80007407e8403600008bf88b742414837f28010fb6067e0e6a085057e8a262000083c40ceb0a8b4f480fb6044183e00885c0740346ebd80fb63e4683ff2d8bdf740583ff2b75040fb63e4633c033d283ff307c0a83ff397f0583ef30eb0383cfff83ffff74206a006a0a5250e8d53b00008bc88bea8bc70fb63e9903c813ea8bc18bd546ebc95f5e5d83fb2d5b7507f7d883d200f7dac3"
+ },
+ "relocated_sha256": "ecce17127b969832748acafd5b2e23a32c97c3b235c148c64b174a8bf14b5c27",
+ "relocations": [
+  {
+   "offset": "0x5",
+   "va": "0x76C3BF",
+   "type": 20,
+   "symbol": "__getptd",
+   "candidates": [
+    "0x7723E6"
+   ],
+   "chosen": "0x7723E6",
+   "expected": "0x6023",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xE",
+   "va": "0x76C3C8",
+   "type": 6,
+   "symbol": "___ptlocinfo",
+   "candidates": [
+    "0x807C9C"
+   ],
+   "chosen": "0x807C9C",
+   "expected": "0x807C9C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x15",
+   "va": "0x76C3CF",
+   "type": 20,
+   "symbol": "___updatetlocinfo",
+   "candidates": [
+    "0x76FA13"
+   ],
+   "chosen": "0x76FA13",
+   "expected": "0x3640",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2D",
+   "va": "0x76C3E7",
+   "type": 20,
+   "symbol": "___isctype_mt",
+   "candidates": [
+    "0x77268D"
+   ],
+   "chosen": "0x77268D",
+   "expected": "0x62A2",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x7D",
+   "va": "0x76C437",
+   "type": 20,
+   "symbol": "__allmul",
+   "candidates": [
+    "0x770010"
+   ],
+   "chosen": "0x770010",
+   "expected": "0x3BD5",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

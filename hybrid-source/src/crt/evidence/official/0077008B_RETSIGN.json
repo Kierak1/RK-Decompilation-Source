@@ -1,0 +1,64 @@
+{
+ "address": "0x77008B",
+ "symbol_requested": "RETSIGN",
+ "original": {
+  "size": 6,
+  "sha256": "50aa8b0f37435e1702a33385edb6072ae50e99d14869b536e56f7d8bc73d93e9",
+  "bytes": "c1fa1f8bc2c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_llshr.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_llshr.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\llshr.obj"
+ },
+ "object_symbol": "__allshr",
+ "section": ".text",
+ "compiled": {
+  "size": 6,
+  "sha256": "e7ac327abdd5a35f4ddf2f5c09c07c55dad814f6c427c46f639ca13278f9dec9",
+  "extent": 6,
+  "bytes": "80f940731680"
+ },
+ "relocated_sha256": "e7ac327abdd5a35f4ddf2f5c09c07c55dad814f6c427c46f639ca13278f9dec9",
+ "relocations": [],
+ "match": false,
+ "first_diff_offset": 0,
+ "first_diff": {
+  "original": "c1fa1f8bc2c3",
+  "compiled": "80f940731680"
+ },
+ "disassembly": {
+  "original": [
+   {
+    "address": "0x77008B",
+    "bytes": "c1fa1f",
+    "text": "sar edx, 0x1f"
+   },
+   {
+    "address": "0x77008E",
+    "bytes": "8bc2",
+    "text": "mov eax, edx"
+   },
+   {
+    "address": "0x770090",
+    "bytes": "c3",
+    "text": "ret"
+   }
+  ],
+  "compiled": [
+   {
+    "address": "0x77008B",
+    "bytes": "80f940",
+    "text": "cmp cl, 0x40"
+   },
+   {
+    "address": "0x77008E",
+    "bytes": "7316",
+    "text": "jae 0x7700a6"
+   }
+  ]
+ }
+}

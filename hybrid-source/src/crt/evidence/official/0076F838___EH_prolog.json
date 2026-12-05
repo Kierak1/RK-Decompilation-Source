@@ -1,0 +1,29 @@
+{
+ "address": "0x76F838",
+ "symbol_requested": "__EH_prolog",
+ "original": {
+  "size": 31,
+  "sha256": "7f8b0849af9dd6f8eaa8c1e19d51a2bbb461b2c4c14fa3f213efa88cd3a7fc95",
+  "bytes": "6aff5064a100000000508b44240c64892500000000896c240c8d6c240c50c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_ehprolog.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_ehprolog.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\ehprolog.obj"
+ },
+ "object_symbol": "__EH_prolog",
+ "section": ".text",
+ "compiled": {
+  "size": 31,
+  "sha256": "7f8b0849af9dd6f8eaa8c1e19d51a2bbb461b2c4c14fa3f213efa88cd3a7fc95",
+  "extent": 31,
+  "bytes": "6aff5064a100000000508b44240c64892500000000896c240c8d6c240c50c3"
+ },
+ "relocated_sha256": "7f8b0849af9dd6f8eaa8c1e19d51a2bbb461b2c4c14fa3f213efa88cd3a7fc95",
+ "relocations": [],
+ "match": true,
+ "first_diff_offset": null
+}

@@ -1,0 +1,27 @@
+{
+ "address": "0x770BE3",
+ "symbol_requested": "___sbh_heap_init",
+ "original": {
+  "size": 72,
+  "sha256": "e32acbac470eb2f7d3103adb82346ade6754f06cb37f5b4abbd16c15037ba910",
+  "bytes": "68400100006a00ff35e452a700ff1598a27a0085c0a3d052a7007501c38b4c24048325c852a700008325cc52a70000a3d852a70033c0890dd452a700c705dc52a7001000000040c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sbheap.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sbheap.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\sbheap.obj"
+ },
+ "object_symbol": "___sbh_heap_init",
+ "section": ".text",
+ "compiled": {
+  "size": 72,
+  "sha256": "9c4d08c5048641176ebc5e03e3cc5653b292b8b415f19d88bed67b1cd2f450b4",
+  "extent": 72
+ },
+ "match": false,
+ "error": "unresolved symbol '__crtheap' at section+0x9",
+ "first_diff_offset": null
+}

@@ -1,0 +1,42 @@
+{
+ "address": "0x76C73D",
+ "symbol_requested": "_fopen",
+ "original": {
+  "size": 19,
+  "sha256": "aa45455e25880e364e3e9320219a11b0abd29670a804ea6e62048615d33a2d1f",
+  "bytes": "6a40ff74240cff74240ce895ffffff83c40cc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_fopen.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_fopen.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\fopen.obj"
+ },
+ "object_symbol": "_fopen",
+ "section": ".text",
+ "compiled": {
+  "size": 19,
+  "sha256": "e064c39b844aea7a268282c734fd851941ae2648b95ae9545b4d423a54976c32",
+  "extent": 19,
+  "bytes": "6a40ff74240cff74240ce895ffffff83c40cc3"
+ },
+ "relocated_sha256": "aa45455e25880e364e3e9320219a11b0abd29670a804ea6e62048615d33a2d1f",
+ "relocations": [
+  {
+   "offset": "0xB",
+   "va": "0x76C748",
+   "type": 20,
+   "symbol": "__fsopen",
+   "candidates": [
+    "0x76C6E1"
+   ],
+   "chosen": "0x76C6E1",
+   "expected": "0xFFFFFF95",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

@@ -1,0 +1,27 @@
+{
+ "address": "0x76DFEB",
+ "symbol_requested": "_clock",
+ "original": {
+  "size": 67,
+  "sha256": "afc671345cab5c5f3d30a32a265365372dea8a2fa7a5f0227e9208fe4a84ab7b",
+  "bytes": "558bec5151578d45f850ff159ca17a006a016a006a00ff75fce8072000002b0500e781008b4df81b1504e7810033ff5703c1681027000013d75250e8a57900005fc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_clock.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_clock.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\clock.obj"
+ },
+ "object_symbol": "_clock",
+ "section": ".text",
+ "compiled": {
+  "size": 67,
+  "sha256": "8f0f693fedc52032a82a189c10a602733a2342219f385075bf0444653bcf28d8",
+  "extent": 67
+ },
+ "match": false,
+ "error": "unresolved symbol '_start_tics' at section+0x20",
+ "first_diff_offset": null
+}

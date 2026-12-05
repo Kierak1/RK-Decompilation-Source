@@ -1,0 +1,174 @@
+{
+ "address": "0x77747F",
+ "symbol_requested": "__setargv",
+ "original": {
+  "size": 162,
+  "sha256": "2a89a6051c4aa196a94f78da17175ee39461b27ca25584278041b36d639e51bf",
+  "bytes": "558bec515153565733ff393d1063a7007505e8a1d9ffff6804010000bea8e981005657c605acea810000ff1524a17a00a1ec52a7003bc78935e8e6810074078038008bd875028bde8d45fc50578d75f833c98bc3e83bfeffff8b75fc8b45f8c1e60203c650e80564ffff8bf883c40c85ff750583c8ffeb258d45fc508d0c3e578d75f88bc3e80afeffff8b45fc4859a3cce6810059893dd0e6810033c05f5e5bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_stdargv.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_stdargv.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\stdargv.obj"
+ },
+ "object_symbol": "__setargv",
+ "section": ".text",
+ "compiled": {
+  "size": 162,
+  "sha256": "aef76496da9a30859be37e114eb13a2f3b95b2c4cf56d574edf473e4bef7f87e",
+  "extent": 162,
+  "bytes": "558bec515153565733ff393d1063a7007505e8a1d9ffff6804010000bea8e981005657c605acea810000ff1524a17a00a1ec52a7003bc78935e8e6810074078038008bd875028bde8d45fc50578d75f833c98bc3e83bfeffff8b75fc8b45f8c1e60203c650e80564ffff8bf883c40c85ff750583c8ffeb258d45fc508d0c3e578d75f88bc3e80afeffff8b45fc4859a3cce6810059893dd0e6810033c05f5e5bc9c3"
+ },
+ "relocated_sha256": "2a89a6051c4aa196a94f78da17175ee39461b27ca25584278041b36d639e51bf",
+ "relocations": [
+  {
+   "offset": "0xC",
+   "va": "0x77748B",
+   "type": 6,
+   "symbol": "___mbctype_initialized",
+   "candidates": [
+    "0xA76310"
+   ],
+   "chosen": "0xA76310",
+   "expected": "0xA76310",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x13",
+   "va": "0x777492",
+   "type": 20,
+   "symbol": "___initmbctable",
+   "candidates": [
+    "0x774E37"
+   ],
+   "chosen": "0x774E37",
+   "expected": "0xFFFFD9A1",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1D",
+   "va": "0x77749C",
+   "type": 6,
+   "symbol": "?_pgmname@?1??_setargv@@9@9",
+   "candidates": [
+    "0x81E9A8"
+   ],
+   "chosen": "0x81E9A8",
+   "expected": "0x81E9A8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x25",
+   "va": "0x7774A4",
+   "type": 6,
+   "symbol": "?_pgmname@?1??_setargv@@9@9",
+   "candidates": [
+    "0x81E9A8"
+   ],
+   "chosen": "0x81E9A8",
+   "expected": "0x81EAAC",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2C",
+   "va": "0x7774AB",
+   "type": 6,
+   "symbol": "__imp__GetModuleFileNameA@12",
+   "candidates": [
+    "0x7AA124"
+   ],
+   "chosen": "0x7AA124",
+   "expected": "0x7AA124",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x31",
+   "va": "0x7774B0",
+   "type": 6,
+   "symbol": "__acmdln",
+   "candidates": [
+    "0xA752EC"
+   ],
+   "chosen": "0xA752EC",
+   "expected": "0xA752EC",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x39",
+   "va": "0x7774B8",
+   "type": 6,
+   "symbol": "__pgmptr",
+   "candidates": [
+    "0x81E6E8"
+   ],
+   "chosen": "0x81E6E8",
+   "expected": "0x81E6E8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x55",
+   "va": "0x7774D4",
+   "type": 20,
+   "symbol": "_parse_cmdline",
+   "candidates": [
+    "0x777313"
+   ],
+   "chosen": "0x777313",
+   "expected": "0xFFFFFE3B",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x66",
+   "va": "0x7774E5",
+   "type": 20,
+   "symbol": "_malloc",
+   "candidates": [
+    "0x76D8EE"
+   ],
+   "chosen": "0x76D8EE",
+   "expected": "0xFFFF6405",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x86",
+   "va": "0x777505",
+   "type": 20,
+   "symbol": "_parse_cmdline",
+   "candidates": [
+    "0x777313"
+   ],
+   "chosen": "0x777313",
+   "expected": "0xFFFFFE0A",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x90",
+   "va": "0x77750F",
+   "type": 6,
+   "symbol": "___argc",
+   "candidates": [
+    "0x81E6CC"
+   ],
+   "chosen": "0x81E6CC",
+   "expected": "0x81E6CC",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x97",
+   "va": "0x777516",
+   "type": 6,
+   "symbol": "___argv",
+   "candidates": [
+    "0x81E6D0"
+   ],
+   "chosen": "0x81E6D0",
+   "expected": "0x81E6D0",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

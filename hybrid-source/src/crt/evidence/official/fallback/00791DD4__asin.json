@@ -1,0 +1,42 @@
+{
+ "address": "0x791DD4",
+ "symbol_requested": "_asin",
+ "original": {
+  "size": 9,
+  "sha256": "f4b589f7dd64f2a59938c7ee819b7ef0d044cb702e7d785a0a4479ffc478e71e",
+  "bytes": "8d542404e8585bfeff",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_asin.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_asin.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\asin.obj"
+ },
+ "object_symbol": "_asin",
+ "section": ".text",
+ "compiled": {
+  "size": 9,
+  "sha256": "a27b5e8562d59f4ca65c682917712a8017909ef91183fca89ca3b5e7b69e936a",
+  "extent": 9,
+  "bytes": "8d542404e8585bfeff"
+ },
+ "relocated_sha256": "f4b589f7dd64f2a59938c7ee819b7ef0d044cb702e7d785a0a4479ffc478e71e",
+ "relocations": [
+  {
+   "offset": "0x5",
+   "va": "0x791DD9",
+   "type": 20,
+   "symbol": "__fload_withFB",
+   "candidates": [
+    "0x777935"
+   ],
+   "chosen": "0x777935",
+   "expected": "0xFFFE5B58",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

@@ -1,0 +1,27 @@
+{
+ "address": "0x76B838",
+ "symbol_requested": "?_Nomemory@std@@YAXXZ",
+ "original": {
+  "size": 97,
+  "sha256": "78cd3f9160654e62b8d50e60ccf6c2196601892d2c985068d7dbccf9ca8a0906",
+  "bytes": "558bec83ec10f605ace681000156beb8177b00752d830dace68100018d45fc50b9a0e68100c745fcc0177b00e8a5040000686e9f7a008935a0e68100e8380700005968a0e681008d4df0e8c404000068284c7e008d45f0508975f0e8d54d0000cc",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcpmt.lib_build_intel_mt_obj_nomemory.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcpmt.lib_build_intel_mt_obj_nomemory.obj",
+  "library": "libcpmt.lib",
+  "member": "build\\intel\\mt_obj\\nomemory.obj"
+ },
+ "object_symbol": "?_Nomemory@std@@YAXXZ",
+ "section": ".text",
+ "compiled": {
+  "size": 97,
+  "sha256": "5f1ee4a684180edb6060c233b7dcf34cd93790422f3f653c1c413c1f76ebfe8b",
+  "extent": 97
+ },
+ "match": false,
+ "error": "unresolved symbol '?$S1@?1??_Nomemory@std@@YAXXZ@4IA' at section+0x8",
+ "first_diff_offset": null
+}

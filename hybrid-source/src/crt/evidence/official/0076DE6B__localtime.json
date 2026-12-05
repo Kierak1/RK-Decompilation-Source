@@ -1,0 +1,27 @@
+{
+ "address": "0x76DE6B",
+ "symbol_requested": "_localtime",
+ "original": {
+  "size": 384,
+  "sha256": "2f3e13b099401895eaeadb054511d96b4f636c5123dda309924b931ca4e69bb8",
+  "bytes": "558bec568b7508833e007d0733c0e932010000e8f28100008b063d80f403007e583d7f0bfc7f7d512b05e08180008945088d450850e85a820000833de481800000598bf00f84f900000056e80682000085c0590f84ea000000a1e88180002945088d450850e82a8200008bf059c7462001000000e9ca00000056e815820000833de481800000598bf0742856e8c581000085c059741d8b062b05e88180002b05e0818000894508c74620010000008b4508eb0b8b062b05e0818000894508536a3c59998bd9f7fb85d289167d0703d18916294d088b4508998bd9f7fb03460489450899f7fb5b85d28956047d0983c23c895604294d088b450899f7f96a185903460889450899f7f985d28956087d0803d1895608294d088b45086a189959f7f98bc885c9894d087e1f8b461803c1996a0759f7f98956188b450801460c8b450801461c8bc65e5dc37df98b46188d440807996a0759f7f98956188b450801460c8b460c85c07fd683c01fff4e1489460cc7461c6c010000c746100b000000ebc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_localtim.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_localtim.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\localtim.obj"
+ },
+ "object_symbol": "_localtime",
+ "section": ".text",
+ "compiled": {
+  "size": 384,
+  "sha256": "351d1ef7100ec68875bf24dd04dc6dc6576d9fd39894c7f0dea0cfdf3e314c9c",
+  "extent": 384
+ },
+ "match": false,
+ "error": "unresolved symbol '__timezone' at section+0x2A",
+ "first_diff_offset": null
+}

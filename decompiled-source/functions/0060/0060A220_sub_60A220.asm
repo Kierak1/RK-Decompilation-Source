@@ -1,0 +1,2 @@
+0060A220|or      eax, 0FFFFFFFFh
+0060A223|retn

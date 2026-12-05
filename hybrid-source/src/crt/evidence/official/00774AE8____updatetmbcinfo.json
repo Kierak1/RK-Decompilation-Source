@@ -1,0 +1,27 @@
+{
+ "address": "0x774AE8",
+ "symbol_requested": "___updatetmbcinfo",
+ "original": {
+  "size": 111,
+  "sha256": "31bb9ac6f45f3385c6020982dd938c0220c8ceabc754ecc63a3a1e7704cf071b",
+  "bytes": "6a106830237b00e818bcffff6a0de8c0bfffff598365fc00e8e1d8ffff8bf8897de08b77608975e43b35744fa700742285f6740bff0e750756e83a73ffff59a1744fa7008947608b35744fa7008975e4ff06834dfcffe80b0000008bc6e8fdbbffffc38b75e46a0de8b1beffff59c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mbctype.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mbctype.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\mbctype.obj"
+ },
+ "object_symbol": "___updatetmbcinfo",
+ "section": ".text",
+ "compiled": {
+  "size": 111,
+  "sha256": "875bdc7176a7f49e4a56045a592e8f10890617274711e2afacfe14a2f7ab420a",
+  "extent": 111
+ },
+ "match": false,
+ "error": "unresolved symbol '___ptmbcinfo' at section+0x2A",
+ "first_diff_offset": null
+}

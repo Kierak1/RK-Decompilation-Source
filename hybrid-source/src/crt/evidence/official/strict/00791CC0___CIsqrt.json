@@ -1,0 +1,42 @@
+{
+ "address": "0x791CC0",
+ "symbol_requested": "__CIsqrt",
+ "original": {
+  "size": 20,
+  "sha256": "5ccad5cdfff5adca08a671a44d22e24c7a9886710642059cc3e115750d8e1ab1",
+  "bytes": "83ec0cdd1424e8ad5cfeffe80d00000083c40cc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_sqrt.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_sqrt.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\sqrt.obj"
+ },
+ "object_symbol": "__CIsqrt",
+ "section": ".text",
+ "compiled": {
+  "size": 20,
+  "sha256": "c4a0662e17a3631bfc9587252d0297358e5a5c3b1734eb3931e747bd3501536d",
+  "extent": 20,
+  "bytes": "83ec0cdd1424e8ad5cfeffe80d00000083c40cc3"
+ },
+ "relocated_sha256": "5ccad5cdfff5adca08a671a44d22e24c7a9886710642059cc3e115750d8e1ab1",
+ "relocations": [
+  {
+   "offset": "0x7",
+   "va": "0x791CC7",
+   "type": 20,
+   "symbol": "__checkTOS_withFB",
+   "candidates": [
+    "0x777978"
+   ],
+   "chosen": "0x777978",
+   "expected": "0xFFFE5CAD",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

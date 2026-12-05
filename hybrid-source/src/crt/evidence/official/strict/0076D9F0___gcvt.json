@@ -1,0 +1,102 @@
+{
+ "address": "0x76D9F0",
+ "symbol_requested": "__gcvt",
+ "original": {
+  "size": 168,
+  "sha256": "4f7ceb27a9698597cc80224aee98c2b75bfe0f226f1814f7ddec9fee966f9848",
+  "bytes": "558bec83ec2ca1c88180008945fc568d45e4508d45d450ff750cff7508e8517f00008b48048b45108d51ff83c41083faff7c1b8d70ff3bd67f142bc150ff75148d450850e8237d000083c40ceb136a004850ff75148d450850e8067c000083c4108bf0eb093a0dd08180007407408a0884c975f18a084084c97420eb0680f9657407408a0884c975f48bd04880383074fa8a0a404284c9880875f68b4dfc8bc65ee885770000c9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_gcvt.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_gcvt.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\gcvt.obj"
+ },
+ "object_symbol": "__gcvt",
+ "section": ".text",
+ "compiled": {
+  "size": 168,
+  "sha256": "00d6df8748bbdce0f9da156e8374699464ba5cf7ddeba9be3c9c4dfc20a1e160",
+  "extent": 168,
+  "bytes": "558bec83ec2ca1c88180008945fc568d45e4508d45d450ff750cff7508e8517f00008b48048b45108d51ff83c41083faff7c1b8d70ff3bd67f142bc150ff75148d450850e8237d000083c40ceb136a004850ff75148d450850e8067c000083c4108bf0eb093a0dd08180007407408a0884c975f18a084084c97420eb0680f9657407408a0884c975f48bd04880383074fa8a0a404284c9880875f68b4dfc8bc65ee885770000c9c3"
+ },
+ "relocated_sha256": "4f7ceb27a9698597cc80224aee98c2b75bfe0f226f1814f7ddec9fee966f9848",
+ "relocations": [
+  {
+   "offset": "0x7",
+   "va": "0x76D9F7",
+   "type": 6,
+   "symbol": "___security_cookie",
+   "candidates": [
+    "0x8081C8"
+   ],
+   "chosen": "0x8081C8",
+   "expected": "0x8081C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1E",
+   "va": "0x76DA0E",
+   "type": 20,
+   "symbol": "__fltout2",
+   "candidates": [
+    "0x775963"
+   ],
+   "chosen": "0x775963",
+   "expected": "0x7F51",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x45",
+   "va": "0x76DA35",
+   "type": 20,
+   "symbol": "__cftof",
+   "candidates": [
+    "0x77575C"
+   ],
+   "chosen": "0x77575C",
+   "expected": "0x7D23",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x5A",
+   "va": "0x76DA4A",
+   "type": 20,
+   "symbol": "__cftoe",
+   "candidates": [
+    "0x775654"
+   ],
+   "chosen": "0x775654",
+   "expected": "0x7C06",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x67",
+   "va": "0x76DA57",
+   "type": 6,
+   "symbol": "___decimal_point",
+   "candidates": [
+    "0x8081D0"
+   ],
+   "chosen": "0x8081D0",
+   "expected": "0x8081D0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xA2",
+   "va": "0x76DA92",
+   "type": 20,
+   "symbol": "@__security_check_cookie@4",
+   "candidates": [
+    "0x77521B"
+   ],
+   "chosen": "0x77521B",
+   "expected": "0x7785",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

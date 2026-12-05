@@ -1,0 +1,27 @@
+{
+ "address": "0x76F133",
+ "symbol_requested": "__cfltcvt_init",
+ "original": {
+  "size": 56,
+  "sha256": "24e6d6445bcabcd31500a91b9daac21bda62b20b08d7137bb7f897ff3310153c",
+  "bytes": "b858587700a3b0838000c705b4838000e6547700c705b88380004b557700c705bc838000aa547700c705c083800031557700a3c4838000c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_fpinit.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_fpinit.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\fpinit.obj"
+ },
+ "object_symbol": "__cfltcvt_init",
+ "section": ".text",
+ "compiled": {
+  "size": 56,
+  "sha256": "b5fc725fd5f879c4a73ab35dcb8f0d90489f697eec8bb2a5410476e3ec835259",
+  "extent": 56
+ },
+ "match": false,
+ "error": "unresolved symbol '__cfltcvt_tab' at section+0x6",
+ "first_diff_offset": null
+}

@@ -1,0 +1,29 @@
+{
+ "address": "0x779070",
+ "symbol_requested": "_memcmp",
+ "original": {
+  "size": 82,
+  "sha256": "22aa2e259212ca81a6b01977acbf6e2c9978b19fdbc6b4097209c68aec87aab3",
+  "bytes": "8b44240c85c0744a8b54240456578bf28b7c24100bd783e2037438a90100000074118a0e3a0f755883c60183c70183e801741d8a0e8a1738d175458a4e018a570138d1753b83c70283c60283e80275e35f5e",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_memcmp.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_memcmp.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\memcmp.obj"
+ },
+ "object_symbol": "_memcmp",
+ "section": ".text",
+ "compiled": {
+  "size": 82,
+  "sha256": "22aa2e259212ca81a6b01977acbf6e2c9978b19fdbc6b4097209c68aec87aab3",
+  "extent": 82,
+  "bytes": "8b44240c85c0744a8b54240456578bf28b7c24100bd783e2037438a90100000074118a0e3a0f755883c60183c70183e801741d8a0e8a1738d175458a4e018a570138d1753b83c70283c60283e80275e35f5e"
+ },
+ "relocated_sha256": "22aa2e259212ca81a6b01977acbf6e2c9978b19fdbc6b4097209c68aec87aab3",
+ "relocations": [],
+ "match": true,
+ "first_diff_offset": null
+}

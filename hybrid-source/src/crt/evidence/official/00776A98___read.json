@@ -1,0 +1,27 @@
+{
+ "address": "0x776A98",
+ "symbol_requested": "__read",
+ "original": {
+  "size": 171,
+  "sha256": "e59dd6b9b1d5e6680cbc18aef3edd3a44aa1f8353c956e942c5fe20f01390e89",
+  "bytes": "6a0c6818247b00e8689cffff8b5d083b1da051a70073788bc3c1f8058d3c85c051a7008bc383e01f8d34c0c1e6028b07f644300401745853e89cfaffff598365fc008b07f6443004017414ff7510ff750c53e8cefdffff83c40c8945e4eb17e8beceffffc70009000000e8bcceffff832000834de4ff834dfcffe8080000008b45e4eb218b5d0853e8ecfaffff59c3e88eceffffc70009000000e88cceffff83200083c8ffe8059cffffc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_read.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_read.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\read.obj"
+ },
+ "object_symbol": "__read",
+ "section": ".text",
+ "compiled": {
+  "size": 171,
+  "sha256": "3f7401748946f4da82a190267edb4257a6d1a479ecb0f5b3febe4e94a2660ffb",
+  "extent": 171
+ },
+ "match": false,
+ "error": "unresolved symbol '__nhandle' at section+0x11",
+ "first_diff_offset": null
+}

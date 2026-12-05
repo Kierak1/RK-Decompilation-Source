@@ -1,0 +1,54 @@
+{
+ "address": "0x76D133",
+ "symbol_requested": "__vsnprintf",
+ "original": {
+  "size": 86,
+  "sha256": "c71766cbcadf6524ac1641c4aa9b8d9a2809c9a2ad8ea691acb30e831f9a8da5",
+  "bytes": "558bec83ec208b450c568b750857ff75148945e4ff75108d45e050c745ec420000008975e88975e0e8664a000083c40c85f68bf8741aff4de478088b45e0c60000eb0d8d45e0506a00e89e48000059598bc75f5ec9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_vsnprint.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_vsnprint.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\vsnprint.obj"
+ },
+ "object_symbol": "__vsnprintf",
+ "section": ".text",
+ "compiled": {
+  "size": 86,
+  "sha256": "d3b1d1035f78da22a57623237ef03f2915b135519447e3060df0946fdcc27177",
+  "extent": 86,
+  "bytes": "558bec83ec208b450c568b750857ff75148945e4ff75108d45e050c745ec420000008975e88975e0e8664a000083c40c85f68bf8741aff4de478088b45e0c60000eb0d8d45e0506a00e89e48000059598bc75f5ec9c3"
+ },
+ "relocated_sha256": "c71766cbcadf6524ac1641c4aa9b8d9a2809c9a2ad8ea691acb30e831f9a8da5",
+ "relocations": [
+  {
+   "offset": "0x29",
+   "va": "0x76D15C",
+   "type": 20,
+   "symbol": "__output",
+   "candidates": [
+    "0x771BC6"
+   ],
+   "chosen": "0x771BC6",
+   "expected": "0x4A66",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x4A",
+   "va": "0x76D17D",
+   "type": 20,
+   "symbol": "__flsbuf",
+   "candidates": [
+    "0x771A1F"
+   ],
+   "chosen": "0x771A1F",
+   "expected": "0x489E",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

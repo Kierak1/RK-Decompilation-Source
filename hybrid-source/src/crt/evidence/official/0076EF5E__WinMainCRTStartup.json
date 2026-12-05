@@ -1,0 +1,27 @@
+{
+ "address": "0x76EF5E",
+ "symbol_requested": "_WinMainCRTStartup",
+ "original": {
+  "size": 469,
+  "sha256": "5e8198e89cb60f236d65da5316c05123f090a3bebe9329b687377a4e84e5009d",
+  "bytes": "6a6068f0197b00e8a2170000bf940000008bc7e8ba0300008965e88bf4893e56ff1528a17a008b4e10890db8e681008b4604a3c4e681008b56088915c8e681008b760c81e6ff7f00008935bce6810083f902740c81ce008000008935bce68100c1e00803c2a3c0e6810033f6568b3db0a17a00ffd76681384d5a751f8b483c03c881395045000075120fb741183d0b010000741f3d0b02000074058975e4eb2783b9840000000e76f233c039b1f8000000eb0e8379740e76e233c039b1e80000000f95c08945e46a01e8661b00005985c075086a1ce802ffffff59e86035000085c075086a10e8f1feffff59e8764e00008975fce85a53000085c07d086a1be8b3feffff59ff1548a27a00a3ec52a700e8ae840000a308e78100e80284000085c07d086a08e88dfeffff59e8be81000085c07d086a09e87cfeffff596a01e898daffff598945d83bc6740750e866feffff598975bc8d459050ff15c8a17a00e82d8100008945e0f645bc0174060fb745c0eb036a0a5850ff75e05656ffd750e8bec6f5ff8bf8897dd43975e4750657e874dbffffe891dbffffeb2b8b45ec8b088b09894ddc5051e8817f00005959c38b65e88b7ddc837de400750657e858dbffffe873dbffff834dfcff8bc78d6584e815160000c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_wincrt0.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_wincrt0.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\wincrt0.obj"
+ },
+ "object_symbol": "_WinMainCRTStartup",
+ "section": ".text",
+ "compiled": {
+  "size": 469,
+  "sha256": "30849bbbd7773bbe50c5988f45b09d15a2b2793a7c097ab3481cd3cd624b0e47",
+  "extent": 469
+ },
+ "match": false,
+ "error": "unresolved symbol '__osplatform' at section+0x2B",
+ "first_diff_offset": null
+}

@@ -1,0 +1,50 @@
+// Fallback naked assembly for 0x004698E0 (sub_4698E0).
+extern "C" void sub_469A50();
+extern "C" void sub_469C20();
+extern "C" void sub_76B750();
+
+extern "C" __declspec(naked) void sub_4698E0()
+{
+    __asm
+    {
+        push ebx
+        mov ebx, eax
+        mov eax, dword ptr [ebx+10h]
+        mov ecx, dword ptr [ebx+8]
+        inc eax
+        cmp ecx, eax
+        push esi
+        ja L4698F6
+        push 1
+        call sub_469A50
+        L4698F6:
+        mov esi, dword ptr [ebx+0Ch]
+        mov edx, dword ptr [ebx+10h]
+        mov eax, dword ptr [ebx+8]
+        add esi, edx
+        cmp eax, esi
+        ja L469907
+        sub esi, eax
+        L469907:
+        mov ecx, dword ptr [ebx+4]
+        cmp dword ptr [ecx+esi*4], 0
+        jnz L469920
+        push 74h
+        call sub_76B750
+        mov edx, dword ptr [ebx+4]
+        add esp, 4
+        mov dword ptr [edx+esi*4], eax
+        L469920:
+        mov eax, dword ptr [ebx+4]
+        mov ecx, dword ptr [eax+esi*4]
+        push ecx
+        call sub_469C20
+        mov eax, dword ptr [ebx+10h]
+        add esp, 4
+        inc eax
+        pop esi
+        mov dword ptr [ebx+10h], eax
+        pop ebx
+        ret
+    }
+}

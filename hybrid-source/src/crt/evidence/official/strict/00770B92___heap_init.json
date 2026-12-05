@@ -1,0 +1,114 @@
+{
+ "address": "0x770B92",
+ "symbol_requested": "__heap_init",
+ "original": {
+  "size": 81,
+  "sha256": "4e8c635ae1c28bc6d8e315afc2e6327be4585700a6f98409ddfc85c467e68e42",
+  "bytes": "33c0394424046a000f94c0680010000050ff15d8a17a0085c0a3e452a700742ae8c1ffffff83f803a3e852a700751e68f8030000e81800000085c059750fff35e452a700ff15d4a17a0033c0c333c040c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_heapinit.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_heapinit.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\heapinit.obj"
+ },
+ "object_symbol": "__heap_init",
+ "section": ".text",
+ "compiled": {
+  "size": 81,
+  "sha256": "9d1baae2150613beccb9c6e91e5a5de3886b317c0da98873420906907216d652",
+  "extent": 81,
+  "bytes": "33c0394424046a000f94c0680010000050ff15d8a17a0085c0a3e452a700742ae8c1ffffff83f803a3e852a700751e68f8030000e81800000085c059750fff35e452a700ff15d4a17a0033c0c333c040c3"
+ },
+ "relocated_sha256": "4e8c635ae1c28bc6d8e315afc2e6327be4585700a6f98409ddfc85c467e68e42",
+ "relocations": [
+  {
+   "offset": "0x13",
+   "va": "0x770BA5",
+   "type": 6,
+   "symbol": "__imp__HeapCreate@12",
+   "candidates": [
+    "0x7AA1D8"
+   ],
+   "chosen": "0x7AA1D8",
+   "expected": "0x7AA1D8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1A",
+   "va": "0x770BAC",
+   "type": 6,
+   "symbol": "__crtheap",
+   "candidates": [
+    "0xA752E4"
+   ],
+   "chosen": "0xA752E4",
+   "expected": "0xA752E4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x21",
+   "va": "0x770BB3",
+   "type": 20,
+   "symbol": "___heap_select",
+   "candidates": [
+    "0x770B78"
+   ],
+   "chosen": "0x770B78",
+   "expected": "0xFFFFFFC1",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x29",
+   "va": "0x770BBB",
+   "type": 6,
+   "symbol": "___active_heap",
+   "candidates": [
+    "0xA752E8"
+   ],
+   "chosen": "0xA752E8",
+   "expected": "0xA752E8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x35",
+   "va": "0x770BC7",
+   "type": 20,
+   "symbol": "___sbh_heap_init",
+   "candidates": [
+    "0x770BE3"
+   ],
+   "chosen": "0x770BE3",
+   "expected": "0x18",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x40",
+   "va": "0x770BD2",
+   "type": 6,
+   "symbol": "__crtheap",
+   "candidates": [
+    "0xA752E4"
+   ],
+   "chosen": "0xA752E4",
+   "expected": "0xA752E4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x46",
+   "va": "0x770BD8",
+   "type": 6,
+   "symbol": "__imp__HeapDestroy@4",
+   "candidates": [
+    "0x7AA1D4"
+   ],
+   "chosen": "0x7AA1D4",
+   "expected": "0x7AA1D4",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

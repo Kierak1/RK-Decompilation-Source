@@ -1,0 +1,155 @@
+{
+ "address": "0x7742DE",
+ "symbol_requested": "__floor_default",
+ "original": {
+  "size": 211,
+  "sha256": "dbeff4e256d152059a76a69368cb2a24df3f4ed992a14bd699c72fc1677378af",
+  "bytes": "558bec51515356beffff000056ff359c808000e8cd400000dd450859598bd88b450e516625f07f663df07f51dd1c247555e89237000085c059597e2d83f8027e1a83f8037523dd4508535151dd1c246a0be8453e000083c410eb745653e883400000dd45085959eb66dd450853dc0580167b0083ec10dd5c2408dd4508dd1c246a0b6a08eb41e8776b0000dd5df8dd450859dd45f859dae9dfe0f6c4447a0e5653e83f400000dd45f85959eb22f6c32075eddd45f85383ec10dd5c2408dd4508dd1c246a0b6a10e8813e000083c41c5e5bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_floor.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_floor.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\floor.obj"
+ },
+ "object_symbol": "__floor_default",
+ "section": ".text",
+ "compiled": {
+  "size": 211,
+  "sha256": "8ffa322c75ee12e7f90550ae832f835313895ed51467b3226f0954b0dc2c8fa4",
+  "extent": 211,
+  "bytes": "558bec51515356beffff000056ff359c808000e8cd400000dd450859598bd88b450e516625f07f663df07f51dd1c247555e89237000085c059597e2d83f8027e1a83f8037523dd4508535151dd1c246a0be8453e000083c410eb745653e883400000dd45085959eb66dd450853dc0580167b0083ec10dd5c2408dd4508dd1c246a0b6a08eb41e8776b0000dd5df8dd450859dd45f859dae9dfe0f6c4447a0e5653e83f400000dd45f85959eb22f6c32075eddd45f85383ec10dd5c2408dd4508dd1c246a0b6a10e8813e000083c41c5e5bc9c3"
+ },
+ "relocated_sha256": "dbeff4e256d152059a76a69368cb2a24df3f4ed992a14bd699c72fc1677378af",
+ "relocations": [
+  {
+   "offset": "0xF",
+   "va": "0x7742ED",
+   "type": 6,
+   "symbol": "_newcw",
+   "candidates": [
+    "0x80809C"
+   ],
+   "chosen": "0x80809C",
+   "expected": "0x80809C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x14",
+   "va": "0x7742F2",
+   "type": 20,
+   "symbol": "__ctrlfp",
+   "candidates": [
+    "0x7783C3"
+   ],
+   "chosen": "0x7783C3",
+   "expected": "0x40CD",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x32",
+   "va": "0x774310",
+   "type": 20,
+   "symbol": "__sptype",
+   "candidates": [
+    "0x777AA6"
+   ],
+   "chosen": "0x777AA6",
+   "expected": "0x3792",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x52",
+   "va": "0x774330",
+   "type": 20,
+   "symbol": "__handle_qnan1",
+   "candidates": [
+    "0x778179"
+   ],
+   "chosen": "0x778179",
+   "expected": "0x3E45",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x5E",
+   "va": "0x77433C",
+   "type": 20,
+   "symbol": "__ctrlfp",
+   "candidates": [
+    "0x7783C3"
+   ],
+   "chosen": "0x7783C3",
+   "expected": "0x4083",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x6F",
+   "va": "0x77434D",
+   "type": 6,
+   "symbol": "__real@3ff0000000000000",
+   "candidates": [
+    "0x7AD9A8",
+    "0x7AD9C8",
+    "0x7B1680",
+    "0x7B18B0",
+    "0x7B18B8",
+    "0x7B2880",
+    "0x7B2AF0",
+    "0x7B3710",
+    "0x7B3B10",
+    "0x7B5B70",
+    "0x7B6390",
+    "0x7B6398",
+    "0x8083E4",
+    "0x808844",
+    "0xA78510",
+    "0xA78518",
+    "0xA788E0",
+    "0xA788E8"
+   ],
+   "chosen": "0x7B1680",
+   "expected": "0x7B1680",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x87",
+   "va": "0x774365",
+   "type": 20,
+   "symbol": "__frnd",
+   "candidates": [
+    "0x77AEE0"
+   ],
+   "chosen": "0x77AEE0",
+   "expected": "0x6B77",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xA2",
+   "va": "0x774380",
+   "type": 20,
+   "symbol": "__ctrlfp",
+   "candidates": [
+    "0x7783C3"
+   ],
+   "chosen": "0x7783C3",
+   "expected": "0x403F",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xC8",
+   "va": "0x7743A6",
+   "type": 20,
+   "symbol": "__except1",
+   "candidates": [
+    "0x77822B"
+   ],
+   "chosen": "0x77822B",
+   "expected": "0x3E81",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

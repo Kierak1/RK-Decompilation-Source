@@ -1,0 +1,1820 @@
+[
+ {
+  "module": "WININET",
+  "ea": 8037360,
+  "name": "HttpQueryInfoA",
+  "ordinal": 0
+ },
+ {
+  "module": "WININET",
+  "ea": 8037364,
+  "name": "InternetCloseHandle",
+  "ordinal": 0
+ },
+ {
+  "module": "WININET",
+  "ea": 8037368,
+  "name": "InternetOpenA",
+  "ordinal": 0
+ },
+ {
+  "module": "WININET",
+  "ea": 8037372,
+  "name": "InternetGetConnectedState",
+  "ordinal": 0
+ },
+ {
+  "module": "WININET",
+  "ea": 8037376,
+  "name": "InternetReadFile",
+  "ordinal": 0
+ },
+ {
+  "module": "WININET",
+  "ea": 8037380,
+  "name": "InternetOpenUrlA",
+  "ordinal": 0
+ },
+ {
+  "module": "IMM32",
+  "ea": 8036488,
+  "name": "ImmGetContext",
+  "ordinal": 0
+ },
+ {
+  "module": "IMM32",
+  "ea": 8036492,
+  "name": "ImmGetCompositionStringA",
+  "ordinal": 0
+ },
+ {
+  "module": "IMM32",
+  "ea": 8036496,
+  "name": "ImmGetCompositionStringW",
+  "ordinal": 0
+ },
+ {
+  "module": "IMM32",
+  "ea": 8036500,
+  "name": "ImmGetProperty",
+  "ordinal": 0
+ },
+ {
+  "module": "IMM32",
+  "ea": 8036504,
+  "name": "ImmGetConversionStatus",
+  "ordinal": 0
+ },
+ {
+  "module": "IMM32",
+  "ea": 8036508,
+  "name": "ImmSetCompositionWindow",
+  "ordinal": 0
+ },
+ {
+  "module": "IMM32",
+  "ea": 8036512,
+  "name": "ImmNotifyIME",
+  "ordinal": 0
+ },
+ {
+  "module": "IMM32",
+  "ea": 8036516,
+  "name": "ImmReleaseContext",
+  "ordinal": 0
+ },
+ {
+  "module": "d3d8",
+  "ea": 8037576,
+  "name": "Direct3DCreate8",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036524,
+  "name": "VirtualAlloc",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036528,
+  "name": "GetSystemInfo",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036532,
+  "name": "GetFileSize",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036536,
+  "name": "MapViewOfFile",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036540,
+  "name": "UnmapViewOfFile",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036544,
+  "name": "CreateFileMappingA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036548,
+  "name": "CopyFileA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036552,
+  "name": "DeleteFileA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036556,
+  "name": "GetTimeFormatA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036560,
+  "name": "GetDateFormatA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036564,
+  "name": "GetLocaleInfoA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036568,
+  "name": "GlobalLock",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036572,
+  "name": "GlobalAlloc",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036576,
+  "name": "WideCharToMultiByte",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036580,
+  "name": "lstrcpynW",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036584,
+  "name": "lstrlenW",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036588,
+  "name": "GlobalUnlock",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036592,
+  "name": "GlobalFree",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036596,
+  "name": "OutputDebugStringA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036600,
+  "name": "WaitForSingleObject",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036604,
+  "name": "Sleep",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036608,
+  "name": "CreateEventA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036612,
+  "name": "FindFirstFileA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036616,
+  "name": "FindClose",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036620,
+  "name": "SetFilePointer",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036624,
+  "name": "SetEndOfFile",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036628,
+  "name": "WriteFile",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036632,
+  "name": "ReadFile",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036636,
+  "name": "GlobalMemoryStatus",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036640,
+  "name": "GetDiskFreeSpaceA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036644,
+  "name": "GetModuleFileNameA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036648,
+  "name": "GetVersionExA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036652,
+  "name": "HeapValidate",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036656,
+  "name": "GetProcAddress",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036660,
+  "name": "LoadLibraryA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036664,
+  "name": "GetCurrentThreadId",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036668,
+  "name": "GetCurrentProcessId",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036672,
+  "name": "CreateSemaphoreA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036676,
+  "name": "ReleaseSemaphore",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036680,
+  "name": "CreateMutexA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036684,
+  "name": "QueryPerformanceCounter",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036688,
+  "name": "GetFullPathNameA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036692,
+  "name": "GetDriveTypeA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036696,
+  "name": "SetHandleCount",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036700,
+  "name": "FileTimeToSystemTime",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036704,
+  "name": "GetTickCount",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036708,
+  "name": "CreateDirectoryA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036712,
+  "name": "RemoveDirectoryA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036716,
+  "name": "MoveFileA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036720,
+  "name": "FindNextFileA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036724,
+  "name": "FileTimeToLocalFileTime",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036728,
+  "name": "FindResourceA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036732,
+  "name": "FreeResource",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036736,
+  "name": "lstrlenA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036740,
+  "name": "LoadResource",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036744,
+  "name": "SizeofResource",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036748,
+  "name": "SetLastError",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036752,
+  "name": "LockResource",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036756,
+  "name": "GetTempPathA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036760,
+  "name": "SetErrorMode",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036764,
+  "name": "GetSystemTimeAsFileTime",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036768,
+  "name": "GetVolumeInformationA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036772,
+  "name": "GetLogicalDriveStringsA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036776,
+  "name": "IsProcessorFeaturePresent",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036780,
+  "name": "CreateFileW",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036784,
+  "name": "GetModuleHandleA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036788,
+  "name": "HeapSize",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036792,
+  "name": "HeapReAlloc",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036796,
+  "name": "GetFileInformationByHandle",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036800,
+  "name": "PeekNamedPipe",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036804,
+  "name": "GetFileType",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036808,
+  "name": "GetStartupInfoA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036812,
+  "name": "RtlUnwind",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036816,
+  "name": "RaiseException",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036820,
+  "name": "HeapDestroy",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036824,
+  "name": "HeapCreate",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036828,
+  "name": "IsBadWritePtr",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036832,
+  "name": "TlsAlloc",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036836,
+  "name": "TlsFree",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036840,
+  "name": "TlsSetValue",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036844,
+  "name": "TerminateProcess",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036848,
+  "name": "TlsGetValue",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036852,
+  "name": "LCMapStringA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036856,
+  "name": "LCMapStringW",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036860,
+  "name": "GetStdHandle",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036864,
+  "name": "GetStringTypeA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036868,
+  "name": "GetStringTypeW",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036872,
+  "name": "GetACP",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036876,
+  "name": "GetOEMCP",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036880,
+  "name": "GetCPInfo",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036884,
+  "name": "GetTimeZoneInformation",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036888,
+  "name": "VirtualProtect",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036892,
+  "name": "SetStdHandle",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036896,
+  "name": "UnhandledExceptionFilter",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036900,
+  "name": "FreeEnvironmentStringsA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036904,
+  "name": "GetEnvironmentStrings",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036908,
+  "name": "FreeEnvironmentStringsW",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036912,
+  "name": "GetEnvironmentStringsW",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036916,
+  "name": "ExitProcess",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036920,
+  "name": "MultiByteToWideChar",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036924,
+  "name": "GetLocalTime",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036928,
+  "name": "GetCurrentDirectoryA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036932,
+  "name": "SetCurrentDirectoryA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036936,
+  "name": "GetCommandLineA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036940,
+  "name": "CreateThread",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036944,
+  "name": "GetSystemTime",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036948,
+  "name": "CloseHandle",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036952,
+  "name": "DeleteCriticalSection",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036956,
+  "name": "GetFileTime",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036960,
+  "name": "SetFileAttributesA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036964,
+  "name": "EnterCriticalSection",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036968,
+  "name": "GetLastError",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036972,
+  "name": "GetFileAttributesA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036976,
+  "name": "LeaveCriticalSection",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036980,
+  "name": "TerminateThread",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036984,
+  "name": "InitializeCriticalSection",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036988,
+  "name": "SystemTimeToFileTime",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036992,
+  "name": "CreateFileA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8036996,
+  "name": "SetUnhandledExceptionFilter",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8037000,
+  "name": "InterlockedExchange",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8037004,
+  "name": "VirtualFree",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8037008,
+  "name": "HeapFree",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8037012,
+  "name": "GetCurrentProcess",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8037016,
+  "name": "HeapAlloc",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8037020,
+  "name": "VirtualQuery",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8037024,
+  "name": "lstrcpyA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8037028,
+  "name": "lstrcatA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8037032,
+  "name": "IsBadReadPtr",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8037036,
+  "name": "IsBadCodePtr",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8037040,
+  "name": "CompareStringA",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8037044,
+  "name": "CompareStringW",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8037048,
+  "name": "FlushFileBuffers",
+  "ordinal": 0
+ },
+ {
+  "module": "KERNEL32",
+  "ea": 8037052,
+  "name": "SetEnvironmentVariableA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037068,
+  "name": "EndPaint",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037072,
+  "name": "ClientToScreen",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037076,
+  "name": "DestroyWindow",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037080,
+  "name": "SetCursor",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037084,
+  "name": "RegisterClassExA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037088,
+  "name": "PostQuitMessage",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037092,
+  "name": "SetCapture",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037096,
+  "name": "GetKeyState",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037100,
+  "name": "GetFocus",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037104,
+  "name": "LoadMenuA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037108,
+  "name": "CreateCursor",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037112,
+  "name": "MessageBeep",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037116,
+  "name": "EnumDisplaySettingsA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037120,
+  "name": "WindowFromPoint",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037124,
+  "name": "SendMessageA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037128,
+  "name": "BeginPaint",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037132,
+  "name": "SetScrollRange",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037136,
+  "name": "GetScrollRange",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037140,
+  "name": "TranslateMessage",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037144,
+  "name": "GetForegroundWindow",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037148,
+  "name": "MapVirtualKeyA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037152,
+  "name": "SetRect",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037156,
+  "name": "SetWindowLongA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037160,
+  "name": "InvalidateRect",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037164,
+  "name": "GetWindowLongA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037168,
+  "name": "CreateWindowExA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037172,
+  "name": "SetScrollPos",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037176,
+  "name": "PeekMessageA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037180,
+  "name": "EnableMenuItem",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037184,
+  "name": "SetClassLongA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037188,
+  "name": "DefWindowProcA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037192,
+  "name": "DestroyCursor",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037196,
+  "name": "GetDesktopWindow",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037200,
+  "name": "SetWindowPos",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037204,
+  "name": "SetMenu",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037208,
+  "name": "ShowScrollBar",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037212,
+  "name": "DispatchMessageA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037216,
+  "name": "AdjustWindowRectEx",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037220,
+  "name": "ReleaseCapture",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037224,
+  "name": "ShowCursor",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037228,
+  "name": "GetSystemMetrics",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037232,
+  "name": "SetWindowTextA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037236,
+  "name": "LoadImageA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037240,
+  "name": "DestroyMenu",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037244,
+  "name": "SetMenuItemInfoA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037248,
+  "name": "LoadCursorA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037252,
+  "name": "ChangeDisplaySettingsA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037256,
+  "name": "GetScrollPos",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037260,
+  "name": "CheckMenuItem",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037264,
+  "name": "SetFocus",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037268,
+  "name": "ShowWindow",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037272,
+  "name": "FindWindowA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037276,
+  "name": "MessageBoxW",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037280,
+  "name": "CloseClipboard",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037284,
+  "name": "GetKeyboardLayout",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037288,
+  "name": "GetClipboardData",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037292,
+  "name": "OpenClipboard",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037296,
+  "name": "SetClipboardData",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037300,
+  "name": "GetWindowRect",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037304,
+  "name": "MessageBoxA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037308,
+  "name": "ClipCursor",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037312,
+  "name": "ValidateRect",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037316,
+  "name": "GetClassLongA",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037320,
+  "name": "ScreenToClient",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037324,
+  "name": "GetClientRect",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037328,
+  "name": "GetIconInfo",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037332,
+  "name": "GetDC",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037336,
+  "name": "ReleaseDC",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037340,
+  "name": "GetCursorPos",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037344,
+  "name": "IsCharAlphaNumericW",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037348,
+  "name": "CharUpperW",
+  "ordinal": 0
+ },
+ {
+  "module": "USER32",
+  "ea": 8037352,
+  "name": "EmptyClipboard",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036384,
+  "name": "GetSystemPaletteEntries",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036388,
+  "name": "SetStretchBltMode",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036392,
+  "name": "SelectPalette",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036396,
+  "name": "RealizePalette",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036400,
+  "name": "Rectangle",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036404,
+  "name": "CreateCompatibleBitmap",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036408,
+  "name": "GetPaletteEntries",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036412,
+  "name": "UnrealizeObject",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036416,
+  "name": "CreatePalette",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036420,
+  "name": "SetPixel",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036424,
+  "name": "CreatePen",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036428,
+  "name": "StretchBlt",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036432,
+  "name": "GetDeviceCaps",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036436,
+  "name": "LineTo",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036440,
+  "name": "SetDIBitsToDevice",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036444,
+  "name": "MoveToEx",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036448,
+  "name": "GetStockObject",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036452,
+  "name": "CreateSolidBrush",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036456,
+  "name": "DeleteDC",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036460,
+  "name": "GetDIBits",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036464,
+  "name": "DeleteObject",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036468,
+  "name": "SelectObject",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036472,
+  "name": "CreateDCA",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036476,
+  "name": "GetObjectA",
+  "ordinal": 0
+ },
+ {
+  "module": "GDI32",
+  "ea": 8036480,
+  "name": "CreateCompatibleDC",
+  "ordinal": 0
+ },
+ {
+  "module": "comdlg32",
+  "ea": 8037564,
+  "name": "CommDlgExtendedError",
+  "ordinal": 0
+ },
+ {
+  "module": "comdlg32",
+  "ea": 8037568,
+  "name": "GetOpenFileNameA",
+  "ordinal": 0
+ },
+ {
+  "module": "ADVAPI32",
+  "ea": 8036352,
+  "name": "RegCreateKeyA",
+  "ordinal": 0
+ },
+ {
+  "module": "ADVAPI32",
+  "ea": 8036356,
+  "name": "RegCloseKey",
+  "ordinal": 0
+ },
+ {
+  "module": "ADVAPI32",
+  "ea": 8036360,
+  "name": "RegOpenKeyExA",
+  "ordinal": 0
+ },
+ {
+  "module": "ADVAPI32",
+  "ea": 8036364,
+  "name": "RegCreateKeyExA",
+  "ordinal": 0
+ },
+ {
+  "module": "ADVAPI32",
+  "ea": 8036368,
+  "name": "RegQueryValueExA",
+  "ordinal": 0
+ },
+ {
+  "module": "ADVAPI32",
+  "ea": 8036372,
+  "name": "RegSetValueExA",
+  "ordinal": 0
+ },
+ {
+  "module": "ADVAPI32",
+  "ea": 8036376,
+  "name": "RegOpenKeyA",
+  "ordinal": 0
+ },
+ {
+  "module": "SHELL32",
+  "ea": 8037060,
+  "name": "ShellExecuteA",
+  "ordinal": 0
+ },
+ {
+  "module": "ole32",
+  "ea": 8037596,
+  "name": "CoTaskMemAlloc",
+  "ordinal": 0
+ },
+ {
+  "module": "ole32",
+  "ea": 8037600,
+  "name": "CoInitializeEx",
+  "ordinal": 0
+ },
+ {
+  "module": "ole32",
+  "ea": 8037604,
+  "name": "CoCreateInstance",
+  "ordinal": 0
+ },
+ {
+  "module": "ole32",
+  "ea": 8037608,
+  "name": "CoUninitialize",
+  "ordinal": 0
+ },
+ {
+  "module": "WINMM",
+  "ea": 8037388,
+  "name": "timeGetTime",
+  "ordinal": 0
+ },
+ {
+  "module": "imagehlp",
+  "ea": 8037584,
+  "name": "ImageUnload",
+  "ordinal": 0
+ },
+ {
+  "module": "imagehlp",
+  "ea": 8037588,
+  "name": "ImageLoad",
+  "ordinal": 0
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037436,
+  "name": "WSAEnumNetworkEvents",
+  "ordinal": 0
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037444,
+  "name": "WSARecvFrom",
+  "ordinal": 0
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037448,
+  "name": "WSAAccept",
+  "ordinal": 0
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037452,
+  "name": "WSAEventSelect",
+  "ordinal": 0
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037456,
+  "name": "WSACloseEvent",
+  "ordinal": 0
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037476,
+  "name": "WSACreateEvent",
+  "ordinal": 0
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037492,
+  "name": "WSASocketA",
+  "ordinal": 0
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037500,
+  "name": "WSAAddressToStringA",
+  "ordinal": 0
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037504,
+  "name": "WSAWaitForMultipleEvents",
+  "ordinal": 0
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037508,
+  "name": "WSASendTo",
+  "ordinal": 0
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037532,
+  "name": "WSAStringToAddressA",
+  "ordinal": 0
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037424,
+  "name": "__imp_accept",
+  "ordinal": 1
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037472,
+  "name": "bind",
+  "ordinal": 2
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037480,
+  "name": "closesocket",
+  "ordinal": 3
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037548,
+  "name": "connect",
+  "ordinal": 4
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037524,
+  "name": "getpeername",
+  "ordinal": 5
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037552,
+  "name": "getsockname",
+  "ordinal": 6
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037408,
+  "name": "__imp_getsockopt",
+  "ordinal": 7
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037512,
+  "name": "__imp_htonl",
+  "ordinal": 8
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037440,
+  "name": "htons",
+  "ordinal": 9
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037528,
+  "name": "ioctlsocket",
+  "ordinal": 10
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037460,
+  "name": "__imp_inet_addr",
+  "ordinal": 11
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037420,
+  "name": "__imp_inet_ntoa",
+  "ordinal": 12
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037496,
+  "name": "listen",
+  "ordinal": 13
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037516,
+  "name": "ntohl",
+  "ordinal": 14
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037520,
+  "name": "ntohs",
+  "ordinal": 15
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037400,
+  "name": "__imp_recv",
+  "ordinal": 16
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037428,
+  "name": "recvfrom",
+  "ordinal": 17
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037416,
+  "name": "__imp_select",
+  "ordinal": 18
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037396,
+  "name": "__imp_send",
+  "ordinal": 19
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037464,
+  "name": "sendto",
+  "ordinal": 20
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037536,
+  "name": "setsockopt",
+  "ordinal": 21
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037404,
+  "name": "__imp_shutdown",
+  "ordinal": 22
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037540,
+  "name": "__imp_socket",
+  "ordinal": 23
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037484,
+  "name": "gethostbyaddr",
+  "ordinal": 51
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037488,
+  "name": "gethostbyname",
+  "ordinal": 52
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037544,
+  "name": "gethostname",
+  "ordinal": 57
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037432,
+  "name": "WSAGetLastError",
+  "ordinal": 111
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037556,
+  "name": "WSAStartup",
+  "ordinal": 115
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037468,
+  "name": "WSACleanup",
+  "ordinal": 116
+ },
+ {
+  "module": "WS2_32",
+  "ea": 8037412,
+  "name": "__imp___WSAFDIsSet",
+  "ordinal": 151
+ }
+]

@@ -1,0 +1,127 @@
+{
+ "address": "0x77B6C3",
+ "symbol_requested": "___security_init_cookie",
+ "original": {
+  "size": 102,
+  "sha256": "373403c58f9a167114afec94ffbd5a7e6e5339793df9620b48e6233aec0ddaae",
+  "bytes": "558bec83ec10a1c881800085c074073d4ee640bb754e568d45f850ff159ca17a008b75fc3375f8ff153ca17a0033f0ff1538a17a0033f0ff1560a17a0033f08d45f050ff154ca17a008b45f43345f033f08935c8818000750ac705c88180004ee640bb5ec9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_seccinit.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_seccinit.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\seccinit.obj"
+ },
+ "object_symbol": "___security_init_cookie",
+ "section": ".text",
+ "compiled": {
+  "size": 102,
+  "sha256": "52b463b75317e46c9a6e1d51488cc511d8a0faf4c37f8376e94dee3f75ed12af",
+  "extent": 102,
+  "bytes": "558bec83ec10a1c881800085c074073d4ee640bb754e568d45f850ff159ca17a008b75fc3375f8ff153ca17a0033f0ff1538a17a0033f0ff1560a17a0033f08d45f050ff154ca17a008b45f43345f033f08935c8818000750ac705c88180004ee640bb5ec9c3"
+ },
+ "relocated_sha256": "373403c58f9a167114afec94ffbd5a7e6e5339793df9620b48e6233aec0ddaae",
+ "relocations": [
+  {
+   "offset": "0x7",
+   "va": "0x77B6CA",
+   "type": 6,
+   "symbol": "___security_cookie",
+   "candidates": [
+    "0x8081C8"
+   ],
+   "chosen": "0x8081C8",
+   "expected": "0x8081C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1D",
+   "va": "0x77B6E0",
+   "type": 6,
+   "symbol": "__imp__GetSystemTimeAsFileTime@4",
+   "candidates": [
+    "0x7AA19C"
+   ],
+   "chosen": "0x7AA19C",
+   "expected": "0x7AA19C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x29",
+   "va": "0x77B6EC",
+   "type": 6,
+   "symbol": "__imp__GetCurrentProcessId@0",
+   "candidates": [
+    "0x7AA13C"
+   ],
+   "chosen": "0x7AA13C",
+   "expected": "0x7AA13C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x31",
+   "va": "0x77B6F4",
+   "type": 6,
+   "symbol": "__imp__GetCurrentThreadId@0",
+   "candidates": [
+    "0x7AA138"
+   ],
+   "chosen": "0x7AA138",
+   "expected": "0x7AA138",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x39",
+   "va": "0x77B6FC",
+   "type": 6,
+   "symbol": "__imp__GetTickCount@0",
+   "candidates": [
+    "0x7AA160",
+    "0x6E5120"
+   ],
+   "chosen": "0x7AA160",
+   "expected": "0x7AA160",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x45",
+   "va": "0x77B708",
+   "type": 6,
+   "symbol": "__imp__QueryPerformanceCounter@4",
+   "candidates": [
+    "0x7AA14C"
+   ],
+   "chosen": "0x7AA14C",
+   "expected": "0x7AA14C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x53",
+   "va": "0x77B716",
+   "type": 6,
+   "symbol": "___security_cookie",
+   "candidates": [
+    "0x8081C8"
+   ],
+   "chosen": "0x8081C8",
+   "expected": "0x8081C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x5B",
+   "va": "0x77B71E",
+   "type": 6,
+   "symbol": "___security_cookie",
+   "candidates": [
+    "0x8081C8"
+   ],
+   "chosen": "0x8081C8",
+   "expected": "0x8081C8",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

@@ -1,0 +1,42 @@
+{
+ "address": "0x77070C",
+ "symbol_requested": "__SEH_prolog",
+ "original": {
+  "size": 59,
+  "sha256": "ab6ebbe65a23b815e92612ba1c130da7d0e912ef8f91f54c4fcfbb3a23e35bc2",
+  "bytes": "686007770064a100000000508b442410896c24108d6c24102be05356578b45f88965e8508b45fcc745fcffffffff8945f88d45f064a300000000c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sehprolg.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sehprolg.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\sehprolg.obj"
+ },
+ "object_symbol": "__SEH_prolog",
+ "section": ".text",
+ "compiled": {
+  "size": 59,
+  "sha256": "72b12764e7409e01997a2375b20833a3afcf3325477ed61e480ba55db04a4ea8",
+  "extent": 59,
+  "bytes": "686007770064a100000000508b442410896c24108d6c24102be05356578b45f88965e8508b45fcc745fcffffffff8945f88d45f064a300000000c3"
+ },
+ "relocated_sha256": "ab6ebbe65a23b815e92612ba1c130da7d0e912ef8f91f54c4fcfbb3a23e35bc2",
+ "relocations": [
+  {
+   "offset": "0x1",
+   "va": "0x77070D",
+   "type": 6,
+   "symbol": "__except_handler3",
+   "candidates": [
+    "0x770760"
+   ],
+   "chosen": "0x770760",
+   "expected": "0x770760",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

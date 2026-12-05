@@ -1,0 +1,306 @@
+{
+ "address": "0x770C56",
+ "symbol_requested": "___sbh_free_block",
+ "original": {
+  "size": 792,
+  "sha256": "f1f0b1cf083c1b45f24aed1dcf4221690ece9c44ed3b1804c136537f736f00d4",
+  "bytes": "558bec83ec108b4d088b4110568b750c578bfe2b790c83c6fcc1ef0f8bcf69c9040200008d8c0144010000894df08b0e49f6c101894dfc0f85d7020000538d1c318b138955f48b56fc8955f88b55f4f6c201895d0c7574c1fa044a83fa3f76036a3f5a8b4b043b4b08754283fa20bb0000008073198bcad3eb8d4c0204f7d3215cb844fe0975238b4d082119eb1c8d4ae0d3eb8d4c0204f7d3219cb8c4000000fe0975068b4d082159048b5d0c8b53088b5b048b4dfc034df4895a048b550c8b5a048b5208895308894dfc8bd1c1fa044a83fa3f76036a3f5a8b5df883e301895df40f858f0000002b75f88b5df8c1fb046a3f89750c4b5e3bde76028bde034df88bd1c1fa044a3bd6894dfc76028bd63bda745e8b4d0c8b71043b7108753b83fb20be0000008073178bcbd3eef7d62174b844fe4c030475218b4d082131eb1a8d4be0d3eef7d621b4b8c4000000fe4c030475068b4d082171048b4d0c8b71088b4904894e048b4d0c8b71048b4908894e088b750ceb038b5d08837df40075083bda0f84800000008b4df08d0cd18b5904894e08895e048971048b4e048971088b4e043b4e0875608a4c0204884d0ffec183fa20884c02047325807d0f00750e8bcabb00000080d3eb8b4d080919bb000000808bcad3eb8d44b8440918eb29807d0f0075108d4ae0bb00000080d3eb8b4d080959048d4ae0ba00000080d3ea8d84b8c400000009108b45fc8906894430fc8b45f0ff080f85f7000000a1c852a70085c00f84dc0000008b0de052a7008b358ca27a006800400000c1e10f03480cbb008000005351ffd68b0de052a700a1c852a700ba00000080d3ea095008a1c852a7008b40108b0de052a70083a488c400000000a1c852a7008b4010fe4843a1c852a7008b4810807943007509836004fea1c852a700837808ff7569536a00ff700cffd6a1c852a700ff70106a00ff35e452a700ff1590a27a00a1cc52a7008b15d052a7008d0480c1e0028bc8a1c852a7002bc88d4c11ec518d48145150e887aaffff8b450883c40cff0dcc52a7003b05c852a7007604836d0814a1d052a700a3d852a7008b4508a3c852a700893de052a7005b5f5ec9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sbheap.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sbheap.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\sbheap.obj"
+ },
+ "object_symbol": "___sbh_free_block",
+ "section": ".text",
+ "compiled": {
+  "size": 792,
+  "sha256": "ecce7e47d8ab18df397ffa46334010af29ce899aeb423bda8047397411a7778a",
+  "extent": 792,
+  "bytes": "558bec83ec108b4d088b4110568b750c578bfe2b790c83c6fcc1ef0f8bcf69c9040200008d8c0144010000894df08b0e49f6c101894dfc0f85d7020000538d1c318b138955f48b56fc8955f88b55f4f6c201895d0c7574c1fa044a83fa3f76036a3f5a8b4b043b4b08754283fa20bb0000008073198bcad3eb8d4c0204f7d3215cb844fe0975238b4d082119eb1c8d4ae0d3eb8d4c0204f7d3219cb8c4000000fe0975068b4d082159048b5d0c8b53088b5b048b4dfc034df4895a048b550c8b5a048b5208895308894dfc8bd1c1fa044a83fa3f76036a3f5a8b5df883e301895df40f858f0000002b75f88b5df8c1fb046a3f89750c4b5e3bde76028bde034df88bd1c1fa044a3bd6894dfc76028bd63bda745e8b4d0c8b71043b7108753b83fb20be0000008073178bcbd3eef7d62174b844fe4c030475218b4d082131eb1a8d4be0d3eef7d621b4b8c4000000fe4c030475068b4d082171048b4d0c8b71088b4904894e048b4d0c8b71048b4908894e088b750ceb038b5d08837df40075083bda0f84800000008b4df08d0cd18b5904894e08895e048971048b4e048971088b4e043b4e0875608a4c0204884d0ffec183fa20884c02047325807d0f00750e8bcabb00000080d3eb8b4d080919bb000000808bcad3eb8d44b8440918eb29807d0f0075108d4ae0bb00000080d3eb8b4d080959048d4ae0ba00000080d3ea8d84b8c400000009108b45fc8906894430fc8b45f0ff080f85f7000000a1c852a70085c00f84dc0000008b0de052a7008b358ca27a006800400000c1e10f03480cbb008000005351ffd68b0de052a700a1c852a700ba00000080d3ea095008a1c852a7008b40108b0de052a70083a488c400000000a1c852a7008b4010fe4843a1c852a7008b4810807943007509836004fea1c852a700837808ff7569536a00ff700cffd6a1c852a700ff70106a00ff35e452a700ff1590a27a00a1cc52a7008b15d052a7008d0480c1e0028bc8a1c852a7002bc88d4c11ec518d48145150e887aaffff8b450883c40cff0dcc52a7003b05c852a7007604836d0814a1d052a700a3d852a7008b4508a3c852a700893de052a7005b5f5ec9c3"
+ },
+ "relocated_sha256": "f1f0b1cf083c1b45f24aed1dcf4221690ece9c44ed3b1804c136537f736f00d4",
+ "relocations": [
+  {
+   "offset": "0x21D",
+   "va": "0x770E73",
+   "type": 6,
+   "symbol": "___sbh_pHeaderDefer",
+   "candidates": [
+    "0xA752C8"
+   ],
+   "chosen": "0xA752C8",
+   "expected": "0xA752C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x22B",
+   "va": "0x770E81",
+   "type": 6,
+   "symbol": "___sbh_indGroupDefer",
+   "candidates": [
+    "0xA752E0"
+   ],
+   "chosen": "0xA752E0",
+   "expected": "0xA752E0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x231",
+   "va": "0x770E87",
+   "type": 6,
+   "symbol": "__imp__VirtualFree@12",
+   "candidates": [
+    "0x7AA28C"
+   ],
+   "chosen": "0x7AA28C",
+   "expected": "0x7AA28C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x24B",
+   "va": "0x770EA1",
+   "type": 6,
+   "symbol": "___sbh_indGroupDefer",
+   "candidates": [
+    "0xA752E0"
+   ],
+   "chosen": "0xA752E0",
+   "expected": "0xA752E0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x250",
+   "va": "0x770EA6",
+   "type": 6,
+   "symbol": "___sbh_pHeaderDefer",
+   "candidates": [
+    "0xA752C8"
+   ],
+   "chosen": "0xA752C8",
+   "expected": "0xA752C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x25F",
+   "va": "0x770EB5",
+   "type": 6,
+   "symbol": "___sbh_pHeaderDefer",
+   "candidates": [
+    "0xA752C8"
+   ],
+   "chosen": "0xA752C8",
+   "expected": "0xA752C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x268",
+   "va": "0x770EBE",
+   "type": 6,
+   "symbol": "___sbh_indGroupDefer",
+   "candidates": [
+    "0xA752E0"
+   ],
+   "chosen": "0xA752E0",
+   "expected": "0xA752E0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x275",
+   "va": "0x770ECB",
+   "type": 6,
+   "symbol": "___sbh_pHeaderDefer",
+   "candidates": [
+    "0xA752C8"
+   ],
+   "chosen": "0xA752C8",
+   "expected": "0xA752C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x280",
+   "va": "0x770ED6",
+   "type": 6,
+   "symbol": "___sbh_pHeaderDefer",
+   "candidates": [
+    "0xA752C8"
+   ],
+   "chosen": "0xA752C8",
+   "expected": "0xA752C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x292",
+   "va": "0x770EE8",
+   "type": 6,
+   "symbol": "___sbh_pHeaderDefer",
+   "candidates": [
+    "0xA752C8"
+   ],
+   "chosen": "0xA752C8",
+   "expected": "0xA752C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2A5",
+   "va": "0x770EFB",
+   "type": 6,
+   "symbol": "___sbh_pHeaderDefer",
+   "candidates": [
+    "0xA752C8"
+   ],
+   "chosen": "0xA752C8",
+   "expected": "0xA752C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2B0",
+   "va": "0x770F06",
+   "type": 6,
+   "symbol": "__crtheap",
+   "candidates": [
+    "0xA752E4"
+   ],
+   "chosen": "0xA752E4",
+   "expected": "0xA752E4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2B6",
+   "va": "0x770F0C",
+   "type": 6,
+   "symbol": "__imp__HeapFree@12",
+   "candidates": [
+    "0x7AA290"
+   ],
+   "chosen": "0x7AA290",
+   "expected": "0x7AA290",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2BB",
+   "va": "0x770F11",
+   "type": 6,
+   "symbol": "___sbh_cntHeaderList",
+   "candidates": [
+    "0xA752CC"
+   ],
+   "chosen": "0xA752CC",
+   "expected": "0xA752CC",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2C1",
+   "va": "0x770F17",
+   "type": 6,
+   "symbol": "___sbh_pHeaderList",
+   "candidates": [
+    "0xA752D0"
+   ],
+   "chosen": "0xA752D0",
+   "expected": "0xA752D0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2CE",
+   "va": "0x770F24",
+   "type": 6,
+   "symbol": "___sbh_pHeaderDefer",
+   "candidates": [
+    "0xA752C8"
+   ],
+   "chosen": "0xA752C8",
+   "expected": "0xA752C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2DF",
+   "va": "0x770F35",
+   "type": 20,
+   "symbol": "_memmove",
+   "candidates": [
+    "0x76B9C0"
+   ],
+   "chosen": "0x76B9C0",
+   "expected": "0xFFFFAA87",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2EB",
+   "va": "0x770F41",
+   "type": 6,
+   "symbol": "___sbh_cntHeaderList",
+   "candidates": [
+    "0xA752CC"
+   ],
+   "chosen": "0xA752CC",
+   "expected": "0xA752CC",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2F1",
+   "va": "0x770F47",
+   "type": 6,
+   "symbol": "___sbh_pHeaderDefer",
+   "candidates": [
+    "0xA752C8"
+   ],
+   "chosen": "0xA752C8",
+   "expected": "0xA752C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2FC",
+   "va": "0x770F52",
+   "type": 6,
+   "symbol": "___sbh_pHeaderList",
+   "candidates": [
+    "0xA752D0"
+   ],
+   "chosen": "0xA752D0",
+   "expected": "0xA752D0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x301",
+   "va": "0x770F57",
+   "type": 6,
+   "symbol": "___sbh_pHeaderScan",
+   "candidates": [
+    "0xA752D8"
+   ],
+   "chosen": "0xA752D8",
+   "expected": "0xA752D8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x309",
+   "va": "0x770F5F",
+   "type": 6,
+   "symbol": "___sbh_pHeaderDefer",
+   "candidates": [
+    "0xA752C8"
+   ],
+   "chosen": "0xA752C8",
+   "expected": "0xA752C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x30F",
+   "va": "0x770F65",
+   "type": 6,
+   "symbol": "___sbh_indGroupDefer",
+   "candidates": [
+    "0xA752E0"
+   ],
+   "chosen": "0xA752E0",
+   "expected": "0xA752E0",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

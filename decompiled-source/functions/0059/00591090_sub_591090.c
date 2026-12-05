@@ -1,0 +1,85 @@
+int __cdecl sub_591090(int a1)
+{
+  int v1; // ecx
+  int **v2; // ebp
+  _WORD *v3; // edx
+  int *v4; // eax
+  int v5; // edi
+  int *v6; // eax
+  int v7; // edx
+  int v8; // ecx
+  int v9; // ebx
+  unsigned int v10; // eax
+  int v11; // eax
+  void *v12; // eax
+  void *v13; // eax
+  int v15; // [esp+10h] [ebp-2Ch]
+  unsigned int v16; // [esp+14h] [ebp-28h] BYREF
+  void *Block; // [esp+18h] [ebp-24h]
+  int v18; // [esp+28h] [ebp-14h]
+  unsigned int v19; // [esp+2Ch] [ebp-10h]
+  int v20; // [esp+38h] [ebp-4h]
+
+  v1 = dword_903AC8;
+  v2 = (int **)a1;
+  v3 = (_WORD *)(*(_DWORD *)a1 - 4);
+  *(_DWORD *)a1 = v3;
+  if ( *v3 != 0 )
+    *(_DWORD *)(v1 + 28) -= (unsigned __int16)*v3;
+  else
+    *(_DWORD *)(v1 + 28) = 0;
+  v4 = *v2 - 1;
+  *v2 = v4;
+  v5 = *v4;
+  v6 = v4 - 2;
+  *v2 = v6;
+  v7 = v6[1];
+  v8 = *(&dword_895128 + (unsigned __int16)*v6);
+  if ( v8 != 0 && (v9 = v7 + v8, v15 = v7 + v8, v7 + v8 != 0) )
+  {
+    v18 = 0;
+    v19 = 15;
+    LOBYTE(Block) = 0;
+    v10 = v5 + 4 + strlen((const char *)(v5 + 4)) + 1;
+    sub_401B20(this: (std::_String_base *)&v16, a2: v7, a3: (char *)(v5 + 4), a4: v10 - (v5 + 5));
+    v20 = 0;
+    sub_43CCA0(a1: &v16, a2: &a1, a3: v9 + 256);
+    v20 = -1;
+    if ( v19 >= 0x10 )
+      j__free(Block);
+    v19 = 15;
+    v18 = 0;
+    LOBYTE(Block) = 0;
+    if ( v5 != 0 && --*(_WORD *)(v5 + 2) == 0 )
+    {
+      v11 = dword_913BEC;
+      if ( dword_913BEC == 0 )
+      {
+        v11 = sub_6B4D40(a1: 1);
+        dword_913BEC = v11;
+      }
+      (*(void (__thiscall **)(int, int))(*(_DWORD *)v11 + 12))(a1: v11, a2: v5);
+    }
+    if ( a1 == *(_DWORD *)(v15 + 260) )
+    {
+      if ( *((_BYTE *)NetConsole_Get() + 16547) != 0 )
+      {
+        v12 = NetConsole_Get();
+        sub_404060(a1: (int)v12, Format: "\r\n ");
+        v13 = NetConsole_Get();
+        NetConsole_Printf(a1: (int)v13, Format: "Skill is not developed");
+      }
+      *(_BYTE *)*v2 = 0;
+    }
+    else
+    {
+      *(_BYTE *)*v2 = *(_BYTE *)(a1 + 64) != 0;
+    }
+  }
+  else
+  {
+    *(_BYTE *)v6 = 0;
+  }
+  *v2 = (int *)((char *)*v2 + 1);
+  return 0;
+}

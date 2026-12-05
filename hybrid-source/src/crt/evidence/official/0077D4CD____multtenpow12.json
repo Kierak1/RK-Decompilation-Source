@@ -1,0 +1,27 @@
+{
+ "address": "0x77D4CD",
+ "symbol_requested": "___multtenpow12",
+ "original": {
+  "size": 134,
+  "sha256": "5fcab194b666c7e8ff1243fc1ed414b917792e5abb5a9e515aa6303933fda813",
+  "bytes": "558bec83ec10a1c881800053bb6089800033c983eb60394d0c8945fc745d7d0bf75d0cbbc08a800083eb60394d1075068b4508668908394d0c744056578b450cc17d0c0383e00783c3543bc174268d04408d348366813e0080720c8d7df0a5a5a5ff4df28d75f056ff7508e85efdffff595933c9394d0c75c45f5e8b4dfc5be8ca7cffffc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_tenpow.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_tenpow.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\tenpow.obj"
+ },
+ "object_symbol": "___multtenpow12",
+ "section": ".text",
+ "compiled": {
+  "size": 134,
+  "sha256": "01d870c88362e10715fa5c58372a5acd4b2ac3ae3d67859744f610a8292b7255",
+  "extent": 134
+ },
+ "match": false,
+ "error": "unresolved symbol '___security_cookie' at section+0x7",
+ "first_diff_offset": null
+}

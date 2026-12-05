@@ -1,0 +1,46 @@
+int sub_55BBA0()
+{
+  sub_61BB80(a1: sub_5594C0, a2: "Query::Erase", a3: 0, a4: 1);
+  sub_61BB80(a1: sub_559650, a2: "Query::SetPlayer", a3: 0, a4: 2);
+  sub_61BB80(a1: sub_559730, a2: "Query::Damage", a3: 1, a4: 2);
+  sub_61BB80(a1: sub_559860, a2: "Query::Heal", a3: 0, a4: 2);
+  sub_61BB80(a1: sub_559A00, a2: "Query::AddDefCmd", a3: 0, a4: 5);
+  sub_61BB80(a1: sub_558210, a2: "Query::IsValid", a3: 7, a4: 1);
+  sub_61BB80(a1: sub_555070, a2: "=", a3: 0, a4: 2);
+  sub_61BB80(a1: sub_558290, a2: "Query::count", a3: 1, a4: 1);
+  sub_61BB80(a1: sub_559B10, a2: "Query::IsEmpty", a3: 7, a4: 1);
+  sub_61BB80(a1: sub_5595A0, a2: "Query::Contains", a3: 7, a4: 2);
+  sub_61BB80(a1: sub_5593F0, a2: "Query::ClearCommands", a3: 0, a4: 1);
+  sub_61BB80(a1: sub_559320, a2: "Query::KillCommand", a3: 0, a4: 1);
+  sub_61BB80(a1: sub_5584D0, a2: "Query::AddCommand", a3: 0, a4: 3);
+  sub_61BB80(a1: sub_5587D0, a2: "Query::AddCommand", a3: 0, a4: 4);
+  sub_61BB80(a1: sub_558F30, a2: "Query::AddCommand", a3: 0, a4: 4);
+  sub_61BB80(a1: sub_558B20, a2: "Query::AddCommandOffset", a3: 0, a4: 4);
+  sub_61BB80(a1: sub_558650, a2: "Query::SetCommand", a3: 0, a4: 2);
+  sub_61BB80(a1: sub_558970, a2: "Query::SetCommand", a3: 0, a4: 3);
+  sub_61BB80(a1: sub_559120, a2: "Query::SetCommand", a3: 0, a4: 3);
+  sub_61BB80(a1: sub_558D00, a2: "Query::SetCommandOffset", a3: 0, a4: 3);
+  sub_61BB80(a1: sub_55AC00, a2: "Query::InsertCommand", a3: 0, a4: 2);
+  sub_61BB80(a1: sub_55AD70, a2: "Query::InsertCommand", a3: 0, a4: 3);
+  sub_61BB80(a1: sub_55AF10, a2: "Query::InsertCommand", a3: 0, a4: 3);
+  sub_61BB80(a1: sub_55B0A0, a2: "Query::ExecCmd", a3: 0, a4: 3);
+  sub_61BB80(a1: sub_55B250, a2: "Query::ExecCmd", a3: 0, a4: 4);
+  sub_61BB80(a1: sub_55B400, a2: "Query::ExecCmd", a3: 0, a4: 4);
+  sub_61BB80(a1: sub_55B620, a2: "Query::ExecCmdForFree", a3: 0, a4: 3);
+  sub_61BB80(a1: sub_55B7D0, a2: "Query::ExecCmdForFree", a3: 0, a4: 4);
+  sub_61BB80(a1: sub_55B980, a2: "Query::ExecCmdForFree", a3: 0, a4: 4);
+  sub_61BB80(a1: sub_558320, a2: "Query::GetObjList", a3: 23, a4: 1);
+  sub_61BB80(a1: sub_559DD0, a2: "AttackArea", a3: 0, a4: 2);
+  sub_61BB80(a1: sub_559DF0, a2: "MoveToArea", a3: 0, a4: 2);
+  sub_61BB80(a1: sub_559E10, a2: "NearestObj", a3: 20, a4: 2);
+  sub_61BB80(a1: sub_559F90, a2: "NearestObj", a3: 20, a4: 2);
+  sub_61BB80(a1: sub_559E10, a2: "Query::NearestObj", a3: 20, a4: 2);
+  sub_61BB80(a1: sub_559F90, a2: "Query::NearestObj", a3: 20, a4: 2);
+  sub_61BB80(a1: sub_55A140, a2: "Query::AddToGroup", a3: 0, a4: 2);
+  sub_61BB80(a1: sub_55A360, a2: "Query::RemoveFromGroup", a3: 0, a4: 2);
+  sub_61BB80(a1: sub_55A5A0, a2: "Query::RemoveFromAllGroups", a3: 0, a4: 1);
+  sub_61BB80(a1: sub_55A760, a2: "Query::Face", a3: 0, a4: 2);
+  sub_61BB80(a1: sub_55A890, a2: "Query::GetAverageDirection", a3: 6, a4: 1);
+  sub_61BB80(a1: sub_55A9D0, a2: "Query::SetParty", a3: 0, a4: 2);
+  return sub_61BB80(a1: sub_55AAE0, a2: "Query::SetMessengerStatus", a3: 0, a4: 2);
+}

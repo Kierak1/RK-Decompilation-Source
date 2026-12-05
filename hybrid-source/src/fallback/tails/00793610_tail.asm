@@ -1,0 +1,22 @@
+; Raw MASM transcription for 0x793610 (tail_793610).
+.686
+.xmm
+.model flat, C
+option casemap:none
+assume fs:nothing
+assume gs:nothing
+
+EXTERN sub_4018E0:PROC
+EXTERN sub_76F3F6:PROC
+
+.code
+
+PUBLIC fallback_793610
+fallback_793610 PROC
+mov ecx, dword ptr [ebp+4h]
+jmp sub_4018E0
+mov eax, 7F4510h
+jmp sub_76F3F6
+fallback_793610 ENDP
+
+END

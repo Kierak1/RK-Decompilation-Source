@@ -1,0 +1,102 @@
+{
+ "address": "0x76EC9B",
+ "symbol_requested": "_ftell",
+ "original": {
+  "size": 65,
+  "sha256": "b71bbdd7d5b137f0a7dfacee710c1222eaf907c722ea11a110a517b8889a83c8",
+  "bytes": "6a0c68b0197b00e8651a0000ff7508e897e5ffff598365fc00ff7508e87dfeffff598945e4834dfcffe8090000008b45e4e8761a0000c3ff7508e8bee5ffff59c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_ftell.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_ftell.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\ftell.obj"
+ },
+ "object_symbol": "_ftell",
+ "section": ".text",
+ "compiled": {
+  "size": 65,
+  "sha256": "3f0d9a368668b3a6d59f05a7f5c06de8d7278ac64f5087c8f90f9c984c50470b",
+  "extent": 65,
+  "bytes": "6a0c68b0197b00e8651a0000ff7508e897e5ffff598365fc00ff7508e87dfeffff598945e4834dfcffe8090000008b45e4e8761a0000c3ff7508e8bee5ffff59c3"
+ },
+ "relocated_sha256": "b71bbdd7d5b137f0a7dfacee710c1222eaf907c722ea11a110a517b8889a83c8",
+ "relocations": [
+  {
+   "offset": "0x3",
+   "va": "0x76EC9E",
+   "type": 6,
+   "symbol": "$T20330",
+   "candidates": [
+    "0x7B19B0"
+   ],
+   "chosen": "0x7B19B0",
+   "expected": "0x7B19B0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8",
+   "va": "0x76ECA3",
+   "type": 20,
+   "symbol": "__SEH_prolog",
+   "candidates": [
+    "0x77070C"
+   ],
+   "chosen": "0x77070C",
+   "expected": "0x1A65",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x10",
+   "va": "0x76ECAB",
+   "type": 20,
+   "symbol": "__lock_file",
+   "candidates": [
+    "0x76D246"
+   ],
+   "chosen": "0x76D246",
+   "expected": "0xFFFFE597",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1D",
+   "va": "0x76ECB8",
+   "type": 20,
+   "symbol": "__ftell_lk",
+   "candidates": [
+    "0x76EB39"
+   ],
+   "chosen": "0x76EB39",
+   "expected": "0xFFFFFE7D",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x32",
+   "va": "0x76ECCD",
+   "type": 20,
+   "symbol": "__SEH_epilog",
+   "candidates": [
+    "0x770747"
+   ],
+   "chosen": "0x770747",
+   "expected": "0x1A76",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x3B",
+   "va": "0x76ECD6",
+   "type": 20,
+   "symbol": "__unlock_file",
+   "candidates": [
+    "0x76D298"
+   ],
+   "chosen": "0x76D298",
+   "expected": "0xFFFFE5BE",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

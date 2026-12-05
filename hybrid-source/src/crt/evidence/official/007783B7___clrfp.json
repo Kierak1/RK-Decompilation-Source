@@ -1,0 +1,29 @@
+{
+ "address": "0x7783B7",
+ "symbol_requested": "__clrfp",
+ "original": {
+  "size": 12,
+  "sha256": "d58a0fcc03712194a6e1cf768445199f1fb4e27aa5d69112891cfd82b6303756",
+  "bytes": "51dd3c24dbe20fbf042459c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_fpctrl.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_fpctrl.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\fpctrl.obj"
+ },
+ "object_symbol": "__clrfp",
+ "section": ".text",
+ "compiled": {
+  "size": 12,
+  "sha256": "d58a0fcc03712194a6e1cf768445199f1fb4e27aa5d69112891cfd82b6303756",
+  "extent": 12,
+  "bytes": "51dd3c24dbe20fbf042459c3"
+ },
+ "relocated_sha256": "d58a0fcc03712194a6e1cf768445199f1fb4e27aa5d69112891cfd82b6303756",
+ "relocations": [],
+ "match": true,
+ "first_diff_offset": null
+}

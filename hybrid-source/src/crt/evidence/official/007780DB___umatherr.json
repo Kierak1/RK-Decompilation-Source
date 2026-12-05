@@ -1,0 +1,27 @@
+{
+ "address": "0x7780DB",
+ "symbol_requested": "__umatherr",
+ "original": {
+  "size": 158,
+  "sha256": "3d6c16c83de83eb3d41d0df24715eeb274bc82f607b1bb3061455bf4f0f41181",
+  "bytes": "558bec83ec2033c08b0cc5288480003b4d0c74644083f81d7cee33c085c08945e4745e8b45108945e88b45148945ec8b45188945f08b451c568b75088945f48b45208945f88b452468ffff0000ff75288975e08945fce88d0200008d45e050e8bd5efdff83c40c85c0750756e83affffff59dd45f85ec9c38b04c52c848000eb9b68ffff0000ff7528e85a020000ff7508e815ffffffdd452083c40cc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_fpexcept.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_fpexcept.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\fpexcept.obj"
+ },
+ "object_symbol": "__umatherr",
+ "section": ".text",
+ "compiled": {
+  "size": 158,
+  "sha256": "fe240f1391a86cd2ad508be7318862a9745925e266bdee184510cffa39e019a5",
+  "extent": 158
+ },
+ "match": false,
+ "error": "unresolved symbol '?_names@?1??_get_fname@@9@9' at section+0xB",
+ "first_diff_offset": null
+}

@@ -1,0 +1,27 @@
+{
+ "address": "0x76EF15",
+ "symbol_requested": "__amsg_exit",
+ "original": {
+  "size": 34,
+  "sha256": "c47cbab5aa057489b37facb5a8c128eb70826d376756d481f3172c73a0b542e2",
+  "bytes": "833d10e78100017505e82f810000ff742404e8af7f000068ff000000ff15007c8000",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_wwincrt0.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_wwincrt0.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\wwincrt0.obj"
+ },
+ "object_symbol": "__amsg_exit",
+ "section": ".text",
+ "compiled": {
+  "size": 34,
+  "sha256": "544584533b05478f72428913fe0ad1ec86e9a1d322363c518c388f080260c618",
+  "extent": 34
+ },
+ "match": false,
+ "error": "unresolved symbol '___error_mode' at section+0x2",
+ "first_diff_offset": null
+}

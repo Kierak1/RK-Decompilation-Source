@@ -1,0 +1,291 @@
+{
+ "address": "0x772457",
+ "symbol_requested": "__freefls@4",
+ "original": {
+  "size": 327,
+  "sha256": "09b749ac78ce396a10f1a83e49f75b9426045db707064dffe0d7679a730067c9",
+  "bytes": "6a1068681c7b00e8a9e2ffff8b750833ff3bf70f840c0100008b46243bc7740750e8e399ffff598b462c3bc7740750e8d599ffff598b46343bc7740750e8c799ffff598b463c3bc7740750e8b999ffff598b46443bc7740750e8ab99ffff598b46483bc7740750e89d99ffff598b46543d28838000740750e88c99ffff596a0de8dfe5ffff59897dfc8b46608945e43bc77413ff08750f3b05744fa700740750e86499ffff59834dfcffe8830000006a0ce8aee5ffff59c745fc010000008b46648945e03bc7744dff0839782c74058b482cff0939783474058b4834ff0939783074058b4830ff0939784074058b4840ff098b484cff89b40000003b059c7c800074123d487c8000740b3938750750e817d3ffff59834dfcffe82000000056e8e598ffff59e8c6e1ffffc2040033ff8b75086a0de876e4ffff59c38b75086a0ce86ae4ffff59c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tidtable.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tidtable.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\tidtable.obj"
+ },
+ "object_symbol": "__freefls@4",
+ "section": ".text",
+ "compiled": {
+  "size": 327,
+  "sha256": "364ae2ec0285df22080d0f42cc8b32acee9df93a3e694a5e4eca2533660e9964",
+  "extent": 327,
+  "bytes": "6a1068681c7b00e8a9e2ffff8b750833ff3bf70f840c0100008b46243bc7740750e8e399ffff598b462c3bc7740750e8d599ffff598b46343bc7740750e8c799ffff598b463c3bc7740750e8b999ffff598b46443bc7740750e8ab99ffff598b46483bc7740750e89d99ffff598b46543d28838000740750e88c99ffff596a0de8dfe5ffff59897dfc8b46608945e43bc77413ff08750f3b05744fa700740750e86499ffff59834dfcffe8830000006a0ce8aee5ffff59c745fc010000008b46648945e03bc7744dff0839782c74058b482cff0939783474058b4834ff0939783074058b4830ff0939784074058b4840ff098b484cff89b40000003b059c7c800074123d487c8000740b3938750750e817d3ffff59834dfcffe82000000056e8e598ffff59e8c6e1ffffc2040033ff8b75086a0de876e4ffff59c38b75086a0ce86ae4ffff59c3"
+ },
+ "relocated_sha256": "09b749ac78ce396a10f1a83e49f75b9426045db707064dffe0d7679a730067c9",
+ "relocations": [
+  {
+   "offset": "0x3",
+   "va": "0x77245A",
+   "type": 6,
+   "symbol": "$T20225",
+   "candidates": [
+    "0x7B1C68"
+   ],
+   "chosen": "0x7B1C68",
+   "expected": "0x7B1C68",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8",
+   "va": "0x77245F",
+   "type": 20,
+   "symbol": "__SEH_prolog",
+   "candidates": [
+    "0x77070C"
+   ],
+   "chosen": "0x77070C",
+   "expected": "0xFFFFE2A9",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x22",
+   "va": "0x772479",
+   "type": 20,
+   "symbol": "_free",
+   "candidates": [
+    "0x76B9B9",
+    "0x76BE60"
+   ],
+   "chosen": "0x76BE60",
+   "expected": "0xFFFF99E3",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x30",
+   "va": "0x772487",
+   "type": 20,
+   "symbol": "_free",
+   "candidates": [
+    "0x76B9B9",
+    "0x76BE60"
+   ],
+   "chosen": "0x76BE60",
+   "expected": "0xFFFF99D5",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x3E",
+   "va": "0x772495",
+   "type": 20,
+   "symbol": "_free",
+   "candidates": [
+    "0x76B9B9",
+    "0x76BE60"
+   ],
+   "chosen": "0x76BE60",
+   "expected": "0xFFFF99C7",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x4C",
+   "va": "0x7724A3",
+   "type": 20,
+   "symbol": "_free",
+   "candidates": [
+    "0x76B9B9",
+    "0x76BE60"
+   ],
+   "chosen": "0x76BE60",
+   "expected": "0xFFFF99B9",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x5A",
+   "va": "0x7724B1",
+   "type": 20,
+   "symbol": "_free",
+   "candidates": [
+    "0x76B9B9",
+    "0x76BE60"
+   ],
+   "chosen": "0x76BE60",
+   "expected": "0xFFFF99AB",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x68",
+   "va": "0x7724BF",
+   "type": 20,
+   "symbol": "_free",
+   "candidates": [
+    "0x76B9B9",
+    "0x76BE60"
+   ],
+   "chosen": "0x76BE60",
+   "expected": "0xFFFF999D",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x71",
+   "va": "0x7724C8",
+   "type": 6,
+   "symbol": "__XcptActTab",
+   "candidates": [
+    "0x808328"
+   ],
+   "chosen": "0x808328",
+   "expected": "0x808328",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x79",
+   "va": "0x7724D0",
+   "type": 20,
+   "symbol": "_free",
+   "candidates": [
+    "0x76B9B9",
+    "0x76BE60"
+   ],
+   "chosen": "0x76BE60",
+   "expected": "0xFFFF998C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x81",
+   "va": "0x7724D8",
+   "type": 20,
+   "symbol": "__lock",
+   "candidates": [
+    "0x770ABB"
+   ],
+   "chosen": "0x770ABB",
+   "expected": "0xFFFFE5DF",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x99",
+   "va": "0x7724F0",
+   "type": 6,
+   "symbol": "___ptmbcinfo",
+   "candidates": [
+    "0xA74F74"
+   ],
+   "chosen": "0xA74F74",
+   "expected": "0xA74F74",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xA1",
+   "va": "0x7724F8",
+   "type": 20,
+   "symbol": "_free",
+   "candidates": [
+    "0x76B9B9",
+    "0x76BE60"
+   ],
+   "chosen": "0x76BE60",
+   "expected": "0xFFFF9964",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xB2",
+   "va": "0x772509",
+   "type": 20,
+   "symbol": "__lock",
+   "candidates": [
+    "0x770ABB"
+   ],
+   "chosen": "0x770ABB",
+   "expected": "0xFFFFE5AE",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xFD",
+   "va": "0x772554",
+   "type": 6,
+   "symbol": "___ptlocinfo",
+   "candidates": [
+    "0x807C9C"
+   ],
+   "chosen": "0x807C9C",
+   "expected": "0x807C9C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x104",
+   "va": "0x77255B",
+   "type": 6,
+   "symbol": "___initiallocinfo",
+   "candidates": [
+    "0x807C48"
+   ],
+   "chosen": "0x807C48",
+   "expected": "0x807C48",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x110",
+   "va": "0x772567",
+   "type": 20,
+   "symbol": "___freetlocinfo",
+   "candidates": [
+    "0x76F882"
+   ],
+   "chosen": "0x76F882",
+   "expected": "0xFFFFD317",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x120",
+   "va": "0x772577",
+   "type": 20,
+   "symbol": "_free",
+   "candidates": [
+    "0x76B9B9",
+    "0x76BE60"
+   ],
+   "chosen": "0x76BE60",
+   "expected": "0xFFFF98E5",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x126",
+   "va": "0x77257D",
+   "type": 20,
+   "symbol": "__SEH_epilog",
+   "candidates": [
+    "0x770747"
+   ],
+   "chosen": "0x770747",
+   "expected": "0xFFFFE1C6",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x135",
+   "va": "0x77258C",
+   "type": 20,
+   "symbol": "__unlock",
+   "candidates": [
+    "0x770A06"
+   ],
+   "chosen": "0x770A06",
+   "expected": "0xFFFFE476",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x141",
+   "va": "0x772598",
+   "type": 20,
+   "symbol": "__unlock",
+   "candidates": [
+    "0x770A06"
+   ],
+   "chosen": "0x770A06",
+   "expected": "0xFFFFE46A",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

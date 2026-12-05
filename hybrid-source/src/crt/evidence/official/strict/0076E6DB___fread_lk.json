@@ -1,0 +1,67 @@
+{
+ "address": "0x76E6DB",
+ "symbol_requested": "__fread_lk",
+ "original": {
+  "size": 233,
+  "sha256": "75ccde97b7cabd098324ef32de6227d2895942b00160b66ed6ae85b772f32a12",
+  "bytes": "558bec5151538b5d08578b7d0c0faf7d1085ff8bcf897df8894d08750733c0e9ab000000568b751466f7460c0c0174088b46188945fceb0cc745fc00100000eb038b4d0866f7460c0c01742a8b460485c074233bc88bf972028bf857ff3653e8f11b0000297d08297e04013e83c40c03df8b7df8eb4b3b4dfc722e837dfc008bc1740933d2f775fc8bc12bc25053ff7610e82783000083c40c85c0743683f8ff744129450803d8eb1856e8ca7b000083f8ff59742288038b461843ff4d088945fc837d08000f8576ffffff8b45105e5f5bc9c3834e0c108bc72b450833d2f7750cebeb834e0c20ebee",
+  "size_source": "override"
+ },
+ "object": "src\\crt\\evidence\\obj\\__fread_lk.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "src\\crt\\evidence\\obj\\__fread_lk.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\fread.obj"
+ },
+ "object_symbol": "__fread_lk",
+ "section": ".text",
+ "compiled": {
+  "size": 233,
+  "sha256": "bf517a59b0d54c7ba2b14134fc1ded059180e6fc2af11952aee4452c4e653ed9",
+  "extent": 233,
+  "bytes": "558bec5151538b5d08578b7d0c0faf7d1085ff8bcf897df8894d08750733c0e9ab000000568b751466f7460c0c0174088b46188945fceb0cc745fc00100000eb038b4d0866f7460c0c01742a8b460485c074233bc88bf972028bf857ff3653e8f11b0000297d08297e04013e83c40c03df8b7df8eb4b3b4dfc722e837dfc008bc1740933d2f775fc8bc12bc25053ff7610e82783000083c40c85c0743683f8ff744129450803d8eb1856e8ca7b000083f8ff59742288038b461843ff4d088945fc837d08000f8576ffffff8b45105e5f5bc9c3834e0c108bc72b450833d2f7750cebeb834e0c20ebee"
+ },
+ "relocated_sha256": "75ccde97b7cabd098324ef32de6227d2895942b00160b66ed6ae85b772f32a12",
+ "relocations": [
+  {
+   "offset": "0x60",
+   "va": "0x76E73B",
+   "type": 20,
+   "symbol": "_memcpy",
+   "candidates": [
+    "0x76B9C0",
+    "0x770330"
+   ],
+   "chosen": "0x770330",
+   "expected": "0x1BF1",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x92",
+   "va": "0x76E76D",
+   "type": 20,
+   "symbol": "__read",
+   "candidates": [
+    "0x776A98"
+   ],
+   "chosen": "0x776A98",
+   "expected": "0x8327",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xAB",
+   "va": "0x76E786",
+   "type": 20,
+   "symbol": "__filbuf",
+   "candidates": [
+    "0x776354"
+   ],
+   "chosen": "0x776354",
+   "expected": "0x7BCA",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

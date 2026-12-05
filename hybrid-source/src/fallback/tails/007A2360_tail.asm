@@ -1,0 +1,22 @@
+; Raw MASM transcription for 0x7A2360 (tail_7A2360).
+.686
+.xmm
+.model flat, C
+option casemap:none
+assume fs:nothing
+assume gs:nothing
+
+EXTERN sub_477C70:PROC
+EXTERN sub_76F3F6:PROC
+
+.code
+
+PUBLIC fallback_7A2360
+fallback_7A2360 PROC
+lea eax, [ebp+4h]
+jmp sub_477C70
+mov eax, 7F9778h
+jmp sub_76F3F6
+fallback_7A2360 ENDP
+
+END

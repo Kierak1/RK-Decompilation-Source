@@ -1,0 +1,27 @@
+{
+ "address": "0x77BBF7",
+ "symbol_requested": "__lseeki64_lk",
+ "original": {
+  "size": 131,
+  "sha256": "566bdd75d7b123622520bb063938306f84126f84fd61c727c03e2e4ac81ee3f1",
+  "bytes": "558bec51518b450c568b75088945f88b451057568945fce81da9ffff83cfff3bc759750de89a7dffffc70009000000eb29ff75148d4dfc51ff75f850ff150ca17a003bc78945f87517ff1568a27a0085c0740d50e87c7dffff598bc78bd7eb1f8bc6c1f8058b0485c051a70083e61f8d0cf68d4488048020fd8b45f88b55fc5f5ec9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_lseeki64.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_lseeki64.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\lseeki64.obj"
+ },
+ "object_symbol": "__lseeki64_lk",
+ "section": ".text",
+ "compiled": {
+  "size": 131,
+  "sha256": "a7df4b624a72df9a74de69bf2b120a97e7945816c0719c4c90a2cf190aec459f",
+  "extent": 131
+ },
+ "match": false,
+ "error": "unresolved symbol '___pioinfo' at section+0x68",
+ "first_diff_offset": null
+}

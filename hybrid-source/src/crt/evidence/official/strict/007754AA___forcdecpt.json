@@ -1,0 +1,66 @@
+{
+ "address": "0x7754AA",
+ "symbol_requested": "__forcdecpt",
+ "original": {
+  "size": 60,
+  "sha256": "d0b229aae72484612f704713de25443cc25d63df09008175ae13f9b73a49cca0",
+  "bytes": "568b7424080fbe0650e89971ffff83f865eb0c460fbe0650e82675ffff85c05975f18a068a0dd0818000880e468a0e88068ac18a0e4684c975f35ec3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_cvt.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_cvt.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\cvt.obj"
+ },
+ "object_symbol": "__forcdecpt",
+ "section": ".text",
+ "compiled": {
+  "size": 60,
+  "sha256": "b5d6320c20289c55bb6917408e6aa8ca2ebce55189236b1040873a0733ed3d7d",
+  "extent": 60,
+  "bytes": "568b7424080fbe0650e89971ffff83f865eb0c460fbe0650e82675ffff85c05975f18a068a0dd0818000880e468a0e88068ac18a0e4684c975f35ec3"
+ },
+ "relocated_sha256": "d0b229aae72484612f704713de25443cc25d63df09008175ae13f9b73a49cca0",
+ "relocations": [
+  {
+   "offset": "0xA",
+   "va": "0x7754B4",
+   "type": 20,
+   "symbol": "_tolower",
+   "candidates": [
+    "0x76C651"
+   ],
+   "chosen": "0x76C651",
+   "expected": "0xFFFF7199",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x19",
+   "va": "0x7754C3",
+   "type": 20,
+   "symbol": "_isdigit",
+   "candidates": [
+    "0x76C9ED"
+   ],
+   "chosen": "0x76C9ED",
+   "expected": "0xFFFF7526",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x26",
+   "va": "0x7754D0",
+   "type": 6,
+   "symbol": "___decimal_point",
+   "candidates": [
+    "0x8081D0"
+   ],
+   "chosen": "0x8081D0",
+   "expected": "0x8081D0",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

@@ -1,0 +1,124 @@
+// Fallback naked assembly for 0x00641F70 (sub_641F70).
+extern "C" int dword_895128;
+extern "C" int dword_8EBA68;
+extern "C" int dword_903AC8;
+extern "C" int dword_913BEC;
+extern "C" void sub_401DF0();
+extern "C" void sub_5A67E0();
+extern "C" int sub_641E60;
+extern "C" void sub_6B4D40();
+
+extern "C" __declspec(naked) void sub_641F70()
+{
+    __asm
+    {
+        mov ecx, dword ptr dword_903AC8
+        sub esp, 8
+        push ebx
+        push esi
+        mov esi, dword ptr [esp+14h]
+        mov edx, dword ptr [esi]
+        add edx, 0FFFFFFFCh
+        mov eax, edx
+        mov dword ptr [esi], edx
+        mov ax, word ptr [eax]
+        test ax, ax
+        push edi
+        jz L641F9E
+        mov edx, dword ptr [ecx+1Ch]
+        movzx eax, ax
+        sub edx, eax
+        mov dword ptr [ecx+1Ch], edx
+        jmp L641FA5
+        L641F9E:
+        mov dword ptr [ecx+1Ch], 0
+        L641FA5:
+        mov eax, dword ptr [esi]
+        add eax, 0FFFFFFFCh
+        mov dword ptr [esi], eax
+        mov edi, dword ptr [eax]
+        add eax, 0FFFFFFF8h
+        mov dword ptr [esi], eax
+        mov ecx, dword ptr [eax]
+        mov edx, dword ptr [eax+4]
+        movzx ecx, cx
+        mov ecx, dword_895128[ecx*4]
+        test ecx, ecx
+        jz L641FCD
+        lea ebx, [ecx+edx]
+        test ebx, ebx
+        jnz L641FE4
+        L641FCD:
+        mov word ptr [esp+0Ch], 0FFFFh
+        mov edx, dword ptr [esp+0Ch]
+        xor ecx, ecx
+        mov dword ptr [eax], edx
+        mov dword ptr [eax+4], ecx
+        add dword ptr [esi], 8
+        jmp L642052
+        L641FE4:
+        mov eax, dword ptr [ebx]
+        mov ecx, ebx
+        call dword ptr [eax+0C4h]
+        test al, al
+        jz L64200B
+        mov ecx, dword ptr [esi]
+        mov word ptr [esp+0Ch], 0FFFFh
+        mov edx, dword ptr [esp+0Ch]
+        mov dword ptr [ecx], edx
+        xor eax, eax
+        mov dword ptr [ecx+4], eax
+        add dword ptr [esi], 8
+        jmp L642052
+        L64200B:
+        sub esp, 1Ch
+        lea eax, [edi+4]
+        mov ecx, esp
+        mov dword ptr [esp+34h], esp
+        push eax
+        call sub_401DF0
+        push offset sub_641E60
+        mov ecx, ebx
+        call sub_5A67E0
+        mov edx, dword ptr [esi]
+        add esp, 20h
+        test eax, eax
+        jz L64203D
+        mov cx, word ptr [eax+8]
+        mov word ptr [esp+0Ch], cx
+        jmp L642044
+        L64203D:
+        mov word ptr [esp+0Ch], 0FFFFh
+        L642044:
+        mov ecx, dword ptr [esp+0Ch]
+        xor eax, eax
+        mov dword ptr [edx], ecx
+        mov dword ptr [edx+4], eax
+        add dword ptr [esi], 8
+        L642052:
+        test edi, edi
+        jz L642086
+        dec word ptr [edi+2]
+        cmp word ptr [edi+2], 0
+        ja L642086
+        mov eax, dword ptr dword_913BEC
+        test eax, eax
+        jnz L64207E
+        mov eax, offset dword_8EBA68
+        mov ecx, 1
+        call sub_6B4D40
+        mov dword ptr dword_913BEC, eax
+        L64207E:
+        mov edx, dword ptr [eax]
+        mov ecx, eax
+        push edi
+        call dword ptr [edx+0Ch]
+        L642086:
+        pop edi
+        pop esi
+        xor eax, eax
+        pop ebx
+        add esp, 8
+        ret
+    }
+}

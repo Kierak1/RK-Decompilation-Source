@@ -1,0 +1,46 @@
+int __usercall sub_5F2570@<eax>(int result@<eax>)
+{
+  *(_DWORD *)result = &off_7D1234;
+  *(_DWORD *)(result + 28) = 15;
+  *(_DWORD *)(result + 24) = 0;
+  *(_BYTE *)(result + 8) = 0;
+  *(_DWORD *)(result + 44) = 0;
+  *(_DWORD *)(result + 48) = 0;
+  *(_DWORD *)(result + 52) = 0;
+  *(_DWORD *)(result + 32) = 1;
+  *(_DWORD *)(result + 40) = 1;
+  *(_DWORD *)(result + 164) = 1;
+  *(_DWORD *)(result + 36) = 0;
+  *(_DWORD *)(result + 72) = 0;
+  *(_DWORD *)(result + 76) = -1;
+  *(_DWORD *)(result + 88) = 0;
+  *(_DWORD *)(result + 92) = 0;
+  *(_DWORD *)(result + 100) = 1132396544;
+  *(_DWORD *)(result + 96) = 1132396544;
+  *(_DWORD *)(result + 104) = 0;
+  *(_DWORD *)(result + 116) = 0;
+  *(_DWORD *)(result + 112) = 0;
+  *(_DWORD *)(result + 108) = 0;
+  *(_DWORD *)(result + 140) = 0;
+  *(_DWORD *)(result + 136) = 0;
+  *(_DWORD *)(result + 144) = 0;
+  *(_DWORD *)(result + 148) = 0;
+  *(_DWORD *)(result + 152) = 2;
+  *(_DWORD *)(result + 160) = 0;
+  *(_DWORD *)(result + 156) = 0;
+  *(_DWORD *)(result + 168) = 0;
+  *(_DWORD *)(result + 176) = 1148846080;
+  *(_DWORD *)(result + 180) = 0;
+  *(_DWORD *)(result + 188) = 1124073472;
+  *(_DWORD *)(result + 184) = 1124073472;
+  *(_DWORD *)(result + 200) = 1124073472;
+  *(_DWORD *)(result + 196) = 1124073472;
+  *(_DWORD *)(result + 212) = 1124073472;
+  *(_DWORD *)(result + 208) = 1124073472;
+  *(_DWORD *)(result + 216) = 0;
+  *(_DWORD *)(result + 204) = 0;
+  *(_DWORD *)(result + 192) = 0;
+  *(_DWORD *)(result + 172) = 0;
+  *(_DWORD *)(result + 68) = -1;
+  return result;
+}

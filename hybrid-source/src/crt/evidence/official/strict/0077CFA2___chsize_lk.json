@@ -1,0 +1,246 @@
+{
+ "address": "0x77CFA2",
+ "symbol_requested": "__chsize_lk",
+ "original": {
+  "size": 321,
+  "sha256": "55636b73a694c22877bf4a64e898ad31675cfa9624832458db680328a73d94ea",
+  "bytes": "558becb80c100000e88123ffffa1c881800053566a0133f656ff75088945fce8f69dffff83cbff83c40c3bc38985f8efffff0f84fb0000006a0256ff7508e8d79dffff83c40c3bc30f84e5000000578b7d0c2bf885ff7e7bbb00100000538d85fcefffff5650e803c0ffff6800800000ff7508e81706000083c4148985f4efffff3bfb8bc37d028bc7508d85fcefffff50ff7508e8089bffff83c40c83f8ff74082bf885ff7fdaeb18e87369ffff833805750be86069ffffc7000d00000083ceffffb5f4efffffff7508e8c00500005959eb487d466a00ff750cff7508e8389dffffff7508e8a494ffff83c41050ff1510a17a008bf0f7de1bf6f7de4e3bf3751ae81269ffffc7000d000000e81069ffff8bf8ff1568a27a0089076a00ffb5f8efffffff7508e8ef9cffff83c40c8bc65feb028bc38b4dfc5e5be83a81ffffc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_chsize.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_chsize.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\chsize.obj"
+ },
+ "object_symbol": "__chsize_lk",
+ "section": ".text",
+ "compiled": {
+  "size": 321,
+  "sha256": "2e073933695aa60818a3f6500a7c55d595c0fb476b61cb0ff59572950abd6885",
+  "extent": 321,
+  "bytes": "558becb80c100000e88123ffffa1c881800053566a0133f656ff75088945fce8f69dffff83cbff83c40c3bc38985f8efffff0f84fb0000006a0256ff7508e8d79dffff83c40c3bc30f84e5000000578b7d0c2bf885ff7e7bbb00100000538d85fcefffff5650e803c0ffff6800800000ff7508e81706000083c4148985f4efffff3bfb8bc37d028bc7508d85fcefffff50ff7508e8089bffff83c40c83f8ff74082bf885ff7fdaeb18e87369ffff833805750be86069ffffc7000d00000083ceffffb5f4efffffff7508e8c00500005959eb487d466a00ff750cff7508e8389dffffff7508e8a494ffff83c41050ff1510a17a008bf0f7de1bf6f7de4e3bf3751ae81269ffffc7000d000000e81069ffff8bf8ff1568a27a0089076a00ffb5f8efffffff7508e8ef9cffff83c40c8bc65feb028bc38b4dfc5e5be83a81ffffc9c3"
+ },
+ "relocated_sha256": "55636b73a694c22877bf4a64e898ad31675cfa9624832458db680328a73d94ea",
+ "relocations": [
+  {
+   "offset": "0x9",
+   "va": "0x77CFAB",
+   "type": 20,
+   "symbol": "__chkstk",
+   "candidates": [
+    "0x76F330"
+   ],
+   "chosen": "0x76F330",
+   "expected": "0xFFFF2381",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xE",
+   "va": "0x77CFB0",
+   "type": 6,
+   "symbol": "___security_cookie",
+   "candidates": [
+    "0x8081C8"
+   ],
+   "chosen": "0x8081C8",
+   "expected": "0x8081C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x20",
+   "va": "0x77CFC2",
+   "type": 20,
+   "symbol": "__lseek_lk",
+   "candidates": [
+    "0x776DBC"
+   ],
+   "chosen": "0x776DBC",
+   "expected": "0xFFFF9DF6",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x3F",
+   "va": "0x77CFE1",
+   "type": 20,
+   "symbol": "__lseek_lk",
+   "candidates": [
+    "0x776DBC"
+   ],
+   "chosen": "0x776DBC",
+   "expected": "0xFFFF9DD7",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x67",
+   "va": "0x77D009",
+   "type": 20,
+   "symbol": "_memset",
+   "candidates": [
+    "0x779010"
+   ],
+   "chosen": "0x779010",
+   "expected": "0xFFFFC003",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x74",
+   "va": "0x77D016",
+   "type": 20,
+   "symbol": "__setmode_lk",
+   "candidates": [
+    "0x77D631"
+   ],
+   "chosen": "0x77D631",
+   "expected": "0x617",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x95",
+   "va": "0x77D037",
+   "type": 20,
+   "symbol": "__write_lk",
+   "candidates": [
+    "0x776B43"
+   ],
+   "chosen": "0x776B43",
+   "expected": "0xFFFF9B08",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xAA",
+   "va": "0x77D04C",
+   "type": 20,
+   "symbol": "___doserrno",
+   "candidates": [
+    "0x7739C3"
+   ],
+   "chosen": "0x7739C3",
+   "expected": "0xFFFF6973",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xB4",
+   "va": "0x77D056",
+   "type": 20,
+   "symbol": "__errno",
+   "candidates": [
+    "0x7739BA"
+   ],
+   "chosen": "0x7739BA",
+   "expected": "0xFFFF6960",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xCB",
+   "va": "0x77D06D",
+   "type": 20,
+   "symbol": "__setmode_lk",
+   "candidates": [
+    "0x77D631"
+   ],
+   "chosen": "0x77D631",
+   "expected": "0x5C0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xDE",
+   "va": "0x77D080",
+   "type": 20,
+   "symbol": "__lseek_lk",
+   "candidates": [
+    "0x776DBC"
+   ],
+   "chosen": "0x776DBC",
+   "expected": "0xFFFF9D38",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xE6",
+   "va": "0x77D088",
+   "type": 20,
+   "symbol": "__get_osfhandle",
+   "candidates": [
+    "0x776530"
+   ],
+   "chosen": "0x776530",
+   "expected": "0xFFFF94A4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xF0",
+   "va": "0x77D092",
+   "type": 6,
+   "symbol": "__imp__SetEndOfFile@4",
+   "candidates": [
+    "0x7AA110"
+   ],
+   "chosen": "0x7AA110",
+   "expected": "0x7AA110",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x102",
+   "va": "0x77D0A4",
+   "type": 20,
+   "symbol": "__errno",
+   "candidates": [
+    "0x7739BA"
+   ],
+   "chosen": "0x7739BA",
+   "expected": "0xFFFF6912",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x10D",
+   "va": "0x77D0AF",
+   "type": 20,
+   "symbol": "___doserrno",
+   "candidates": [
+    "0x7739C3"
+   ],
+   "chosen": "0x7739C3",
+   "expected": "0xFFFF6910",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x115",
+   "va": "0x77D0B7",
+   "type": 6,
+   "symbol": "__imp__GetLastError@0",
+   "candidates": [
+    "0x7AA268"
+   ],
+   "chosen": "0x7AA268",
+   "expected": "0x7AA268",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x127",
+   "va": "0x77D0C9",
+   "type": 20,
+   "symbol": "__lseek_lk",
+   "candidates": [
+    "0x776DBC"
+   ],
+   "chosen": "0x776DBC",
+   "expected": "0xFFFF9CEF",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x13B",
+   "va": "0x77D0DD",
+   "type": 20,
+   "symbol": "@__security_check_cookie@4",
+   "candidates": [
+    "0x77521B"
+   ],
+   "chosen": "0x77521B",
+   "expected": "0xFFFF813A",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

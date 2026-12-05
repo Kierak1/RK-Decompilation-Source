@@ -1,0 +1,16 @@
+void __fastcall __noreturn sub_4EFB90(int a1, int a2)
+{
+  _BYTE v2[20]; // [esp+0h] [ebp-50h] BYREF
+  int v3; // [esp+14h] [ebp-3Ch]
+  int v4; // [esp+18h] [ebp-38h]
+  _DWORD pExceptionObject[13]; // [esp+1Ch] [ebp-34h] BYREF
+
+  v4 = 15;
+  v3 = 0;
+  v2[4] = 0;
+  sub_401B20(this: (std::_String_base *)v2, a2, a3: "vector<T> too long", a4: 0x12u);
+  pExceptionObject[12] = 0;
+  sub_401680(this: pExceptionObject, a2: (std::_String_base *)v2);
+  pExceptionObject[0] = &std::length_error::`vftable';
+  _CxxThrowException(pExceptionObject, pThrowInfo: (_ThrowInfo *)&_TI3_AVlength_error_std__);
+}

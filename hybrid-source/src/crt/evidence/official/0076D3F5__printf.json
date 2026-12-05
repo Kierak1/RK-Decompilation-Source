@@ -1,0 +1,27 @@
+{
+ "address": "0x76D3F5",
+ "symbol_requested": "_printf",
+ "original": {
+  "size": 102,
+  "sha256": "673b7eefc75ae3f6ec3213f57a2f793fcf9136cbb5d775d01fa61aea3181225a",
+  "bytes": "6a106810197b00e80b330000bea0798000566a01e867feffff59598365fc0056e8476700008945e48d450c50ff750856e89c4700008945e056ff75e4e8b367000083c418834dfcffe80e0000008b45e0e8fd320000c3bea0798000566a01e86ffeffff5959c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_printf.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_printf.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\printf.obj"
+ },
+ "object_symbol": "_printf",
+ "section": ".text",
+ "compiled": {
+  "size": 102,
+  "sha256": "4ce9129f3f59d4820162fcb6576949dfffb119d3fbcecddf0c700b9a44728617",
+  "extent": 102
+ },
+ "match": false,
+ "error": "unresolved symbol '__iob' at section+0xD",
+ "first_diff_offset": null
+}

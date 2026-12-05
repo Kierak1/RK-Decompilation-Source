@@ -1,0 +1,27 @@
+{
+ "address": "0x77259E",
+ "symbol_requested": "__mtinit",
+ "original": {
+  "size": 239,
+  "sha256": "e4008f1b462f78683a6fa8dec41f27d4bd85a590218cf4786564525fd8c5c976",
+  "bytes": "e8c5e3ffff85c07508e81dfeffff33c0c35657682c057e00ff15b0a17a008bf885ff746b8b3530a17a0068a01c7b0057ffd668941c7b0057a380e88100ffd668881c7b0057a384e88100ffd668801c7b0057a388e88100ffd6833d84e8810000a38ce881007528a1f0a17a00a384e88100a1e8a17a00a388e88100a1e4a17a00c70580e88100c0237700a38ce881006857247700ff1580e8810083f8ffa32c7f8000744133ff688c0000004757e8cfd7ffff8bf085f65959742b56ff352c7f8000ff1588e8810085c0741ac7465428838000897e14ff1538a17a00834e04ff89068bc7eb07e841fdffff33c05f5ec3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tidtable.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tidtable.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\tidtable.obj"
+ },
+ "object_symbol": "__mtinit",
+ "section": ".text",
+ "compiled": {
+  "size": 239,
+  "sha256": "c22b2a62b61627119f11638279d0c94e783717e1ca372a5729dde65e1d5d873f",
+  "extent": 239
+ },
+ "match": false,
+ "error": "unresolved symbol '_gpFlsAlloc' at section+0x39",
+ "first_diff_offset": null
+}

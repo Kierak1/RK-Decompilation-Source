@@ -1,0 +1,90 @@
+{
+ "address": "0x76CADF",
+ "symbol_requested": "___crtExitProcess",
+ "original": {
+  "size": 47,
+  "sha256": "6dd317c4ba034d1fa13ac9c5282a1db2d2b941981e1996ceef8dd5f05619f09a",
+  "bytes": "688c187b00ff15b0a17a0085c07416687c187b0050ff1530a17a0085c07406ff742404ffd0ff742404ff1534a27a00",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crt0dat.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crt0dat.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\crt0dat.obj"
+ },
+ "object_symbol": "___crtExitProcess",
+ "section": ".text",
+ "compiled": {
+  "size": 47,
+  "sha256": "f5473fc2de4b45fa3c66bb81cc8597d07baccab14737fd4385a27608b440705b",
+  "extent": 47,
+  "bytes": "688c187b00ff15b0a17a0085c07416687c187b0050ff1530a17a0085c07406ff742404ffd0ff742404ff1534a27a00"
+ },
+ "relocated_sha256": "6dd317c4ba034d1fa13ac9c5282a1db2d2b941981e1996ceef8dd5f05619f09a",
+ "relocations": [
+  {
+   "offset": "0x1",
+   "va": "0x76CAE0",
+   "type": 6,
+   "symbol": "??_C@_0M@MBOPBNBK@mscoree?4dll?$AA@",
+   "candidates": [
+    "0x7B188C"
+   ],
+   "chosen": "0x7B188C",
+   "expected": "0x7B188C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x7",
+   "va": "0x76CAE6",
+   "type": 6,
+   "symbol": "__imp__GetModuleHandleA@4",
+   "candidates": [
+    "0x7AA1B0"
+   ],
+   "chosen": "0x7AA1B0",
+   "expected": "0x7AA1B0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x10",
+   "va": "0x76CAEF",
+   "type": 6,
+   "symbol": "??_C@_0P@MIGLKIOC@CorExitProcess?$AA@",
+   "candidates": [
+    "0x7B187C"
+   ],
+   "chosen": "0x7B187C",
+   "expected": "0x7B187C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x17",
+   "va": "0x76CAF6",
+   "type": 6,
+   "symbol": "__imp__GetProcAddress@8",
+   "candidates": [
+    "0x7AA130"
+   ],
+   "chosen": "0x7AA130",
+   "expected": "0x7AA130",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2B",
+   "va": "0x76CB0A",
+   "type": 6,
+   "symbol": "__imp__ExitProcess@4",
+   "candidates": [
+    "0x7AA234"
+   ],
+   "chosen": "0x7AA234",
+   "expected": "0x7AA234",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

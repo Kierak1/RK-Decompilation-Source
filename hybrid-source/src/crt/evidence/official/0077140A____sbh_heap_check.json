@@ -1,0 +1,27 @@
+{
+ "address": "0x77140A",
+ "symbol_requested": "___sbh_heap_check",
+ "original": {
+  "size": 793,
+  "sha256": "9a9b4aaeec266fc34c3885f1e01d7168ffa9ff019e9eda5acb19ea6e2dc90f28",
+  "bytes": "558bec81ec38010000a1cc52a7008d0480c1e00250ff35d052a700ff15dca17a0085c0740583c8ffc9c3538b1dd052a700565733ff393dcc52a700895dcc897de47f0933c05f5e5bc9c333ff8b731068c441000056ff15dca17a0085c00f85760200008b430c8945f88d86440100008945dc8b430881c6c40000008945e0897df0897dec897df48975c8eb0233ff897dd8897de8897dfc6a4033c03945e0598dbdc8fefffff3ab0f8cc50100006800800000ff75f8ff15dca17a0085c00f851e0200008b55f833db81c2fc0f000083ba0cf0ffffff8db210f0ffff0f8510020000833aff0f85070200008b0ef6c1018bf974124981f9000400000f8fe5010000ff45fceb178bc1c1f8044883f83f7e036a3f588d8485c8feffffff0083f9100f8cc8010000f6c10f0f85bf01000081f9f00f00000f8fb30100008d04313978fc0f85a30100008bf03bf2729e0f859701000081c2001000004383fb080f8c6cffffff8b45fc8b7ddc39070f858501000033f68365fc008d5f088b43fc3bc7897dd4895dd00f84b20000008b4dfc3b8cb5c8feffff747f8b4df83bc10f826401000081c1008000003bc10f83560100008bc881e100f0ffff83c10c8d91f00f00003bca0f84310100003bc8740e8b1983e3fe03cb3bca8b5dd075ee3bca0f84170100008b08c1f9044983f93f7e036a3f593bce0f85050100008b4dd43948080f85fd000000ff45fc8945d48b40043bc70f8575ffffff837dfc00742183fe20b8000000807d0c8bced3e80945d80945f0eb0b8d4ee0d3e80945e80945ec8b45d43978040f85c50000008b4dfc3b8cb5c8feffff0f85b500000039030f85a90000004683fe408bfb0f8c06ffffff8b75c88b5dcc8b45d83b46800f85930000008b45e83b060f85880000008145f8008000008145dc04020000d165e0ff45f483c604837df4208975c80f8cdffdffff8b45f03b0375618b45ec3b4304755983c314ff45e48b45e43b05cc52a700895dcc0f8c76fdffffe96afdffff6afe58e964fdffff6afcebf66afaebf26af8ebee6af9ebea6afbebe66af7ebe26af5ebde6af4ebda6af3ebd66af6ebd26af1ebce6af2ebca6af0ebc66aefebc2",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sbheap.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_sbheap.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\sbheap.obj"
+ },
+ "object_symbol": "___sbh_heap_check",
+ "section": ".text",
+ "compiled": {
+  "size": 793,
+  "sha256": "2c2fbf976f13c2086e1e2c7bf59fc3f154b59d22fccba505bcb78e78ece86f9d",
+  "extent": 793
+ },
+ "match": false,
+ "error": "unresolved symbol '___sbh_cntHeaderList' at section+0xA",
+ "first_diff_offset": null
+}

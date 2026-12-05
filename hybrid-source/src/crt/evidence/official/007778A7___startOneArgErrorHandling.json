@@ -1,0 +1,42 @@
+{
+ "address": "0x7778A7",
+ "symbol_requested": "__startOneArgErrorHandling",
+ "original": {
+  "size": 60,
+  "sha256": "2e2ec0659c593551f2d3ae5143162ec3a9930daae4291e718f0236ed9293601e",
+  "bytes": "558bec83c4e08945e0dd5df8894de48b45108b4d148945e8894dec8d45088d4de0505152e85846000083c40cdd45f866817d087f027403d96d08c9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_genexcep.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_genexcep.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\genexcep.obj"
+ },
+ "object_symbol": "__startOneArgErrorHandling",
+ "section": ".text",
+ "compiled": {
+  "size": 60,
+  "sha256": "f575677be5eada9a5901b5445ef3448eff530eabe891b9bd9cc29d1410e53062",
+  "extent": 60,
+  "bytes": "558bec83c4e08945e0dd5df8894de48b45108b4d148945e8894dec8d45088d4de0505152e85846000083c40cdd45f866817d087f027403d96d08c9c3"
+ },
+ "relocated_sha256": "2e2ec0659c593551f2d3ae5143162ec3a9930daae4291e718f0236ed9293601e",
+ "relocations": [
+  {
+   "offset": "0x25",
+   "va": "0x7778CC",
+   "type": 20,
+   "symbol": "__87except",
+   "candidates": [
+    "0x77BF28"
+   ],
+   "chosen": "0x77BF28",
+   "expected": "0x4658",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

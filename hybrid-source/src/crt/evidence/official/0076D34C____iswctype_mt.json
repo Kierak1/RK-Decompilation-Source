@@ -1,0 +1,27 @@
+{
+ "address": "0x76D34C",
+ "symbol_requested": "___iswctype_mt",
+ "original": {
+  "size": 87,
+  "sha256": "a92d4232dfeb24a4a18263418c5e0cd98533201e472ec9a14debb2c0298a3908",
+  "bytes": "558bec5166817d0cffff743966817d0c000173100fb7450c8b0dc8808000668b0441eb288b4508ff7014ff70048d45fc506a018d450c506a01e85573000083c41885c0750433c0eb038b45fc0fb74d100fb7c023c1c9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_iswctype.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_iswctype.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\iswctype.obj"
+ },
+ "object_symbol": "___iswctype_mt",
+ "section": ".text",
+ "compiled": {
+  "size": 87,
+  "sha256": "0fcb46819f2a9699a7a35a14901b2ed42804de1b5fdad3da0c8e8e55ec16bf42",
+  "extent": 87
+ },
+ "match": false,
+ "error": "unresolved symbol '__pwctype' at section+0x1A",
+ "first_diff_offset": null
+}

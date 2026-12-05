@@ -1,0 +1,42 @@
+{
+ "address": "0x76C1B0",
+ "symbol_requested": "_srand",
+ "original": {
+  "size": 13,
+  "sha256": "cebdd490e8513bdef1053621789e05267a88ee4c90ec3d67bafc7705b775a975",
+  "bytes": "e8316200008b4c2404894814c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_rand.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_rand.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\rand.obj"
+ },
+ "object_symbol": "_srand",
+ "section": ".text",
+ "compiled": {
+  "size": 13,
+  "sha256": "28489ecb8d8373d25b62e9749486e9768f107c1d0b70ce44fe8c7f9d18c8aec4",
+  "extent": 13,
+  "bytes": "e8316200008b4c2404894814c3"
+ },
+ "relocated_sha256": "cebdd490e8513bdef1053621789e05267a88ee4c90ec3d67bafc7705b775a975",
+ "relocations": [
+  {
+   "offset": "0x1",
+   "va": "0x76C1B1",
+   "type": 20,
+   "symbol": "__getptd",
+   "candidates": [
+    "0x7723E6"
+   ],
+   "chosen": "0x7723E6",
+   "expected": "0x6231",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

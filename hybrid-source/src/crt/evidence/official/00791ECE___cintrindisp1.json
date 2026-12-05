@@ -1,0 +1,27 @@
+{
+ "address": "0x791ECE",
+ "symbol_requested": "__cintrindisp1",
+ "original": {
+  "size": 61,
+  "sha256": "0b63e3f9a4be30bd8e29785d1a62def7ed7291825c2576feb203c4af523ca2d6",
+  "bytes": "558bec81c430fdffff539bd9bd5cffffff833d6087800000741be8d357feff808d38fdffff0180a538fdfffffde85a0000005bc9c3dd957affffffebdd",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_87cdisp.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_87cdisp.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\87cdisp.obj"
+ },
+ "object_symbol": "__cintrindisp1",
+ "section": ".text",
+ "compiled": {
+  "size": 61,
+  "sha256": "aaf370b8b3fcca6e323b5c9bd8ecf6924a125ff5c0792e7388f6df8103ed65d5",
+  "extent": 61
+ },
+ "match": false,
+ "error": "unresolved symbol '__matherr_flag' at section+0x51",
+ "first_diff_offset": null
+}

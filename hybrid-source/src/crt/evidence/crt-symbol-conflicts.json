@@ -1,0 +1,296 @@
+{
+ "__iob": [
+  {
+   "first": 8419712,
+   "second": 8420320,
+   "address": 7787078,
+   "symbol": "__lock_file"
+  },
+  {
+   "first": 8419712,
+   "second": 8420320,
+   "address": 7787160,
+   "symbol": "__unlock_file"
+  },
+  {
+   "first": 8419712,
+   "second": 8419744,
+   "address": 7787509,
+   "symbol": "_printf"
+  },
+  {
+   "first": 8419712,
+   "second": 8419744,
+   "address": 7787509,
+   "symbol": "_printf"
+  },
+  {
+   "first": 8419712,
+   "second": 8419744,
+   "address": 7805471,
+   "symbol": "__flsbuf"
+  },
+  {
+   "first": 8419712,
+   "second": 8419776,
+   "address": 7805471,
+   "symbol": "__flsbuf"
+  },
+  {
+   "first": 8419712,
+   "second": 8419744,
+   "address": 7813985,
+   "symbol": "__stbuf"
+  },
+  {
+   "first": 8419712,
+   "second": 8419776,
+   "address": 7813985,
+   "symbol": "__stbuf"
+  }
+ ],
+ "_start_tics": [
+  {
+   "first": 8513280,
+   "second": 8513284,
+   "address": 7790571,
+   "symbol": "_clock"
+  },
+  {
+   "first": 8513280,
+   "second": 8513284,
+   "address": 7790638,
+   "symbol": "___inittime"
+  }
+ ],
+ "$T20007": [
+  {
+   "first": 8067168,
+   "second": 8067440,
+   "address": 7791567,
+   "symbol": "_fgetc"
+  }
+ ],
+ "__cfltcvt_tab": [
+  {
+   "first": 8422320,
+   "second": 8422324,
+   "address": 7794995,
+   "symbol": "__cfltcvt_init"
+  },
+  {
+   "first": 8422320,
+   "second": 8422328,
+   "address": 7794995,
+   "symbol": "__cfltcvt_init"
+  },
+  {
+   "first": 8422320,
+   "second": 8422332,
+   "address": 7794995,
+   "symbol": "__cfltcvt_init"
+  },
+  {
+   "first": 8422320,
+   "second": 8422336,
+   "address": 7794995,
+   "symbol": "__cfltcvt_init"
+  },
+  {
+   "first": 8422320,
+   "second": 8422340,
+   "address": 7794995,
+   "symbol": "__cfltcvt_init"
+  }
+ ],
+ "__locktable": [
+  {
+   "first": 8420868,
+   "second": 8420864,
+   "address": 7801192,
+   "symbol": "__mtinitlocks"
+  },
+  {
+   "first": 8420868,
+   "second": 8420864,
+   "address": 7801192,
+   "symbol": "__mtinitlocks"
+  },
+  {
+   "first": 8420868,
+   "second": 8420864,
+   "address": 7801265,
+   "symbol": "__mtdeletelocks"
+  },
+  {
+   "first": 8420868,
+   "second": 8421152,
+   "address": 7801265,
+   "symbol": "__mtdeletelocks"
+  },
+  {
+   "first": 8420868,
+   "second": 8420864,
+   "address": 7801265,
+   "symbol": "__mtdeletelocks"
+  },
+  {
+   "first": 8420868,
+   "second": 8421152,
+   "address": 7801265,
+   "symbol": "__mtdeletelocks"
+  },
+  {
+   "first": 8420868,
+   "second": 8420864,
+   "address": 7801350,
+   "symbol": "__unlock"
+  },
+  {
+   "first": 8420868,
+   "second": 8420864,
+   "address": 7801371,
+   "symbol": "__mtinitlocknum"
+  },
+  {
+   "first": 8420868,
+   "second": 8420864,
+   "address": 7801531,
+   "symbol": "__lock"
+  }
+ ],
+ "_errtable": [
+  {
+   "first": 8421168,
+   "second": 8421172,
+   "address": 7813580,
+   "symbol": "__dosmaperr"
+  }
+ ],
+ "___pioinfo": [
+  {
+   "first": 10965440,
+   "second": 10965444,
+   "address": 7816113,
+   "symbol": "__ioinit"
+  }
+ ],
+ "__mbctype": [
+  {
+   "first": 10964865,
+   "second": 10964864,
+   "address": 7818471,
+   "symbol": "__setmbcp"
+  }
+ ],
+ "__days": [
+  {
+   "first": 8423368,
+   "second": 8423364,
+   "address": 7825327,
+   "symbol": "___loctotime_t"
+  }
+ ],
+ "_rterrs": [
+  {
+   "first": 8422032,
+   "second": 8422036,
+   "address": 7827163,
+   "symbol": "__NMSG_WRITE"
+  },
+  {
+   "first": 8422032,
+   "second": 8422036,
+   "address": 7827163,
+   "symbol": "__NMSG_WRITE"
+  }
+ ],
+ "?_pgmname@?1??_setargv@@9@9": [
+  {
+   "first": 8513960,
+   "second": 8514220,
+   "address": 7828607,
+   "symbol": "__setargv"
+  }
+ ],
+ "?_names@?1??_get_fname@@9@9": [
+  {
+   "first": 8422440,
+   "second": 8422444,
+   "address": 7831771,
+   "symbol": "__umatherr"
+  }
+ ],
+ "___lconv_c": [
+  {
+   "first": 8422900,
+   "second": 8422904,
+   "address": 7835340,
+   "symbol": "___free_lconv_num"
+  },
+  {
+   "first": 8422900,
+   "second": 8422908,
+   "address": 7835340,
+   "symbol": "___free_lconv_num"
+  },
+  {
+   "first": 8422900,
+   "second": 8422912,
+   "address": 7835435,
+   "symbol": "___free_lconv_mon"
+  },
+  {
+   "first": 8422900,
+   "second": 8422916,
+   "address": 7835435,
+   "symbol": "___free_lconv_mon"
+  },
+  {
+   "first": 8422900,
+   "second": 8422920,
+   "address": 7835435,
+   "symbol": "___free_lconv_mon"
+  },
+  {
+   "first": 8422900,
+   "second": 8422924,
+   "address": 7835435,
+   "symbol": "___free_lconv_mon"
+  },
+  {
+   "first": 8422900,
+   "second": 8422928,
+   "address": 7835435,
+   "symbol": "___free_lconv_mon"
+  },
+  {
+   "first": 8422900,
+   "second": 8422932,
+   "address": 7835435,
+   "symbol": "___free_lconv_mon"
+  },
+  {
+   "first": 8422900,
+   "second": 8422936,
+   "address": 7835435,
+   "symbol": "___free_lconv_mon"
+  }
+ ],
+ "clv": [
+  {
+   "first": 8084304,
+   "second": 8084320,
+   "address": 7836569,
+   "symbol": "__pow_pentium4"
+  }
+ ],
+ "_rgValidPages": [
+  {
+   "first": 8514360,
+   "second": 8514356,
+   "address": 7840557,
+   "symbol": "__ValidateEH3RN"
+  }
+ ]
+}

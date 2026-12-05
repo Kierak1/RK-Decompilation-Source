@@ -1,0 +1,27 @@
+{
+ "address": "0x774CE7",
+ "symbol_requested": "__setmbcp",
+ "original": {
+  "size": 336,
+  "sha256": "390cff0824950d3977b46ad86ce4bfd09693d4427b93d1b6003391f180cbe5db",
+  "bytes": "6a146840237b00e819baffff834de0ff6a0de8bdbdffff5933ff897dfc893da0e881008b450883f8fe7512c705a0e8810001000000ff150ca27a00eb2b83f8fd7512c705a0e8810001000000ff1508a27a00eb1483f8fc750fc705a0e8810001000000a1fcea81008945083b058450a7000f84bb0000008b35744fa7008975dc3bf77404393e74106820020000e8758bffff598bf08975dc3bf7747fff7508e8ccfdffff598945e03bc7756f893ea18450a700894604a1784fa700894608a1704fa70089460c33c08945e483f8057d10668b0c459050a70066894c461040ebe833c08945e43d010100007d0d8a88804fa700884c301c40ebe933c08945e43d000100007d108a88a050a700888c301d01000040ebe68935744fa700837de0ff75143b35744fa700740c56e84a70ffff59eb03897de0834dfcffe8090000008b45e0e81ab9ffffc36a0de8d1bbffff59c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mbctype.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mbctype.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\mbctype.obj"
+ },
+ "object_symbol": "__setmbcp",
+ "section": ".text",
+ "compiled": {
+  "size": 336,
+  "sha256": "870ded8b3c7ecd6241bdabb52c1c80d45b8841f80ea7594d50e2515747637aab",
+  "extent": 336
+ },
+ "match": false,
+ "error": "unresolved symbol '_fSystemSet' at section+0x1F",
+ "first_diff_offset": null
+}

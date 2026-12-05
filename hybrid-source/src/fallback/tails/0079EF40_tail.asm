@@ -1,0 +1,35 @@
+; Raw MASM transcription for 0x79EF40 (tail_79EF40).
+.686
+.xmm
+.model flat, C
+option casemap:none
+assume fs:nothing
+assume gs:nothing
+
+EXTERN sub_41BC00:PROC
+EXTERN sub_47E250:PROC
+EXTERN sub_4869D0:PROC
+EXTERN sub_76F3F6:PROC
+
+.code
+
+PUBLIC fallback_79EF40
+fallback_79EF40 PROC
+mov ecx, dword ptr [ebp+4h]
+jmp sub_47E250
+mov ecx, dword ptr [ebp+4h]
+add ecx, 5Ch
+jmp sub_41BC00
+mov ecx, dword ptr [ebp+4h]
+add ecx, 88h
+jmp sub_41BC00
+mov eax, dword ptr [ebp+4h]
+db 005h, 0C0h, 000h, 000h, 000h
+push eax
+call sub_4869D0
+ret
+mov eax, 7F558Ch
+jmp sub_76F3F6
+fallback_79EF40 ENDP
+
+END

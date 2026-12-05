@@ -1,0 +1,54 @@
+{
+ "address": "0x76D900",
+ "symbol_requested": "_ctime",
+ "original": {
+  "size": 25,
+  "sha256": "da991e6bdd42a063cc502fa68389fcd29496aac1e8f856711113383779169a57",
+  "bytes": "ff742404e86205000085c059740850e88b7a000059c333c0c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_ctime.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_ctime.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\ctime.obj"
+ },
+ "object_symbol": "_ctime",
+ "section": ".text",
+ "compiled": {
+  "size": 25,
+  "sha256": "af079735ba08d7b5bf0650ba9accdaec0c7e7b85ffc983c1cd450eceeb688e78",
+  "extent": 25,
+  "bytes": "ff742404e86205000085c059740850e88b7a000059c333c0c3"
+ },
+ "relocated_sha256": "da991e6bdd42a063cc502fa68389fcd29496aac1e8f856711113383779169a57",
+ "relocations": [
+  {
+   "offset": "0x5",
+   "va": "0x76D905",
+   "type": 20,
+   "symbol": "_localtime",
+   "candidates": [
+    "0x76DE6B"
+   ],
+   "chosen": "0x76DE6B",
+   "expected": "0x562",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x10",
+   "va": "0x76D910",
+   "type": 20,
+   "symbol": "_asctime",
+   "candidates": [
+    "0x77539F"
+   ],
+   "chosen": "0x77539F",
+   "expected": "0x7A8B",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

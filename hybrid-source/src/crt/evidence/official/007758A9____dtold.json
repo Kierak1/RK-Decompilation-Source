@@ -1,0 +1,29 @@
+{
+ "address": "0x7758A9",
+ "symbol_requested": "___dtold",
+ "original": {
+  "size": 186,
+  "sha256": "6473f9dfd544aab6a4aab656bc5cdcfc6ba28dbc80e2fc7946b55f48853ea792",
+  "bytes": "558bec518b550c33c0668b4206535657bfff070000be000000808975fc8bc8c1e904250080000023cf89450c8b42048b120fb7d925ffff0f0085db74133bdf74088db9003c0000eb28bfff7f0000eb2133db3bc375123bd3750e8b4508895804891866895808eb4d8db9013c0000895dfc8bcac1e915c1e00b0bc80b4dfc8b4508c1e20b85ce8948048910751f8b088b50048bd9d1e2c1eb1f0bd303c981c7ffff000085d6895004890874e18b4d0c0bcf668948085f5e5bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_cfout.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_cfout.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\cfout.obj"
+ },
+ "object_symbol": "___dtold",
+ "section": ".text",
+ "compiled": {
+  "size": 186,
+  "sha256": "6473f9dfd544aab6a4aab656bc5cdcfc6ba28dbc80e2fc7946b55f48853ea792",
+  "extent": 186,
+  "bytes": "558bec518b550c33c0668b4206535657bfff070000be000000808975fc8bc8c1e904250080000023cf89450c8b42048b120fb7d925ffff0f0085db74133bdf74088db9003c0000eb28bfff7f0000eb2133db3bc375123bd3750e8b4508895804891866895808eb4d8db9013c0000895dfc8bcac1e915c1e00b0bc80b4dfc8b4508c1e20b85ce8948048910751f8b088b50048bd9d1e2c1eb1f0bd303c981c7ffff000085d6895004890874e18b4d0c0bcf668948085f5e5bc9c3"
+ },
+ "relocated_sha256": "6473f9dfd544aab6a4aab656bc5cdcfc6ba28dbc80e2fc7946b55f48853ea792",
+ "relocations": [],
+ "match": true,
+ "first_diff_offset": null
+}

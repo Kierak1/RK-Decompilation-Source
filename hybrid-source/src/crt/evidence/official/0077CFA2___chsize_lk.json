@@ -1,0 +1,27 @@
+{
+ "address": "0x77CFA2",
+ "symbol_requested": "__chsize_lk",
+ "original": {
+  "size": 321,
+  "sha256": "55636b73a694c22877bf4a64e898ad31675cfa9624832458db680328a73d94ea",
+  "bytes": "558becb80c100000e88123ffffa1c881800053566a0133f656ff75088945fce8f69dffff83cbff83c40c3bc38985f8efffff0f84fb0000006a0256ff7508e8d79dffff83c40c3bc30f84e5000000578b7d0c2bf885ff7e7bbb00100000538d85fcefffff5650e803c0ffff6800800000ff7508e81706000083c4148985f4efffff3bfb8bc37d028bc7508d85fcefffff50ff7508e8089bffff83c40c83f8ff74082bf885ff7fdaeb18e87369ffff833805750be86069ffffc7000d00000083ceffffb5f4efffffff7508e8c00500005959eb487d466a00ff750cff7508e8389dffffff7508e8a494ffff83c41050ff1510a17a008bf0f7de1bf6f7de4e3bf3751ae81269ffffc7000d000000e81069ffff8bf8ff1568a27a0089076a00ffb5f8efffffff7508e8ef9cffff83c40c8bc65feb028bc38b4dfc5e5be83a81ffffc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_chsize.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_chsize.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\chsize.obj"
+ },
+ "object_symbol": "__chsize_lk",
+ "section": ".text",
+ "compiled": {
+  "size": 321,
+  "sha256": "2e073933695aa60818a3f6500a7c55d595c0fb476b61cb0ff59572950abd6885",
+  "extent": 321
+ },
+ "match": false,
+ "error": "unresolved symbol '__chkstk' at section+0x9",
+ "first_diff_offset": null
+}

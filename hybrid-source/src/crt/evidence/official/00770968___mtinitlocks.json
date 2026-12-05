@@ -1,0 +1,27 @@
+{
+ "address": "0x770968",
+ "symbol_requested": "__mtinitlocks",
+ "original": {
+  "size": 73,
+  "sha256": "842fbf0a790a6589371417e6ddb928273ee96145c4e199715f8a85631cfe76eb",
+  "bytes": "565733f6bf30e78100833cf5047e800001751e8d04f5007e8000893868a00f0000ff3083c718e8d39b000085c05959740c4683fe247cd233c0405f5ec38324f5007e80000033c0ebf1",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mlock.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mlock.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\mlock.obj"
+ },
+ "object_symbol": "__mtinitlocks",
+ "section": ".text",
+ "compiled": {
+  "size": 73,
+  "sha256": "279f41aaf62b585f8f3ccbad63d94ed01be8348872cb2ab76258bb58fb7dbb89",
+  "extent": 73
+ },
+ "match": false,
+ "error": "unresolved symbol '_lclcritsects' at section+0x5",
+ "first_diff_offset": null
+}

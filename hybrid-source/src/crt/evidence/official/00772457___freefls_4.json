@@ -1,0 +1,27 @@
+{
+ "address": "0x772457",
+ "symbol_requested": "__freefls@4",
+ "original": {
+  "size": 327,
+  "sha256": "09b749ac78ce396a10f1a83e49f75b9426045db707064dffe0d7679a730067c9",
+  "bytes": "6a1068681c7b00e8a9e2ffff8b750833ff3bf70f840c0100008b46243bc7740750e8e399ffff598b462c3bc7740750e8d599ffff598b46343bc7740750e8c799ffff598b463c3bc7740750e8b999ffff598b46443bc7740750e8ab99ffff598b46483bc7740750e89d99ffff598b46543d28838000740750e88c99ffff596a0de8dfe5ffff59897dfc8b46608945e43bc77413ff08750f3b05744fa700740750e86499ffff59834dfcffe8830000006a0ce8aee5ffff59c745fc010000008b46648945e03bc7744dff0839782c74058b482cff0939783474058b4834ff0939783074058b4830ff0939784074058b4840ff098b484cff89b40000003b059c7c800074123d487c8000740b3938750750e817d3ffff59834dfcffe82000000056e8e598ffff59e8c6e1ffffc2040033ff8b75086a0de876e4ffff59c38b75086a0ce86ae4ffff59c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tidtable.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tidtable.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\tidtable.obj"
+ },
+ "object_symbol": "__freefls@4",
+ "section": ".text",
+ "compiled": {
+  "size": 327,
+  "sha256": "364ae2ec0285df22080d0f42cc8b32acee9df93a3e694a5e4eca2533660e9964",
+  "extent": 327
+ },
+ "match": false,
+ "error": "unresolved symbol '__XcptActTab' at section+0x71",
+ "first_diff_offset": null
+}

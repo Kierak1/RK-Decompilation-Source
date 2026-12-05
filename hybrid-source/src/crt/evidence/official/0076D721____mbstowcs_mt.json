@@ -1,0 +1,90 @@
+{
+ "address": "0x76D721",
+ "symbol_requested": "___mbstowcs_mt",
+ "original": {
+  "size": 251,
+  "sha256": "7fa036a43ea0fb7aecbd7afdedc676694ad786631cee708aee1979f4fa046303",
+  "bytes": "558bec518b550c535633f633c03bd6570f84b60000008b5d143bde0f84d50000008b7d0839771475293bde0f86c50000008b4d1003c8660fb6316689328039000f84b00000004042423bc372e4e9a40000008b3538a27a00538b5d10526aff536a09ff7704ffd685c00f8586000000ff1568a27a0083f87a7410e81a620000c7002a00000083c8ffeb6c8b45148945fc8bc38a08ff4dfc84c9741a8b57480fb6c9f6444a018074064080380074cc40837dfc0075ddff75142bc3ff750c50536a01ff7704ffd685c0752cebae8b4508397014750bff7510e8a32a000059eb1756566affff75106a09ff7004ff1538a27a003bc67485485f5e5bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mbstowcs.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_mbstowcs.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\mbstowcs.obj"
+ },
+ "object_symbol": "___mbstowcs_mt",
+ "section": ".text",
+ "compiled": {
+  "size": 251,
+  "sha256": "a635ad52bee16540c14f927dbbd3660822663201ab76609c5103fc7c9b795cc7",
+  "extent": 251,
+  "bytes": "558bec518b550c535633f633c03bd6570f84b60000008b5d143bde0f84d50000008b7d0839771475293bde0f86c50000008b4d1003c8660fb6316689328039000f84b00000004042423bc372e4e9a40000008b3538a27a00538b5d10526aff536a09ff7704ffd685c00f8586000000ff1568a27a0083f87a7410e81a620000c7002a00000083c8ffeb6c8b45148945fc8bc38a08ff4dfc84c9741a8b57480fb6c9f6444a018074064080380074cc40837dfc0075ddff75142bc3ff750c50536a01ff7704ffd685c0752cebae8b4508397014750bff7510e8a32a000059eb1756566affff75106a09ff7004ff1538a27a003bc67485485f5e5bc9c3"
+ },
+ "relocated_sha256": "7fa036a43ea0fb7aecbd7afdedc676694ad786631cee708aee1979f4fa046303",
+ "relocations": [
+  {
+   "offset": "0x54",
+   "va": "0x76D775",
+   "type": 6,
+   "symbol": "__imp__MultiByteToWideChar@24",
+   "candidates": [
+    "0x7AA238"
+   ],
+   "chosen": "0x7AA238",
+   "expected": "0x7AA238",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x71",
+   "va": "0x76D792",
+   "type": 6,
+   "symbol": "__imp__GetLastError@0",
+   "candidates": [
+    "0x7AA268"
+   ],
+   "chosen": "0x7AA268",
+   "expected": "0x7AA268",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x7B",
+   "va": "0x76D79C",
+   "type": 20,
+   "symbol": "__errno",
+   "candidates": [
+    "0x7739BA"
+   ],
+   "chosen": "0x7739BA",
+   "expected": "0x621A",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xD8",
+   "va": "0x76D7F9",
+   "type": 20,
+   "symbol": "_strlen",
+   "candidates": [
+    "0x7702A0"
+   ],
+   "chosen": "0x7702A0",
+   "expected": "0x2AA3",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xED",
+   "va": "0x76D80E",
+   "type": 6,
+   "symbol": "__imp__MultiByteToWideChar@24",
+   "candidates": [
+    "0x7AA238"
+   ],
+   "chosen": "0x7AA238",
+   "expected": "0x7AA238",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

@@ -1,0 +1,27 @@
+{
+ "address": "0x76C32D",
+ "symbol_requested": "_atol",
+ "original": {
+  "size": 136,
+  "sha256": "a3d30dad86eab3d8dcf804f499b639a82fe6c911b2faf94f3beea32ba6776c52",
+  "bytes": "5657e8b26000008b78643b3d9c7c80007407e8cf3600008bf88b74240c837f28010fb6067e0e6a085057e83163000083c40ceb0a8b4f480fb6044183e00885c0740346ebd80fb60e4683f92d8bd1740583f92b75040fb60e4633c083f9307c0a83f9397f0583e930eb0383c9ff83f9ff740c8d04808d04410fb60e46ebdd83fa2d5f5e7502f7d8c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_atox.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_atox.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\atox.obj"
+ },
+ "object_symbol": "_atol",
+ "section": ".text",
+ "compiled": {
+  "size": 136,
+  "sha256": "5b3dc3f104c0aef7578b39445170bac64eb55de0ff82ea313698e252a2c3ca9f",
+  "extent": 136
+ },
+ "match": false,
+ "error": "unresolved symbol '___ptlocinfo' at section+0xC",
+ "first_diff_offset": null
+}

@@ -1,0 +1,78 @@
+{
+ "address": "0x778983",
+ "symbol_requested": "?FindHandlerForForeignException@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@HH1@Z",
+ "original": {
+  "size": 190,
+  "sha256": "8069345bb2058b91c434f03312c087ede2cf8e8adbc1ad0c4ebf0708638a1e3c",
+  "bytes": "558bec5151568b7508813e030000800f84a6000000e8499affff83787400741fff7524ff7520ff7518ff7514ff7510ff750c56e8ac6affff83c41c85c0757c8b751c578d45f8508d45fc5056ff7520ff7518e8066cffff8bf88b45fc83c4143b45f87356533b377c423b77047f3d8b470c8b4f10c1e00403c18b48f485c97406807908007525ff75248b750cff75208d58f0ff751833c9ff7514ff7510ff7508e8f4feffff8b751c83c418ff45fc8b45fc83c7143b45f872ac5b5f5ec9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_frame.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_frame.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\frame.obj"
+ },
+ "object_symbol": "?FindHandlerForForeignException@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@HH1@Z",
+ "section": ".text",
+ "compiled": {
+  "size": 190,
+  "sha256": "e8f6f1301d818b5e1b0df0ae0076659d98fd3cb5d9fd6a89ecd6cb7d10ae0163",
+  "extent": 190,
+  "bytes": "558bec5151568b7508813e030000800f84a6000000e8499affff83787400741fff7524ff7520ff7518ff7514ff7510ff750c56e8ac6affff83c41c85c0757c8b751c578d45f8508d45fc5056ff7520ff7518e8066cffff8bf88b45fc83c4143b45f87356533b377c423b77047f3d8b470c8b4f10c1e00403c18b48f485c97406807908007525ff75248b750cff75208d58f0ff751833c9ff7514ff7510ff7508e8f4feffff8b751c83c418ff45fc8b45fc83c7143b45f872ac5b5f5ec9c3"
+ },
+ "relocated_sha256": "8069345bb2058b91c434f03312c087ede2cf8e8adbc1ad0c4ebf0708638a1e3c",
+ "relocations": [
+  {
+   "offset": "0x16",
+   "va": "0x778999",
+   "type": 20,
+   "symbol": "__getptd",
+   "candidates": [
+    "0x7723E6"
+   ],
+   "chosen": "0x7723E6",
+   "expected": "0xFFFF9A49",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x34",
+   "va": "0x7789B7",
+   "type": 20,
+   "symbol": "?_CallSETranslator@@YAHPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAX2PBU_s_FuncInfo@@H1@Z",
+   "candidates": [
+    "0x76F467"
+   ],
+   "chosen": "0x76F467",
+   "expected": "0xFFFF6AAC",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x53",
+   "va": "0x7789D6",
+   "type": 20,
+   "symbol": "?_GetRangeOfTrysToCheck@@YAPBU_s_TryBlockMapEntry@@PBU_s_FuncInfo@@HHPAI1@Z",
+   "candidates": [
+    "0x76F5E0"
+   ],
+   "chosen": "0x76F5E0",
+   "expected": "0xFFFF6C06",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xA1",
+   "va": "0x778A24",
+   "type": 20,
+   "symbol": "?CatchIt@@YAXPAUEHExceptionRecord@@PAUEHRegistrationNode@@PAU_CONTEXT@@PAXPBU_s_FuncInfo@@PBU_s_HandlerType@@PBU_s_CatchableType@@PBU_s_TryBlockMapEntry@@H1E@Z",
+   "candidates": [
+    "0x77891C"
+   ],
+   "chosen": "0x77891C",
+   "expected": "0xFFFFFEF4",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

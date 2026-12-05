@@ -1,0 +1,27 @@
+{
+ "address": "0x7784AA",
+ "symbol_requested": "___FrameUnwindToState",
+ "original": {
+  "size": 206,
+  "sha256": "832e2dce301605d4bbcae877411047ff6422ae050e1d0918d68052eeb4ce3076",
+  "bytes": "6a106850297b00e85682ffff8b5d088b73088975e4e8229fffff0584000000ff008365fc008b7d103b7514746483feff7e053b77047c05e8f681ffff8bc6c1e0038b4f0803c88b318975e0c745fc010000008379040074158973086803010000538b4f08ff740104e8d90700008365fc00eb198b45ece867ffffffc38b65e88365fc008b7d108b5d088b75e08975e4eb97834dfcffe8190000003b75147405e88e81ffff897308e8f181ffffc38b5d088b75e4e8849effff83b884000000007e0ce8769effff0584000000ff08c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_frame.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_frame.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\frame.obj"
+ },
+ "object_symbol": "___FrameUnwindToState",
+ "section": ".text",
+ "compiled": {
+  "size": 206,
+  "sha256": "bc96c8ec992daac10c6a796c719104cb7814f611ed60e5b37986df153d1d4e8c",
+  "extent": 206
+ },
+ "match": false,
+ "error": "unresolved symbol '?_inconsistency@@YAXXZ' at section+0x38",
+ "first_diff_offset": null
+}

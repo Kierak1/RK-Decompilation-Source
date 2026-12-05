@@ -1,0 +1,54 @@
+{
+ "address": "0x76DA98",
+ "symbol_requested": "_time",
+ "original": {
+  "size": 57,
+  "sha256": "405ee701bb42e57e45c2012a082e73330b76b6d3519668a0546443cdbf5e6d9a",
+  "bytes": "558bec51518d45f850ff159ca17a008b45f88b4dfc6a00050080c12a688096980081d1214e62fe5150e80a7f00008b4d0885c974028901c9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_time.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_time.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\time.obj"
+ },
+ "object_symbol": "_time",
+ "section": ".text",
+ "compiled": {
+  "size": 57,
+  "sha256": "5cab13b19de6bab0783efdb6815c85fac69f686fb6a95fb99e8d36ae80228003",
+  "extent": 57,
+  "bytes": "558bec51518d45f850ff159ca17a008b45f88b4dfc6a00050080c12a688096980081d1214e62fe5150e80a7f00008b4d0885c974028901c9c3"
+ },
+ "relocated_sha256": "405ee701bb42e57e45c2012a082e73330b76b6d3519668a0546443cdbf5e6d9a",
+ "relocations": [
+  {
+   "offset": "0xB",
+   "va": "0x76DAA3",
+   "type": 6,
+   "symbol": "__imp__GetSystemTimeAsFileTime@4",
+   "candidates": [
+    "0x7AA19C"
+   ],
+   "chosen": "0x7AA19C",
+   "expected": "0x7AA19C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2A",
+   "va": "0x76DAC2",
+   "type": 20,
+   "symbol": "__aulldiv",
+   "candidates": [
+    "0x7759D0"
+   ],
+   "chosen": "0x7759D0",
+   "expected": "0x7F0A",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

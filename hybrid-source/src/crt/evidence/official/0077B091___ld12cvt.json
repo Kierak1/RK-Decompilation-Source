@@ -1,0 +1,138 @@
+{
+ "address": "0x77B091",
+ "symbol_requested": "__ld12cvt",
+ "original": {
+  "size": 344,
+  "sha256": "bf60735d421f2a63a07bd08de380d426fcfe5e29ab5f900d82c73ffea80d3f93",
+  "bytes": "558bec83ec188b45080fb7480a53568b7510578bf981e100800000894d088b4806894df48b48020fb700c1e01081e7ff7f000081efff3f000081ff01c0ffff8945fc8d45f4894df850751e33dbe81affffff85c0590f85bd0000008d7df4ababab6a0258e9b10000008d45e850e8dffeffffff76088d45f450e861feffff83c41085c07401478b46048bc82b4e083bf97d0a33c08d7df4abababeb3c3bf87f3c2bc78bf88d45e8508d45f450e8a0feffff8d45f45750e8cafeffffff76088d45f450e818feffff8b460c40508d45f450e8b0feffff83c42033dbeb853b3eff760c7c2133c08d7df4ababab804df7808d45f450e88dfeffff8b5e14031e5933c05940eb168b5e148065f77f8d45f45003dfe86ffeffff595933c06a1f592b4e0c8b7610d3e38b4d08f7d91bc981e1000000800bd90b5df483fe40750d8b4d0c8b55f88959048911eb0a83fe2075058b4d0c89195f5e5bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_intrncvt.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_intrncvt.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\intrncvt.obj"
+ },
+ "object_symbol": "__ld12cvt",
+ "section": ".text",
+ "compiled": {
+  "size": 344,
+  "sha256": "bf64db66322f59c85b88b017e5b27cd64280ec753229b6bbbdd31c7a4a3ffc76",
+  "extent": 344,
+  "bytes": "558bec83ec188b45080fb7480a53568b7510578bf981e100800000894d088b4806894df48b48020fb700c1e01081e7ff7f000081efff3f000081ff01c0ffff8945fc8d45f4894df850751e33dbe81affffff85c0590f85bd0000008d7df4ababab6a0258e9b10000008d45e850e8dffeffffff76088d45f450e861feffff83c41085c07401478b46048bc82b4e083bf97d0a33c08d7df4abababeb3c3bf87f3c2bc78bf88d45e8508d45f450e8a0feffff8d45f45750e8cafeffffff76088d45f450e818feffff8b460c40508d45f450e8b0feffff83c42033dbeb853b3eff760c7c2133c08d7df4ababab804df7808d45f450e88dfeffff8b5e14031e5933c05940eb168b5e148065f77f8d45f45003dfe86ffeffff595933c06a1f592b4e0c8b7610d3e38b4d08f7d91bc981e1000000800bd90b5df483fe40750d8b4d0c8b55f88959048911eb0a83fe2075058b4d0c89195f5e5bc9c3"
+ },
+ "relocated_sha256": "bf60735d421f2a63a07bd08de380d426fcfe5e29ab5f900d82c73ffea80d3f93",
+ "relocations": [
+  {
+   "offset": "0x4E",
+   "va": "0x77B0DF",
+   "type": 20,
+   "symbol": "__IsZeroMan",
+   "candidates": [
+    "0x77AFFD"
+   ],
+   "chosen": "0x77AFFD",
+   "expected": "0xFFFFFF1A",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x6E",
+   "va": "0x77B0FF",
+   "type": 20,
+   "symbol": "__CopyMan",
+   "candidates": [
+    "0x77AFE2"
+   ],
+   "chosen": "0x77AFE2",
+   "expected": "0xFFFFFEDF",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x7A",
+   "va": "0x77B10B",
+   "type": 20,
+   "symbol": "__RoundMan",
+   "candidates": [
+    "0x77AF70"
+   ],
+   "chosen": "0x77AF70",
+   "expected": "0xFFFFFE61",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xAD",
+   "va": "0x77B13E",
+   "type": 20,
+   "symbol": "__CopyMan",
+   "candidates": [
+    "0x77AFE2"
+   ],
+   "chosen": "0x77AFE2",
+   "expected": "0xFFFFFEA0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xB7",
+   "va": "0x77B148",
+   "type": 20,
+   "symbol": "__ShrMan",
+   "candidates": [
+    "0x77B016"
+   ],
+   "chosen": "0x77B016",
+   "expected": "0xFFFFFECA",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xC3",
+   "va": "0x77B154",
+   "type": 20,
+   "symbol": "__RoundMan",
+   "candidates": [
+    "0x77AF70"
+   ],
+   "chosen": "0x77AF70",
+   "expected": "0xFFFFFE18",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xD1",
+   "va": "0x77B162",
+   "type": 20,
+   "symbol": "__ShrMan",
+   "candidates": [
+    "0x77B016"
+   ],
+   "chosen": "0x77B016",
+   "expected": "0xFFFFFEB0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xF4",
+   "va": "0x77B185",
+   "type": 20,
+   "symbol": "__ShrMan",
+   "candidates": [
+    "0x77B016"
+   ],
+   "chosen": "0x77B016",
+   "expected": "0xFFFFFE8D",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x112",
+   "va": "0x77B1A3",
+   "type": 20,
+   "symbol": "__ShrMan",
+   "candidates": [
+    "0x77B016"
+   ],
+   "chosen": "0x77B016",
+   "expected": "0xFFFFFE6F",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

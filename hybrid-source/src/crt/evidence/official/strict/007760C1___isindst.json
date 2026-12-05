@@ -1,0 +1,102 @@
+{
+ "address": "0x7760C1",
+ "symbol_requested": "__isindst",
+ "original": {
+  "size": 62,
+  "sha256": "fbddf79b611a33832ce8750284ff2d319714568c08193de6334779893ef9a1d9",
+  "bytes": "6a0c68e0237b00e83fa6ffff6a06e8e7a9ffff598365fc008b5d08e80dfeffff8945e4834dfcffe8090000008b45e4e852a6ffffc36a06e809a9ffff59c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tzset.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_tzset.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\tzset.obj"
+ },
+ "object_symbol": "__isindst",
+ "section": ".text",
+ "compiled": {
+  "size": 62,
+  "sha256": "cd3c09088f7ffc137d8f5365c16a1c650a0cf0e472a18fd704250f8b7af7c4dd",
+  "extent": 62,
+  "bytes": "6a0c68e0237b00e83fa6ffff6a06e8e7a9ffff598365fc008b5d08e80dfeffff8945e4834dfcffe8090000008b45e4e852a6ffffc36a06e809a9ffff59c3"
+ },
+ "relocated_sha256": "fbddf79b611a33832ce8750284ff2d319714568c08193de6334779893ef9a1d9",
+ "relocations": [
+  {
+   "offset": "0x3",
+   "va": "0x7760C4",
+   "type": 6,
+   "symbol": "$T20398",
+   "candidates": [
+    "0x7B23E0"
+   ],
+   "chosen": "0x7B23E0",
+   "expected": "0x7B23E0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x8",
+   "va": "0x7760C9",
+   "type": 20,
+   "symbol": "__SEH_prolog",
+   "candidates": [
+    "0x77070C"
+   ],
+   "chosen": "0x77070C",
+   "expected": "0xFFFFA63F",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xF",
+   "va": "0x7760D0",
+   "type": 20,
+   "symbol": "__lock",
+   "candidates": [
+    "0x770ABB"
+   ],
+   "chosen": "0x770ABB",
+   "expected": "0xFFFFA9E7",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1C",
+   "va": "0x7760DD",
+   "type": 20,
+   "symbol": "__isindst_lk",
+   "candidates": [
+    "0x775EEE"
+   ],
+   "chosen": "0x775EEE",
+   "expected": "0xFFFFFE0D",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x30",
+   "va": "0x7760F1",
+   "type": 20,
+   "symbol": "__SEH_epilog",
+   "candidates": [
+    "0x770747"
+   ],
+   "chosen": "0x770747",
+   "expected": "0xFFFFA652",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x38",
+   "va": "0x7760F9",
+   "type": 20,
+   "symbol": "__unlock",
+   "candidates": [
+    "0x770A06"
+   ],
+   "chosen": "0x770A06",
+   "expected": "0xFFFFA909",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

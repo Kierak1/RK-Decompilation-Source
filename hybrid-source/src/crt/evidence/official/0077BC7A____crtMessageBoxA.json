@@ -1,0 +1,27 @@
+{
+ "address": "0x77BC7A",
+ "symbol_requested": "___crtMessageBoxA",
+ "original": {
+  "size": 249,
+  "sha256": "6e9da3300d5277e19eb84ffb595e2ce78c6c09ad9a1557e831fd680a10f5d88d",
+  "bytes": "558bec83ec105333db391d88eb81005657756d68f0697b00ff1534a17a008bf83bfb0f84930000008b3530a17a0068e4697b0057ffd685c0a388eb8100747c68d4697b0057ffd668c0697b0057a38ceb8100ffd6833db8e6810002a390eb8100751e68a4697b0057ffd685c0a398eb8100740d688c697b0057ffd6a394eb8100a194eb810085c0743cffd085c0741d8d4dfc516a0c8d4df0516a0150ff1598eb810085c07406f645f8017519833dc4e6810004720a804d1220eb2933c0eb35804d1204eb1fa18ceb810085c07416ffd08bd885db740ea190eb810085c0740553ffd08bd8ff7510ff750cff750853ff1588eb81005f5e5bc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crtmbox.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crtmbox.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\crtmbox.obj"
+ },
+ "object_symbol": "___crtMessageBoxA",
+ "section": ".text",
+ "compiled": {
+  "size": 249,
+  "sha256": "c39c94d14db2ad41df736263012f7a31314925869103033cbabd2cb550d137cf",
+  "extent": 249
+ },
+ "match": false,
+ "error": "unresolved symbol '?pfnMessageBoxA@?1??__crtMessageBoxA@@9@9' at section+0xB",
+ "first_diff_offset": null
+}

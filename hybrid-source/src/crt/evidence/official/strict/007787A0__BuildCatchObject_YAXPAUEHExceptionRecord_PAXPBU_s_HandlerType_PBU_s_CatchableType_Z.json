@@ -1,0 +1,27 @@
+{
+ "address": "0x7787A0",
+ "symbol_requested": "?BuildCatchObject@@YAXPAUEHExceptionRecord@@PAXPBU_s_HandlerType@@PBU_s_CatchableType@@@Z",
+ "original": {
+  "size": 380,
+  "sha256": "e9961ab5e6a1143620f97f056513285b4aaefd553f5cf66a1245204145b47370",
+  "bytes": "6a086890297b00e8607fffff8bf18b450c8bfa8b5d088b480485c90f8449010000807908000f843f0100008b480885c9750af64003800f842e0100008b0085c078048d7c390c8365fc006a01ff7318a8087435e828380000595985c00f84ff0000006a0157e832380000595985c00f84ed0000008b431889078d4e08e89cfdffff8907e9de000000f606017446e8ee370000595985c00f84c50000006a0157e8f8370000595985c00f84b3000000ff7614ff731857e86631ffff83c40c837e14040f859f0000008b0785c00f8495000000eba6837e18007533e8a2370000595985c0747d6a0157e8b0370000595985c0746fff76148d4e088b4318e81dfdffff5057e81931ffff83c40ceb5ae86f370000595985c0744a6a0157e87d370000595985c0743cff7618e88b3700005985c0742f8b43188d4e08f6060474136a01e8d9fcffff50ff761857e8af6affffeb16e8c8fcffff50ff761857e89e6affffeb05e8d67dffff834dfcffe8387effffc333c040c38b65e8e98b7dffff",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_frame.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_frame.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\frame.obj"
+ },
+ "object_symbol": "?BuildCatchObject@@YAXPAUEHExceptionRecord@@PAXPBU_s_HandlerType@@PBU_s_CatchableType@@@Z",
+ "section": ".text",
+ "compiled": {
+  "size": 380,
+  "sha256": "1ac1c558449142d2d4fb593b48ce37446d04de3bc000f14f8c112ca5086224ba",
+  "extent": 380
+ },
+ "match": false,
+ "error": "unresolved symbol '?_CallMemberFunction2@@YGXPAX00H@Z' at section+0x14A",
+ "first_diff_offset": null
+}

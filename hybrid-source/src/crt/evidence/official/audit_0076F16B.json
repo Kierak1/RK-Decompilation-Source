@@ -1,0 +1,27 @@
+{
+ "address": "0x76F16B",
+ "symbol_requested": "__fpmath",
+ "original": {
+  "size": 30,
+  "sha256": "89fa5725737d7d8d4395a5429c71718ea9a06d7dcd198a1cd69268d6e2ffe658",
+  "bytes": "e8c3ffffffe820850000837c240400a318e781007405e8bd840000dbe2c3",
+  "size_source": "override"
+ },
+ "object": "src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_fpinit.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_fpinit.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\fpinit.obj"
+ },
+ "object_symbol": "__fpmath",
+ "section": ".text",
+ "compiled": {
+  "size": 30,
+  "sha256": "5cb954276ff5600ca56f244d26789881a9edd5247bcc1774ca07a01ee66ec01b",
+  "extent": 30
+ },
+ "match": false,
+ "error": "unresolved symbol '__adjust_fdiv' at section+0x10",
+ "first_diff_offset": null
+}

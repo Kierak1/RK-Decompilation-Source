@@ -1,0 +1,90 @@
+{
+ "address": "0x777052",
+ "symbol_requested": "__FF_MSGBANNER",
+ "original": {
+  "size": 57,
+  "sha256": "ed7e2e33458ceebc0870d4fb403e493a4ea5345283244483ec7441f93c605f2d",
+  "bytes": "a110e7810083f801740d85c0752a833d047c800001752168fc000000e868feffffa1a4e9810085c0597402ffd068ff000000e852feffff59c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crt0msg.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_crt0msg.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\crt0msg.obj"
+ },
+ "object_symbol": "__FF_MSGBANNER",
+ "section": ".text",
+ "compiled": {
+  "size": 57,
+  "sha256": "b0d5d716b5b7dbc999f7d07a5281f3bed5019bf7169c7d0fdd454b1ca866e9d5",
+  "extent": 57,
+  "bytes": "a110e7810083f801740d85c0752a833d047c800001752168fc000000e868feffffa1a4e9810085c0597402ffd068ff000000e852feffff59c3"
+ },
+ "relocated_sha256": "ed7e2e33458ceebc0870d4fb403e493a4ea5345283244483ec7441f93c605f2d",
+ "relocations": [
+  {
+   "offset": "0x1",
+   "va": "0x777053",
+   "type": 6,
+   "symbol": "___error_mode",
+   "candidates": [
+    "0x81E710"
+   ],
+   "chosen": "0x81E710",
+   "expected": "0x81E710",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x10",
+   "va": "0x777062",
+   "type": 6,
+   "symbol": "___app_type",
+   "candidates": [
+    "0x807C04"
+   ],
+   "chosen": "0x807C04",
+   "expected": "0x807C04",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x1D",
+   "va": "0x77706F",
+   "type": 20,
+   "symbol": "__NMSG_WRITE",
+   "candidates": [
+    "0x776EDB"
+   ],
+   "chosen": "0x776EDB",
+   "expected": "0xFFFFFE68",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x22",
+   "va": "0x777074",
+   "type": 6,
+   "symbol": "__adbgmsg",
+   "candidates": [
+    "0x81E9A4"
+   ],
+   "chosen": "0x81E9A4",
+   "expected": "0x81E9A4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x33",
+   "va": "0x777085",
+   "type": 20,
+   "symbol": "__NMSG_WRITE",
+   "candidates": [
+    "0x776EDB"
+   ],
+   "chosen": "0x776EDB",
+   "expected": "0xFFFFFE52",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

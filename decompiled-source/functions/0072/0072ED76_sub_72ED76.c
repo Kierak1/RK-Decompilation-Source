@@ -1,0 +1,36 @@
+int __stdcall sub_72ED76(
+        int a1,
+        int a2,
+        int a3,
+        int a4,
+        int a5,
+        unsigned int a6,
+        int a7,
+        int a8,
+        unsigned int a9,
+        int a10,
+        int a11,
+        int a12,
+        int *a13,
+        void *a14,
+        int *a15)
+{
+  return sub_72E703(
+           a1,
+           a2,
+           a3,
+           a4,
+           a5,
+           a6: 1,
+           a7: a6,
+           a8: a7,
+           a9: a8,
+           a10: a9,
+           a11: a10,
+           a12: a11,
+           a13: a12,
+           a14: a13,
+           a15: a14,
+           a16: 3,
+           a17: a15);
+}

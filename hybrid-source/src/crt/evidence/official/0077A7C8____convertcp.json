@@ -1,0 +1,27 @@
+{
+ "address": "0x77A7C8",
+ "symbol_requested": "___convertcp",
+ "original": {
+  "size": 457,
+  "sha256": "68cd6c00fb93b0b30e8f7455a1fbaa15ef26ca0d1e1bd86900eb10fcaabbc6a0",
+  "bytes": "6a386890677b00e8385fffffa1c88180008945e433ff897dcc897dbc8b45148b18895dc0897dc48b45083b450c0f84730100008d4dd051508b3510a27a00ffd685c07420837dd001751a8d45d050ff750cffd685c0740d837dd0017507c745c401000000397dc4741a83fbff74048bf3eb0cff7510e85e5affff598bf0468975c8eb038b75c8397dc4751a575753ff75106a01ff7508ff1538a27a008bf08975c83bf77458897dfc8d043683c00383e0fce8b24affff8965e88bdc895db88d0436505753e87fe7ffff83c40c834dfcffeb1733c040c38b65e8e8cbb9ffff33ff33db834dfcff8b75c83bdf751e566a02e86255ffff59598bd83bdf750733c0e9b4000000c745bc010000005653ff75c0ff75106a01ff7508ff1538a27a0085c00f8483000000397d1874205757ff751cff7518565357ff750cff15e0a07a0085c074668b45188945cceb5e397dc4751657575757565357ff750cff15e0a07a008bf03bf77443566a01e8e954ffff59598945cc3bc7743257575650565357ff750cff15e0a07a003bc7750eff75cce80515ffff59897dcceb10837dc0ff740a8b4d148901eb038b5db8397dbc740753e8e414ffff598b45cc8d65ac8b4de4e890a8ffffe8b75dffffc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_convrtcp.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_convrtcp.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\convrtcp.obj"
+ },
+ "object_symbol": "___convertcp",
+ "section": ".text",
+ "compiled": {
+  "size": 457,
+  "sha256": "1fde31e859c89e1bea9bc5729338960b82cb0af418128db57268e647b0888382",
+  "extent": 457
+ },
+ "match": false,
+ "error": "unresolved symbol '___security_cookie' at section+0xD",
+ "first_diff_offset": null
+}

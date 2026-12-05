@@ -1,0 +1,29 @@
+{
+ "address": "0x77AEE0",
+ "symbol_requested": "__frnd",
+ "original": {
+  "size": 17,
+  "sha256": "f0569f9986dd9a4e0e5221fe827399ad64814ea5ee48f12ced110ca75a4b6ca4",
+  "bytes": "5151dd44240cd9fcdd1c24dd04245959c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_frnd.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_frnd.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\frnd.obj"
+ },
+ "object_symbol": "__frnd",
+ "section": ".text",
+ "compiled": {
+  "size": 17,
+  "sha256": "f0569f9986dd9a4e0e5221fe827399ad64814ea5ee48f12ced110ca75a4b6ca4",
+  "extent": 17,
+  "bytes": "5151dd44240cd9fcdd1c24dd04245959c3"
+ },
+ "relocated_sha256": "f0569f9986dd9a4e0e5221fe827399ad64814ea5ee48f12ced110ca75a4b6ca4",
+ "relocations": [],
+ "match": true,
+ "first_diff_offset": null
+}

@@ -1,0 +1,90 @@
+{
+ "address": "0x77D29B",
+ "symbol_requested": "___ld12mul",
+ "original": {
+  "size": 562,
+  "sha256": "a200bf025b2171edc4f0d7eeda1f0323a694d3915836239402b06bd6abae9ae4",
+  "bytes": "558bec83ec28a1c8818000538b5d0c8945fc33c033c9668b4b0a568b75088945e48945f08945f48945f8668b460a578bf9baff7f000023ca33f823c281e700800000663dff7f8d14018955080f83b80100006681f9ff7f0f83ad0100006681fafdbf0f87a20100006681fabf3f770433c0eb3a6685c0baffffff7f7518ff450833c08556087510394604750b39067507e96f01000033c0663bc8751eff4508855308751639430475113903750d8946088946048906e96b0100008945e88d45f48945ecc7450c050000008b45e803c0837d0c007e4903c68945dc8b450c8d4b08894de08945d88b45e08b4ddc0fb7090fb7000fafc18b4dec83c1fc5150ff31e844fdffff83c40c85c074068b45ec66ff008345dc02836de002ff4dd875c88345ec02ff45e8ff4d0c837d0c007f9c81450802c0000066837d08007e25f645fb8075188d45f050e87cfdffff814508ffff000066837d0800597fe266837d08007f39814508ffff000066837d08007d2b8b4508f7d80fb7d8015d08f645f0017403ff45e48d45f050e869fdffff4b5975ea837de4007404804df00166817df00080770f8b45f025ffff01003d008001007535837df2ff752c8365f200837df6ff751d8365f60066817dfaffff750bff450866c745fa0080eb0e66ff45faeb08ff45f6eb03ff45f28b4508663dff7f731b668b4df266890e8b4df4894e028b4df8894e060bc76689460aeb1b66f7df1bff8366040081e70000008081c70080ff7f832600897e088b4dfc5f5e5be8507dffffc9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_tenpow.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_tenpow.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\tenpow.obj"
+ },
+ "object_symbol": "___ld12mul",
+ "section": ".text",
+ "compiled": {
+  "size": 562,
+  "sha256": "2fac15e68c6167d7265a58e8a717409fccc0b0c695dea43b91b3d2fca0a2fddf",
+  "extent": 562,
+  "bytes": "558bec83ec28a1c8818000538b5d0c8945fc33c033c9668b4b0a568b75088945e48945f08945f48945f8668b460a578bf9baff7f000023ca33f823c281e700800000663dff7f8d14018955080f83b80100006681f9ff7f0f83ad0100006681fafdbf0f87a20100006681fabf3f770433c0eb3a6685c0baffffff7f7518ff450833c08556087510394604750b39067507e96f01000033c0663bc8751eff4508855308751639430475113903750d8946088946048906e96b0100008945e88d45f48945ecc7450c050000008b45e803c0837d0c007e4903c68945dc8b450c8d4b08894de08945d88b45e08b4ddc0fb7090fb7000fafc18b4dec83c1fc5150ff31e844fdffff83c40c85c074068b45ec66ff008345dc02836de002ff4dd875c88345ec02ff45e8ff4d0c837d0c007f9c81450802c0000066837d08007e25f645fb8075188d45f050e87cfdffff814508ffff000066837d0800597fe266837d08007f39814508ffff000066837d08007d2b8b4508f7d80fb7d8015d08f645f0017403ff45e48d45f050e869fdffff4b5975ea837de4007404804df00166817df00080770f8b45f025ffff01003d008001007535837df2ff752c8365f200837df6ff751d8365f60066817dfaffff750bff450866c745fa0080eb0e66ff45faeb08ff45f6eb03ff45f28b4508663dff7f731b668b4df266890e8b4df4894e028b4df8894e060bc76689460aeb1b66f7df1bff8366040081e70000008081c70080ff7f832600897e088b4dfc5f5e5be8507dffffc9c3"
+ },
+ "relocated_sha256": "a200bf025b2171edc4f0d7eeda1f0323a694d3915836239402b06bd6abae9ae4",
+ "relocations": [
+  {
+   "offset": "0x7",
+   "va": "0x77D2A2",
+   "type": 6,
+   "symbol": "___security_cookie",
+   "candidates": [
+    "0x8081C8"
+   ],
+   "chosen": "0x8081C8",
+   "expected": "0x8081C8",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x100",
+   "va": "0x77D39B",
+   "type": 20,
+   "symbol": "___addl",
+   "candidates": [
+    "0x77D0E3"
+   ],
+   "chosen": "0x77D0E3",
+   "expected": "0xFFFFFD44",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x147",
+   "va": "0x77D3E2",
+   "type": 20,
+   "symbol": "___shl_12",
+   "candidates": [
+    "0x77D162"
+   ],
+   "chosen": "0x77D162",
+   "expected": "0xFFFFFD7C",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x188",
+   "va": "0x77D423",
+   "type": 20,
+   "symbol": "___shr_12",
+   "candidates": [
+    "0x77D190"
+   ],
+   "chosen": "0x77D190",
+   "expected": "0xFFFFFD69",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x22C",
+   "va": "0x77D4C7",
+   "type": 20,
+   "symbol": "@__security_check_cookie@4",
+   "candidates": [
+    "0x77521B"
+   ],
+   "chosen": "0x77521B",
+   "expected": "0xFFFF7D50",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

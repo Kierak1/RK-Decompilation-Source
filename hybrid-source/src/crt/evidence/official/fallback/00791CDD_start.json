@@ -1,0 +1,162 @@
+{
+ "address": "0x791CDD",
+ "symbol_requested": "start",
+ "original": {
+  "size": 157,
+  "sha256": "b2a656d3bf62a507c4d15085d23b53dfdd563a244b45a1d25189c9103725104d",
+  "bytes": "529bd93c248b44240c745166813c247f027405e8105cfeffa900000080751fd9fa833d14e78100000f85835cfeffba050000008d0dc0908000e9805cfeffa90000f07f752ca9ffff0f007525837c240800751eebcce8e55bfeffeb22a9ffff0f0075f2837c24080075eb250000008074b0ddd8db2dd0838000b801000000833d14e78100000f85265cfeffba050000008d0dc0908000e82f5bfeff5ac3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_sqrt.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_sqrt.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\sqrt.obj"
+ },
+ "object_symbol": "start",
+ "section": ".text",
+ "compiled": {
+  "size": 157,
+  "sha256": "ac1636c1a033b0254c7bafaf02234182007f8b7c1eba69506583338f821fff21",
+  "extent": 157,
+  "bytes": "529bd93c248b44240c745166813c247f027405e8105cfeffa900000080751fd9fa833d14e78100000f85835cfeffba050000008d0dc0908000e9805cfeffa90000f07f752ca9ffff0f007525837c240800751eebcce8e55bfeffeb22a9ffff0f0075f2837c24080075eb250000008074b0ddd8db2dd0838000b801000000833d14e78100000f85265cfeffba050000008d0dc0908000e82f5bfeff5ac3"
+ },
+ "relocated_sha256": "b2a656d3bf62a507c4d15085d23b53dfdd563a244b45a1d25189c9103725104d",
+ "relocations": [
+  {
+   "offset": "0x14",
+   "va": "0x791CF1",
+   "type": 20,
+   "symbol": "__load_CW",
+   "candidates": [
+    "0x777905"
+   ],
+   "chosen": "0x777905",
+   "expected": "0xFFFE5C10",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x23",
+   "va": "0x791D00",
+   "type": 6,
+   "symbol": "___fastflag",
+   "candidates": [
+    "0x81E714"
+   ],
+   "chosen": "0x81E714",
+   "expected": "0x81E714",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x2A",
+   "va": "0x791D07",
+   "type": 20,
+   "symbol": "__fast_exit",
+   "candidates": [
+    "0x77798E"
+   ],
+   "chosen": "0x77798E",
+   "expected": "0xFFFE5C83",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x35",
+   "va": "0x791D12",
+   "type": 6,
+   "symbol": "_NAME_",
+   "candidates": [
+    "0x8090C0"
+   ],
+   "chosen": "0x8090C0",
+   "expected": "0x8090C0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x3A",
+   "va": "0x791D17",
+   "type": 20,
+   "symbol": "__math_exit",
+   "candidates": [
+    "0x77799B"
+   ],
+   "chosen": "0x77799B",
+   "expected": "0xFFFE5C80",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x56",
+   "va": "0x791D33",
+   "type": 20,
+   "symbol": "__convertTOStoQNaN",
+   "candidates": [
+    "0x77791C"
+   ],
+   "chosen": "0x77791C",
+   "expected": "0xFFFE5BE5",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x75",
+   "va": "0x791D52",
+   "type": 6,
+   "symbol": "__indefinite",
+   "candidates": [
+    "0x8083D0"
+   ],
+   "chosen": "0x8083D0",
+   "expected": "0x8083D0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x80",
+   "va": "0x791D5D",
+   "type": 6,
+   "symbol": "___fastflag",
+   "candidates": [
+    "0x81E714"
+   ],
+   "chosen": "0x81E714",
+   "expected": "0x81E714",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x87",
+   "va": "0x791D64",
+   "type": 20,
+   "symbol": "__fast_exit",
+   "candidates": [
+    "0x77798E"
+   ],
+   "chosen": "0x77798E",
+   "expected": "0xFFFE5C26",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x92",
+   "va": "0x791D6F",
+   "type": 6,
+   "symbol": "_NAME_",
+   "candidates": [
+    "0x8090C0"
+   ],
+   "chosen": "0x8090C0",
+   "expected": "0x8090C0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x97",
+   "va": "0x791D74",
+   "type": 20,
+   "symbol": "__startOneArgErrorHandling",
+   "candidates": [
+    "0x7778A7"
+   ],
+   "chosen": "0x7778A7",
+   "expected": "0xFFFE5B2F",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}

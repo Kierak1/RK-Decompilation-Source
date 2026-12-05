@@ -1,0 +1,27 @@
+{
+ "address": "0x7782E3",
+ "symbol_requested": "__except2",
+ "original": {
+  "size": 201,
+  "sha256": "8ac9933ac70dec7dd7b849c51d14f32c6c60b98c5bbe48ed71683c0627ce90ba",
+  "bytes": "558bec83e4f081ec80000000a1c8818000ff7528898424800000008d452050ff7508e858fbffff83c40c85c075348b442440dd451883e0e3dd5c243083c803894424408d4520508d451050ff750c8d4528ff7508508d44241450e87bf8ffff83c418ff7508e861fdffff83c404833d6087800000752c85c07428ff7528dd452083ec18dd5c2410dd4518dd5c2408dd4510dd1c24ff750c50e85bfdffff83c424eb1a50e8fbfcffffc70424ffff0000ff7528e829000000dd452059598b4c247ce873ceffff8be55dc3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_fpexcept.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_.._build_intel_mt_obj_fpexcept.obj",
+  "library": "libcmt.lib",
+  "member": "..\\build\\intel\\mt_obj\\fpexcept.obj"
+ },
+ "object_symbol": "__except2",
+ "section": ".text",
+ "compiled": {
+  "size": 201,
+  "sha256": "5ac6ae290131d7eccc5b871ab80fb56c0b6fd9c4b09fea86e148b07c02112c08",
+  "extent": 201
+ },
+ "match": false,
+ "error": "unresolved symbol '___security_cookie' at section+0xD",
+ "first_diff_offset": null
+}

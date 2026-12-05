@@ -1,0 +1,102 @@
+{
+ "address": "0x7767AF",
+ "symbol_requested": "___loctotime_t",
+ "original": {
+  "size": 270,
+  "sha256": "ca61a58e4b4a6ad300fefaf692ae4ce3a39716689189714811faaabd99d3140b",
+  "bytes": "558bec83ec24568b750881ee6c07000083fe460f8cef00000081fe8a0000000f8fe300000053578bc66a04995bf7fb8b4d0c8b3c8dc4878000037d1085d2750c8bc66a64995bf7fb85d275128d866c07000099bb90010000f7fb85d2750683f9027e0147e85df8ffff8d862b01000099bb90010000f7fb8d4eff6a648975f0897df88bd88bc19959f7f96a04592bd88d46ff99f7f98b55188955e08bc88bc669c06d01000003cf03cb03c18b750c8d0c408b45148d1cc88b4d1c6bdb3c03da6bdb3c031de08180004e837d20018d9c0b8081557c8975ec8945e4894ddc741d837d20ff751d833de48180000074148d45dc50e81bf8ffff85c0597406031de88180005f8bc35beb0383c8ff5ec9c3",
+  "size_source": "override"
+ },
+ "object": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_dtoxtime.obj",
+ "provenance": {
+  "mode": "object",
+  "path": "D:\\Dev\\RK Decompilation\\src\\crt\\evidence\\obj\\libcmt.lib_build_intel_mt_obj_dtoxtime.obj",
+  "library": "libcmt.lib",
+  "member": "build\\intel\\mt_obj\\dtoxtime.obj"
+ },
+ "object_symbol": "___loctotime_t",
+ "section": ".text",
+ "compiled": {
+  "size": 270,
+  "sha256": "f73f7a8f531b55469f348e593fb35c4d5c3b7fba4478c1f3f25411b9834b78fe",
+  "extent": 270,
+  "bytes": "558bec83ec24568b750881ee6c07000083fe460f8cef00000081fe8a0000000f8fe300000053578bc66a04995bf7fb8b4d0c8b3c8dc4878000037d1085d2750c8bc66a64995bf7fb85d275128d866c07000099bb90010000f7fb85d2750683f9027e0147e85df8ffff8d862b01000099bb90010000f7fb8d4eff6a648975f0897df88bd88bc19959f7f96a04592bd88d46ff99f7f98b55188955e08bc88bc669c06d01000003cf03cb03c18b750c8d0c408b45148d1cc88b4d1c6bdb3c03da6bdb3c031de08180004e837d20018d9c0b8081557c8975ec8945e4894ddc741d837d20ff751d833de48180000074148d45dc50e81bf8ffff85c0597406031de88180005f8bc35beb0383c8ff5ec9c3"
+ },
+ "relocated_sha256": "ca61a58e4b4a6ad300fefaf692ae4ce3a39716689189714811faaabd99d3140b",
+ "relocations": [
+  {
+   "offset": "0x35",
+   "va": "0x7767E4",
+   "type": 6,
+   "symbol": "__days",
+   "candidates": [
+    "0x8087C8"
+   ],
+   "chosen": "0x8087C8",
+   "expected": "0x8087C4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0x65",
+   "va": "0x776814",
+   "type": 20,
+   "symbol": "___tzset",
+   "candidates": [
+    "0x776075"
+   ],
+   "chosen": "0x776075",
+   "expected": "0xFFFFF85D",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xC4",
+   "va": "0x776873",
+   "type": 6,
+   "symbol": "__timezone",
+   "candidates": [
+    "0x8081E0"
+   ],
+   "chosen": "0x8081E0",
+   "expected": "0x8081E0",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xE7",
+   "va": "0x776896",
+   "type": 6,
+   "symbol": "__daylight",
+   "candidates": [
+    "0x8081E4"
+   ],
+   "chosen": "0x8081E4",
+   "expected": "0x8081E4",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xF3",
+   "va": "0x7768A2",
+   "type": 20,
+   "symbol": "__isindst",
+   "candidates": [
+    "0x7760C1"
+   ],
+   "chosen": "0x7760C1",
+   "expected": "0xFFFFF81B",
+   "alias_matched": true
+  },
+  {
+   "offset": "0xFE",
+   "va": "0x7768AD",
+   "type": 6,
+   "symbol": "__dstbias",
+   "candidates": [
+    "0x8081E8"
+   ],
+   "chosen": "0x8081E8",
+   "expected": "0x8081E8",
+   "alias_matched": true
+  }
+ ],
+ "match": true,
+ "first_diff_offset": null
+}
